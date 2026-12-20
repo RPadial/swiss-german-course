@@ -105,7 +105,7 @@ A letter like the one Lucía received, written for the course. The office and th
 
 **4.3** No: the letter is from March, so a January confirmation is older than three months by the time she sends it. She should ask her employer (HR) for a new one.
 
-**4.4** e.g. *Min Uswiis lauft im Mai ab. Ich mues innert driissg Täg es Gsuech schicke, mit ere Kopie vom Pass, emene Passfoto und ere Arbetsbestätigung.* ⚠️
+**4.4** e.g. *Min Uswiis lauft im Mai ab. Ich mues innert drissg Täg es Gsuech schicke, mit ere Kopie vom Pass, emene Passfoto und ere Arbetsbestätigung.* ⚠️
 </details>
 
 ---

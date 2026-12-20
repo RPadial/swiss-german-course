@@ -74,11 +74,11 @@ Say each one aloud in 🗣️ ZH **before** you open the answers. Look up the on
 | 👩‍💼 | Chönd Si de Nachname buechstabiere? ⚠️ | Can you spell your surname? |
 | 🙋 | R – U – I – Z. Chönd Si mir säge, wie lang s gaat? ⚠️ | R – U – I – Z. Can you tell me how long it takes? |
 | 👩‍💼 | Öppe drüü Wuche. ⚠️ | About three weeks. |
-| 🙋 | Sara, ich mues innert driissg Täg es Gsuech schicke, mit ere Kopie vom Pass und ere Arbetsbestätigung. ⚠️ | Sara, I need to send an application within thirty days, with a copy of my passport and a work confirmation. |
+| 🙋 | Sara, ich mues innert drissg Täg es Gsuech schicke, mit ere Kopie vom Pass und ere Arbetsbestätigung. ⚠️ | Sara, I need to send an application within thirty days, with a copy of my passport and a work confirmation. |
 | 👩 | Lueg, dass d Bestätigung nöd z alt isch! ⚠️ | Make sure the confirmation isn't too old! |
 | 👮 | Mer dörf da nöd parkiere. Das git e Buess. ⚠️ | You're not allowed to park here. That's a fine. |
 | 🙋 | Äxgüsi, das ha ich nöd gwüsst. Bis wänn mues ich zale? ⚠️ | Sorry, I didn't know that. By when do I have to pay? |
-| 👮 | Innert driissg Täg, mit de Rächnig. ⚠️ | Within thirty days, with the bill. |
+| 👮 | Innert drissg Täg, mit de Rächnig. ⚠️ | Within thirty days, with the bill. |
 </details>
 
 ---
