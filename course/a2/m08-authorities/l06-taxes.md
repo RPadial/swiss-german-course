@@ -1,4 +1,4 @@
-# M08 · L06 · Taxes (*Wil ich Quellestüür zahl*)
+# M08 · L06 · Taxes (*Wil ich Quellestüür zal*)
 
 > **Module 08: Authorities** · Lesson 6 of 10 · ⏱️ about 25 min · Level A2
 > **Goal**: talk about taxes and your payslip, and give reasons with *wil* (because) and *dass* (that), with the verb at the end.
@@ -15,12 +15,12 @@ Coffee break. Lucía's friends are complaining about their tax returns. She asks
 | | 🗣️ ZH | 📝 DE | English |
 |---|---|---|---|
 | 🙋 | Alli mini Kollege mached jetzt d Stüürerklärig. Ich nöd. Wieso? ⚠️ | Alle meine Kollegen machen jetzt die Steuererklärung. Ich nicht. Wieso? | All my friends are doing their tax returns now. I'm not. Why? |
-| 👩 | Wil du no kei C-Uswiis häsch. Dänn zahlsch Quellestüür. ⚠️ | Weil du noch keinen C-Ausweis hast. Dann zahlst du Quellensteuer. | Because you don't have a C permit yet. Then you pay tax at source. |
+| 👩 | Wil du no kei C-Uswiis häsch. Dänn zalsch Quellestüür. ⚠️ | Weil du noch keinen C-Ausweis hast. Dann zahlst du Quellensteuer. | Because you don't have a C permit yet. Then you pay tax at source. |
 | 🙋 | Was heisst das? | Was heisst das? | What does that mean? |
 | 👩 | Das heisst, dass de Arbetgeber d Stüüre diräkt vom Lohn abziet. ⚠️ | Das heisst, dass der Arbeitgeber die Steuern direkt vom Lohn abzieht. | It means that your employer takes the tax straight from your salary. |
 | 🙋 | Ah, drum isch min Lohn so chlii! 😄 ⚠️ | Ah, darum ist mein Lohn so klein! | Ah, that's why my salary is so small! |
 | 👩 | Lueg uf dini Lohnabrächnig: Det staat «Quellensteuer». ⚠️ | Schau auf deine Lohnabrechnung: Dort steht «Quellensteuer». | Look at your payslip: it says "Quellensteuer" there. |
-| 🙋 | Ich glaub, dass ich z vill zahlt ha. Ich ha drüü Wuche nöd gschafft, wil ich chrank gsii bi. ⚠️ | Ich glaube, dass ich zu viel bezahlt habe. Ich habe drei Wochen nicht gearbeitet, weil ich krank war. | I think I've paid too much. I didn't work for three weeks because I was ill. |
+| 🙋 | Ich glaub, dass ich z vill zalt ha. Ich ha drüü Wuche nöd gschafft, wil ich chrank gsii bi. ⚠️ | Ich glaube, dass ich zu viel bezahlt habe. Ich habe drei Wochen nicht gearbeitet, weil ich krank war. | I think I've paid too much. I didn't work for three weeks because I was ill. |
 | 👩 | Es git Uusnahme. Lueg uf de Website vom Kanton, wil s det alles erchlärt isch. ⚠️ | Es gibt Ausnahmen. Schau auf der Website des Kantons, weil dort alles erklärt ist. | There are exceptions. Look at the canton's website, because everything is explained there. |
 | 🙋 | Merci. Ich bi froh, dass du mir hilfsch! ⚠️ | Danke. Ich bin froh, dass du mir hilfst! | Thanks. I'm glad you're helping me! |
 
@@ -58,9 +58,9 @@ Coffee break. Lucía's friends are complaining about their tax returns. She asks
 | De Arbetgeber **ziet** d Stüüre ab. | …, ***dass*** de Arbetgeber d Stüüre **abziet**. ⚠️ |
 | Ich **bi** chrank **gsii**. | …, ***wil*** ich chrank **gsii bi**. ⚠️ |
 
-In the perfect, *ha / bi* goes after the participle: *…, wil ich chrank gsii **bi***, *…, dass ich z vill zahlt **ha***. ⚠️
+In the perfect, *ha / bi* goes after the participle: *…, wil ich chrank gsii **bi***, *…, dass ich z vill zalt **ha***. ⚠️
 
-**Answering *Wieso?*.** Start with *Wil …*: *Wieso machsch kei Stüürerklärig? – **Wil** ich Quellestüür **zahl**.* In fast speech you'll also hear *wil* with the verb second, like English "because"; for writing and careful speech, put it last.
+**Answering *Wieso?*.** Start with *Wil …*: *Wieso machsch kei Stüürerklärig? – **Wil** ich Quellestüür **zal**.* In fast speech you'll also hear *wil* with the verb second, like English "because"; for writing and careful speech, put it last.
 
 > 🇪🇸 **Spanish tip**: Spanish keeps the same order after *porque* and *que*: *porque vivo aquí*. Zurich German sends the verb to the end: *wil ich da **wone***. Think of the verb as "closing" the *wil* part. *Drum* = *por eso*: *Drum isch min Lohn so chlii.*
 
@@ -84,7 +84,7 @@ In the perfect, *ha / bi* goes after the participle: *…, wil ich chrank gsii *
 
 **4.1** 1. *Wil ich vill gschafft ha.* · 2. *Wil ich chrank bi.* · 3. *Wil ich da wone.* ⚠️
 
-**4.2** 1. *Ich glaub, dass s Amt zue isch.* · 2. *… dass Si es Foto bruuched.* · 3. *… dass ich z vill zahlt ha.* ⚠️
+**4.2** 1. *Ich glaub, dass s Amt zue isch.* · 2. *… dass Si es Foto bruuched.* · 3. *… dass ich z vill zalt ha.* ⚠️
 
 **4.3** e.g. *Min Arbetgeber ziet d Stüüre diräkt vom Lohn ab. Drum isch min Lohn chliiner.* ⚠️
 

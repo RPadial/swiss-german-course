@@ -27,7 +27,7 @@ Say each one aloud in 🗣️ ZH **before** you open the answers. Look up the on
 <details>
 <summary>✅ Answers</summary>
 
-1. *Wäm ghört die Jagge? – Die ghört em Tim.* ⚠️ · 2. *Ich bi zügelt. Ich mues mini nöi Adrässe mälde.* ⚠️ · 3. *Min Uswiis lauft im Mai ab.* ⚠️ · 4. *Si müend kei Termin abmache. Aber Si dörfed nöd z lang warte.* ⚠️ · 5. *Was heisst «innert»?* · 6. *Ich rüef aa wäge mim Gsuech. Chönd Si mi verbinde?* ⚠️ · 7. *Ich zahl Quellestüür, wil ich no kei C-Uswiis ha.* ⚠️ · 8. *Ich glaub, dass ich z vill zahlt ha.* ⚠️ · 9. *Wüssed Si, ob de Kurs am Aabig isch?* ⚠️ · 10. *Äxgüsi, das ha ich nöd gwüsst.* ⚠️ · 11. *Mer dörf da nöd parkiere.* ⚠️
+1. *Wäm ghört die Jagge? – Die ghört em Tim.* ⚠️ · 2. *Ich bi zügelt. Ich mues mini nöi Adrässe mälde.* ⚠️ · 3. *Min Uswiis lauft im Mai ab.* ⚠️ · 4. *Si müend kei Termin abmache. Aber Si dörfed nöd z lang warte.* ⚠️ · 5. *Was heisst «innert»?* · 6. *Ich rüef aa wäge mim Gsuech. Chönd Si mi verbinde?* ⚠️ · 7. *Ich zal Quellestüür, wil ich no kei C-Uswiis ha.* ⚠️ · 8. *Ich glaub, dass ich z vill zalt ha.* ⚠️ · 9. *Wüssed Si, ob de Kurs am Aabig isch?* ⚠️ · 10. *Äxgüsi, das ha ich nöd gwüsst.* ⚠️ · 11. *Mer dörf da nöd parkiere.* ⚠️
 </details>
 
 ---

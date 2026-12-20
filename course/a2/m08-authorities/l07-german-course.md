@@ -20,7 +20,7 @@ Lucía wants a Standard German course for reading and writing official letters. 
 | 👩‍💼 | Dänn mached Si zerscht en Iistuefigstest. Er gaat öppe e Stund. ⚠️ | Dann machen Sie zuerst einen Einstufungstest. Er dauert etwa eine Stunde. | Then first you take a placement test. It takes about an hour. |
 | 🙋 | Chönd Si mir säge, wänn de nööchscht Kurs aafangt? ⚠️ | Können Sie mir sagen, wann der nächste Kurs anfängt? | Can you tell me when the next course starts? |
 | 👩‍💼 | Am Ziischtig in drüü Wuche, immer am Aabig vo sächsi bis achti. ⚠️ | Am Dienstag in drei Wochen, immer am Abend von sechs bis acht. | On Tuesday in three weeks, always in the evening from six to eight. |
-| 🙋 | Und wüssed Si, ob de Arbetgeber öppis zahlt? ⚠️ | Und wissen Sie, ob der Arbeitgeber etwas bezahlt? | And do you know whether employers pay anything? |
+| 🙋 | Und wüssed Si, ob de Arbetgeber öppis zalt? ⚠️ | Und wissen Sie, ob der Arbeitgeber etwas bezahlt? | And do you know whether employers pay anything? |
 | 👩‍💼 | Das müend Si Ire Arbetgeber fräge. Mir gänd Ine e Kursbestätigung. ⚠️ | Das müssen Sie Ihren Arbeitgeber fragen. Wir geben Ihnen eine Kursbestätigung. | You'll have to ask your employer. We'll give you a course certificate. |
 | 🙋 | Super. Wo chan ich de Test mache? | Super. Wo kann ich den Test machen? | Great. Where can I take the test? |
 | 👩‍💼 | Grad da im Zimmer drüü. Fülled Si zerscht das Formular uus. ⚠️ | Gleich hier in Zimmer drei. Füllen Sie zuerst dieses Formular aus. | Right here in room three. First fill in this form. |
@@ -55,14 +55,14 @@ Lucía wants a Standard German course for reading and writing official letters. 
 | direct | indirect |
 |---|---|
 | **Wänn fangt** de Kurs aa? | Chönd Si mir säge, **wänn** de Kurs **aafangt**? ⚠️ |
-| **Zahlt** de Arbetgeber öppis? | Wüssed Si, **ob** de Arbetgeber öppis **zahlt**? ⚠️ |
+| **Zalt** de Arbetgeber öppis? | Wüssed Si, **ob** de Arbetgeber öppis **zalt**? ⚠️ |
 | **Wo isch** s Zimmer drüü? | Wüssed Si, **wo** s Zimmer drüü **isch**? ⚠️ |
 
 Yes/no questions take ***ob***; question-word questions keep their word (*wänn, wo, wie, was, wele*).
 
 **Why indirect?** It's more polite, the normal way to ask strangers and offices for information. *Ich weiss nöd, ob …* is also a useful honest answer.
 
-> 🇪🇸 **Spanish tip**: Spanish does the same with *si*: *¿Sabe **si** la empresa paga?* = *Wüssed Si, **ob** de Arbetgeber zahlt?* Don't confuse *ob* (whether) with *wänn* (if, as a condition): *Ich weiss nöd, ob ich chume* (whether), but *Wänn ich Ziit ha, chume ich* (if).
+> 🇪🇸 **Spanish tip**: Spanish does the same with *si*: *¿Sabe **si** la empresa paga?* = *Wüssed Si, **ob** de Arbetgeber zalt?* Don't confuse *ob* (whether) with *wänn* (if, as a condition): *Ich weiss nöd, ob ich chume* (whether), but *Wänn ich Ziit ha, chume ich* (if).
 
 ---
 

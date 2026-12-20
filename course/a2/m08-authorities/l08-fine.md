@@ -20,7 +20,7 @@ Lucía is late and cycles on the pavement for a few metres. A police officer sto
 | 🙋 | Okay. Chan ich grad zale? ⚠️ | Okay. Kann ich gleich bezahlen? | OK. Can I pay right away? |
 | 👮 | Nei. Ich bruuch Ire Uswiis. Si überchömed e Rächnig per Post. ⚠️ | Nein. Ich brauche Ihren Ausweis. Sie erhalten eine Rechnung per Post. | No. I need your ID. You'll get a bill by post. |
 | 🙋 | Da isch er. Bis wänn mues ich zale? ⚠️ | Hier ist er. Bis wann muss ich bezahlen? | Here it is. By when do I have to pay? |
-| 👮 | Innert drissg Täg. Wänn Si nöd zahled, wird s tüürer. ⚠️ | Innert dreissig Tagen. Wenn Sie nicht bezahlen, wird es teurer. | Within thirty days. If you don't pay, it gets more expensive. |
+| 👮 | Innert drissg Täg. Wänn Si nöd zaled, wird s tüürer. ⚠️ | Innert dreissig Tagen. Wenn Sie nicht bezahlen, wird es teurer. | Within thirty days. If you don't pay, it gets more expensive. |
 | 🙋 | Verstande. Wo dörf mer dänn faare? ⚠️ | Verstanden. Wo darf man denn fahren? | Understood. Where can you ride, then? |
 | 👮 | Uf de Strass oder uf em Velowäg. Schöne Tag no! ⚠️ | Auf der Strasse oder auf dem Veloweg. Schönen Tag noch! | On the road or on the cycle path. Have a nice day! |
 

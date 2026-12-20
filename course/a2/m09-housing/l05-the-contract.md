@@ -18,7 +18,7 @@ Lucía got the flat! She signs the contract at the management company's office. 
 | 🙋 | Merci. De Mietziis isch tuusignüünhundertachtzg, und d Nebechoschte zwäihundertzwänzg, oder? ⚠️ | Danke. Der Mietzins ist eintausendneunhundertachtzig, und die Nebenkosten zweihundertzwanzig, oder? | Thanks. The rent is 1980, and the service charges 220, right? |
 | 👨‍💼 | Gnau. D Nebechoschte sind akonto. Am Änd vom Jaar überchömed Si e Abrächnig. ⚠️ | Genau. Die Nebenkosten sind akonto. Am Ende des Jahres erhalten Sie eine Abrechnung. | Exactly. The service charges are paid in advance. At the end of the year you get a statement. |
 | 🙋 | Und wie höch isch s Depot? ⚠️ | Und wie hoch ist das Depot? | And how much is the deposit? |
-| 👨‍💼 | Drüü Monetsmiete. Si zahled s uf es Sperrkonto, wo uf Ire Name lauft. ⚠️ | Drei Monatsmieten. Sie zahlen es auf ein Sperrkonto ein, das auf Ihren Namen läuft. | Three months' rent. You pay it into a blocked account in your name. |
+| 👨‍💼 | Drüü Monetsmiete. Si zaled s uf es Sperrkonto, wo uf Ire Name lauft. ⚠️ | Drei Monatsmieten. Sie zahlen es auf ein Sperrkonto ein, das auf Ihren Namen läuft. | Three months' rent. You pay it into a blocked account in your name. |
 | 🙋 | Und wänn ich wider uuszie? ⚠️ | Und wenn ich wieder ausziehe? | And if I move out again? |
 | 👨‍💼 | D Chündigungsfrischt isch drüü Monet, uf Änd März, Juni oder Septämber. ⚠️ | Die Kündigungsfrist ist drei Monate, auf Ende März, Juni oder September. | The notice period is three months, to the end of March, June or September. |
 | 🙋 | Wäm sini Unterschrift bruuched Si no? ⚠️ | Wessen Unterschrift brauchen Sie noch? | Whose signature do you still need? |

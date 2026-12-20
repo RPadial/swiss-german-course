@@ -17,7 +17,7 @@ Lucía takes her prescription to the pharmacy. Pharmacy staff say *Si*.
 | 🙋 | Grüezi. Ich ha da es Rezept. ⚠️ | Grüezi. Ich habe hier ein Rezept. | Hello. I have a prescription here. |
 | 👩‍⚕️ | Merci. Händ Si Iri Chrankekassechaarte? ⚠️ | Danke. Haben Sie Ihre Krankenkassenkarte? | Thanks. Do you have your health-insurance card? |
 | 🙋 | Ja, da isch si. | Ja, hier ist sie. | Yes, here it is. |
-| 👩‍⚕️ | S Antibiotikum zahlt d Chrankekasse. Bruuched Si no öppis? ⚠️ | Das Antibiotikum zahlt die Krankenkasse. Brauchen Sie noch etwas? | Your health insurance pays for the antibiotic. Do you need anything else? |
+| 👩‍⚕️ | S Antibiotikum zalt d Chrankekasse. Bruuched Si no öppis? ⚠️ | Das Antibiotikum zahlt die Krankenkasse. Brauchen Sie noch etwas? | Your health insurance pays for the antibiotic. Do you need anything else? |
 | 🙋 | Ja, händ Si öppis gäge Hueschte? ⚠️ | Ja, haben Sie etwas gegen Husten? | Yes, do you have anything for a cough? |
 | 👩‍⚕️ | Mir händ en Sirup oder Lutschtablettli. ⚠️ | Wir haben einen Sirup oder Lutschtabletten. | We have a syrup or lozenges. |
 | 🙋 | Ich nimm de Sirup. Wie vill mues ich nää? ⚠️ | Ich nehme den Sirup. Wie viel muss ich nehmen? | I'll take the syrup. How much do I take? |
@@ -45,7 +45,7 @@ Lucía takes her prescription to the pharmacy. Pharmacy staff say *Si*.
 | 09 | s Fläschli ⚠️ | das Fläschchen | small bottle | el frasquito | from *d Flasche* |
 | 10 | Wie vill mues ich nää? ⚠️ | Wie viel muss ich nehmen? | How much do I take? | ¿Cuánto tengo que tomar? | |
 | 11 | rezäptpflichtig ⚠️ | rezeptpflichtig | prescription-only | con receta | |
-| 12 | Das zahlt d Chrankekasse. ⚠️ | Das zahlt die Krankenkasse. | Health insurance pays for it. | Lo paga el seguro. | after your *Franchise* (excess) |
+| 12 | Das zalt d Chrankekasse. ⚠️ | Das zahlt die Krankenkasse. | Health insurance pays for it. | Lo paga el seguro. | after your *Franchise* (excess) |
 
 ---
 

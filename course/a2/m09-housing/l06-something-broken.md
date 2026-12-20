@@ -24,7 +24,7 @@ Monday 4 October 2027. Lucía has been in the new flat for three days. Some thin
 | 🙋 | Nei, mer hät en bi de Abgab nöd gsee. Er isch hinder em Vorhang gsii. ⚠️ | Nein, man hat ihn bei der Übergabe nicht gesehen. Er war hinter dem Vorhang. | No, you couldn't see it at the handover. It was behind the curtain. |
 | 👩‍💼 | Schicked Si mir bitte Fotene per Mail. Dänn schick ich en Handwerker. ⚠️ | Schicken Sie mir bitte Fotos per E-Mail. Dann schicke ich einen Handwerker. | Please send me photos by email. Then I'll send a tradesman. |
 | 🙋 | Mues ich d Reparatur zale? ⚠️ | Muss ich die Reparatur bezahlen? | Do I have to pay for the repair? |
-| 👩‍💼 | Nei, das sind Mängel, wo scho vorher da gsii sind. Das zahlt d Vermieterin. ⚠️ | Nein, das sind Mängel, die schon vorher da waren. Das zahlt die Vermieterin. | No, these are defects that were there before. The landlady pays for that. |
+| 👩‍💼 | Nei, das sind Mängel, wo scho vorher da gsii sind. Das zalt d Vermieterin. ⚠️ | Nein, das sind Mängel, die schon vorher da waren. Das zahlt die Vermieterin. | No, these are defects that were there before. The landlady pays for that. |
 | 🙋 | Guet. Wänn chunnt de Handwerker? ⚠️ | Gut. Wann kommt der Handwerker? | Good. When is the tradesman coming? |
 | 👩‍💼 | Er lüütet Ine aa, für en Termin abzmache. ⚠️ | Er ruft Sie an, um einen Termin zu vereinbaren. | He'll call you to make an appointment. |
 
