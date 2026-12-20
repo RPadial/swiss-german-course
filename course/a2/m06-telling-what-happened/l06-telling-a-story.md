@@ -14,12 +14,12 @@ Monday. Sara heard that Lucía's Saturday night didn't end as planned.
 
 | | 🗣️ ZH | 📝 DE | English |
 |---|---|---|---|
-| 👩 | Lucía, de Nico hät gseit, du bisch erscht am drüü dihäi gsii! Was isch passiert? ⚠️ | Lucía, Nico hat gesagt, du warst erst um drei zu Hause! Was ist passiert? | Lucía, Nico said you only got home at three! What happened? |
+| 👩 | Lucía, de Nico hät gseit, du bisch èrscht am drüü dihäi gsii! Was isch passiert? ⚠️ | Lucía, Nico hat gesagt, du warst erst um drei zu Hause! Was ist passiert? | Lucía, Nico said you only got home at three! What happened? |
 | 🙋 | Zerscht isch alles guet gsii: Mir händ bim Nico gfiiret, bis am zwölfi. ⚠️ | Zuerst war alles gut: Wir haben bei Nico gefeiert, bis um zwölf. | At first everything was fine: we had a party at Nico's until midnight. |
 | 👩 | Und dänn? | Und dann? | And then? |
 | 🙋 | Dänn bi ich zum Baanhof gloffe, aber ich ha de letscht Zug verpasst. ⚠️ | Dann bin ich zum Bahnhof gelaufen, aber ich habe den letzten Zug verpasst. | Then I walked to the station, but I missed the last train. |
 | 👩 | Oh nei! Und de Nachtbus? ⚠️ | Oh nein! Und der Nachtbus? | Oh no! And the night bus? |
-| 🙋 | Dä isch erscht am äis gfaare. Und plötzli isch min Akku leer gsii. ⚠️ | Der ist erst um eins gefahren. Und plötzlich war mein Akku leer. | It only left at one. And suddenly my battery was dead. |
+| 🙋 | Dä isch èrscht am äis gfaare. Und plötzli isch min Akku leer gsii. ⚠️ | Der ist erst um eins gefahren. Und plötzlich war mein Akku leer. | It only left at one. And suddenly my battery was dead. |
 | 👩 | Nei! Häsch es Taxi gnoo? ⚠️ | Nein! Hast du ein Taxi genommen? | No! Did you take a taxi? |
 | 🙋 | Nei, z tüür. Nachher ha ich im Baanhof gwartet und Fondue-Rezäpt gläse. 😄 ⚠️ | Nein, zu teuer. Nachher habe ich im Bahnhof gewartet und Fondue-Rezepte gelesen. | No, too expensive. Afterwards I waited in the station and read fondue recipes. |
 | 👩 | Und am Schluss? | Und am Schluss? | And in the end? |
@@ -46,7 +46,7 @@ Monday. Sara heard that Lucía's Saturday night didn't end as planned.
 | 11 | warte → gwartet ⚠️ | warten → gewartet | wait → waited | esperar | |
 | 12 | de Nachtbus ⚠️ | der Nachtbus | night bus | el autobús nocturno | |
 | 13 | De Akku isch leer. ⚠️ | Der Akku ist leer. | The battery is dead. | Se me ha acabado la batería. | |
-| 14 | erscht ⚠️ | erst | only, not until | no … hasta | *erscht am drüü* = not until three |
+| 14 | èrscht ⚠️ | erst | only, not until | no … hasta | *èrscht am drüü* = not until three |
 
 ---
 
@@ -65,7 +65,7 @@ Monday. Sara heard that Lucía's Saturday night didn't end as planned.
 
 ***passiere* takes *sii*.** *Was **isch** passiert? – Nüt isch passiert.* Like *-iere* verbs (L01), no *g-*.
 
-**Reported words: *hät gseit, …*.** To pass on what someone said, add the sentence as it is: *De Nico hät gseit, du bisch erscht am drüü dihäi gsii.* ⚠️
+**Reported words: *hät gseit, …*.** To pass on what someone said, add the sentence as it is: *De Nico hät gseit, du bisch èrscht am drüü dihäi gsii.* ⚠️
 
 > 🇪🇸 **Spanish tip**: in a Spanish story you switch between *estaba* (background) and *fui* (event): *Estaba en la estación cuando perdí el tren.* Zurich German has one form for both: *Ich bi im Baanhof gsii und ha de Zug verpasst.* The sequencing words do the work that the tenses do in Spanish.
 

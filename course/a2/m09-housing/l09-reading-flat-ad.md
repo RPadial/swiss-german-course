@@ -24,7 +24,7 @@ Julia's ad for a replacement tenant, written for the course. The street and the 
 >
 > Wir suchen eine ruhige Person oder ein Paar, **das** Nichtraucher ist. Die Wohnung eignet sich nicht für Familien.
 >
-> Besichtigung: Do, 4.11., 18.30–19.00 Uhr. Bitte melden Sie sich per E-Mail bei Julia Frei: nachmieter-seeweg@example.ch. Wer sich nicht anmeldet, kann leider nicht teilnehmen.
+> Besichtigung: Do, 4.11., 18.30–19.00 Uhr. Bitte melden Sie sich per E-Mail bei Julia Bosshard: nachmieter-seeweg@example.ch. Wer sich nicht anmeldet, kann leider nicht teilnehmen.
 
 ---
 

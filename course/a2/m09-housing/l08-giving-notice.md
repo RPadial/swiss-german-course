@@ -81,7 +81,7 @@ Julia and Lukas want to live together in Lukas's flat. Julia has to give notice 
 **4.3 Help Julia (🗣️ ZH)**: tell her three things she must do: give notice in writing, find a replacement tenant, clean the flat.
 
 **4.4 Read it (📝 DE)**: Julia's letter. By when does she want to leave, and what does she offer?
-> *Einschreiben · Kündigung des Mietvertrags, Wohnung Seeweg 4, 2. OG links · Sehr geehrte Damen und Herren. Hiermit kündige ich meinen Mietvertrag auf den 31. März 2028. Gerne möchte ich die Wohnung bereits per 30. November 2027 abgeben und schlage Ihnen eine zahlungsfähige Nachmieterin vor (Unterlagen beiliegend). Freundliche Grüsse, Julia Frei*
+> *Einschreiben · Kündigung des Mietvertrags, Wohnung Seeweg 4, 2. OG links · Sehr geehrte Damen und Herren. Hiermit kündige ich meinen Mietvertrag auf den 31. März 2028. Gerne möchte ich die Wohnung bereits per 30. November 2027 abgeben und schlage Ihnen eine zahlungsfähige Nachmieterin vor (Unterlagen beiliegend). Freundliche Grüsse, Julia Bosshard*
 
 <details>
 <summary>✅ Answers</summary>

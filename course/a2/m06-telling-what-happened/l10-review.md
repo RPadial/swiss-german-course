@@ -69,7 +69,7 @@ Say each one aloud in 🗣️ ZH **before** you open the answers. Look up the on
 | 👩 | Hoi Lucía! Was häsch am Wuchenänd gmacht? ⚠️ | Hi Lucía! What did you do at the weekend? |
 | 🙋 | Am Samschtig bi ich uf Luzern gfaare. Ich bi um de See gloffe und ha Fisch gässe. ⚠️ | On Saturday I went to Lucerne. I walked round the lake and ate fish. |
 | 👩 | Schön! Wie isch es gsii? | Lovely! How was it? |
-| 🙋 | Super, aber uf em Häiwäg isch öppis passiert. Zerscht ha ich min Schirm im Zug vergässe. Dänn ha ich de Aaschluss verpasst. Am Schluss bi ich erscht am zäni dihäi gsii. ⚠️ | Great, but on the way home something happened. First I left my umbrella on the train. Then I missed my connection. In the end I only got home at ten. |
+| 🙋 | Super, aber uf em Häiwäg isch öppis passiert. Zerscht ha ich min Schirm im Zug vergässe. Dänn ha ich de Aaschluss verpasst. Am Schluss bi ich èrscht am zäni dihäi gsii. ⚠️ | Great, but on the way home something happened. First I left my umbrella on the train. Then I missed my connection. In the end I only got home at ten. |
 | 🙋 | Nico, es tuet mer läid wäge gèschter. Ich ha nöd chöne choo, ich bi total müed gsii. ⚠️ | Nico, I'm sorry about yesterday. I couldn't come, I was completely worn out. |
 | 🧑 | Kei Problem, das cha passiere. | No problem, it happens. |
 | 🙋 | Grüezi. Ich ha min Schirm verlore, am Samschtig am Aabig, im Zug vo Luzern uf Züri. ⚠️ | Hello. I've lost my umbrella, on Saturday evening, on the train from Lucerne to Zurich. |
