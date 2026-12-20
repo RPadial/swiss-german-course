@@ -88,7 +88,7 @@ Answers depend on what you catch: the clip's captions cover only the English par
 - [ ] I recognise Bernese and Basel forms and can ask about them (L08).
 - [ ] I can read a club newsletter and recognise *der, den, dem, des* (L09).
 
-If you can't tick an item, redo that lesson's practice section before the [A2 self-check](../../../README.md#a2-modules-0612).
+If you can't tick an item, redo that lesson's practice section before the [A2 self-check](../self-check-a2.md).
 
 ---
 
@@ -96,4 +96,4 @@ If you can't tick an item, redo that lesson's practice section before the [A2 se
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: this month, go to one club evening, party or local event, and have one conversation of at least five minutes in dialect with someone new.
 
-← [previous lesson](l09-reading-club-newsletter.md) · ↑ [module](README.md) · [next: A2 self-check (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l09-reading-club-newsletter.md) · ↑ [module](README.md) · [next: A2 self-check](../self-check-a2.md) →

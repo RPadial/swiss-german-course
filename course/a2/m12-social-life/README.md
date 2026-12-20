@@ -21,4 +21,4 @@ March to June 2028. Lucía joins a volleyball club, goes to Sechseläuten and me
 
 📇 **Anki**: import [`anki/m12.csv`](../../../anki/m12.csv) (tags `zh::A2::m12::l01` … `l09`, plus `zh::unchecked`).
 
-← [Module 11](../m11-work/README.md) · [course home](../../../README.md) · next: A2 self-check (not written yet)
+← [Module 11](../m11-work/README.md) · [course home](../../../README.md) · next: [A2 self-check](../self-check-a2.md)
