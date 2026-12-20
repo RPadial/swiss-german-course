@@ -101,4 +101,4 @@ If you can't tick an item, redo that lesson's practice section before starting M
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: have one real conversation with a neighbour this week (about the laundry rota, the rubbish days or just the weather) without switching to English or Standard German.
 
-← [previous lesson](l07-reading-house-rules.md) · ↑ [module](README.md) · [next lesson: Module 04 (not written yet)](../../../README.md#a1-modules-0005) →
+← [previous lesson](l07-reading-house-rules.md) · ↑ [module](README.md) · [next lesson](../m04-work/l01-first-day.md) →
