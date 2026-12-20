@@ -31,7 +31,7 @@ A self-study course to reach about **A2** in spoken and heard Zurich German (�
 | # | Module | By the end you can… | Status |
 |---|---|---|---|
 | 00 | [Arrival kit](course/a1/m00-arrival-kit/README.md) | …greet people, ask them to switch language, and get through your first counters | written · ⚠️ dialect not yet checked |
-| 01 | Shopping | …shop, ask for things and pay | not written yet |
+| 01 | [Shopping](course/a1/m01-shopping/README.md) | …shop, ask for things and pay | written · ⚠️ dialect not yet checked |
 | 02 | Getting around | …buy tickets, understand transport announcements and ask the way | not written yet |
 | 03 | Home and neighbours | …talk about your flat and follow building rules | not written yet |
 | 04 | Work A1 | …introduce yourself and make small talk at work | not written yet |

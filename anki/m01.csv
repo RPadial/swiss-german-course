@@ -1,0 +1,103 @@
+#separator:tab
+#notetype:Züritüütsch
+#deck:Züritüütsch
+#tags column:8
+m01-l01-01	poschte	einkaufen	to do the shopping	hacer la compra	Zurich word; Germany says einkaufen	https://www.dwds.de/wb/einkaufen	zh::A1::m01::l01 zh::unchecked
+m01-l01-02	Wo isch …?	Wo ist …?	Where is …?	¿Dónde está …?	plural: Wo sind …?		zh::A1::m01::l01 zh::unchecked
+m01-l01-03	d Milch	die Milch	milk	la leche		https://www.dwds.de/wb/Milch	zh::A1::m01::l01 zh::unchecked
+m01-l01-04	de Chäs	der Käse	cheese	el queso		https://www.dwds.de/wb/Käse	zh::A1::m01::l01 zh::unchecked
+m01-l01-05	s Brot	das Brot	bread	el pan		https://www.dwds.de/wb/Brot	zh::A1::m01::l01 zh::unchecked
+m01-l01-06	s Ei / d Eier	das Ei / die Eier	egg / eggs	el huevo / los huevos	plural article is always d		zh::A1::m01::l01 zh::unchecked
+m01-l01-07	d Banane	die Banane	banana	el plátano		https://www.dwds.de/wb/Banane	zh::A1::m01::l01 zh::unchecked
+m01-l01-08	de Öpfel	der Apfel	apple	la manzana	plural d Öpfel (same form)	https://www.dwds.de/wb/Apfel	zh::A1::m01::l01 zh::unchecked
+m01-l01-09	d Tomate	die Tomate	tomato	el tomate		https://www.dwds.de/wb/Tomate	zh::A1::m01::l01 zh::unchecked
+m01-l01-10	de Härdöpfel	die Kartoffel	potato	la patata	"earth apple"; gender differs from DE	https://www.dwds.de/wb/Kartoffel	zh::A1::m01::l01 zh::unchecked
+m01-l01-11	s Gmües	das Gemüse	vegetables	la verdura		https://www.dwds.de/wb/Gemüse	zh::A1::m01::l01 zh::unchecked
+m01-l01-12	de Salat	der Salat	lettuce / salad	la lechuga / la ensalada		https://www.dwds.de/wb/Salat	zh::A1::m01::l01 zh::unchecked
+m01-l01-13	s Fleisch	das Fleisch	meat	la carne		https://www.dwds.de/wb/Fleisch	zh::A1::m01::l01 zh::unchecked
+m01-l01-14	d Schoggi	die Schokolade	chocolate	el chocolate	Swiss DE writes Schokolade	https://www.dwds.de/wb/Schokolade	zh::A1::m01::l01 zh::unchecked
+m01-l01-15	det	dort	there	allí		https://www.dwds.de/wb/dort	zh::A1::m01::l01 zh::unchecked
+m01-l01-16	au	auch	also, too	también		https://www.dwds.de/wb/auch	zh::A1::m01::l01 zh::unchecked
+m01-l02-01	zwänzg	zwanzig	20	veinte	from M00	https://www.dwds.de/wb/zwanzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-02	äinezwänzg	einundzwanzig	21	veintiuno	⚠️ doubtful form, to be checked. units first: "one-and-twenty"	https://www.dwds.de/wb/einundzwanzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-03	drissg	dreissig	30	treinta		https://www.dwds.de/wb/dreissig	zh::A1::m01::l02 zh::unchecked
+m01-l02-04	vierzg	vierzig	40	cuarenta		https://www.dwds.de/wb/vierzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-05	füfzg	fünfzig	50	cincuenta	very common in prices: … füfzg = .50	https://www.dwds.de/wb/fünfzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-06	sächzg	sechzig	60	sesenta		https://www.dwds.de/wb/sechzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-07	sibezg	siebzig	70	setenta		https://www.dwds.de/wb/siebzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-08	achtzg	achtzig	80	ochenta		https://www.dwds.de/wb/achtzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-09	nüünzg	neunzig	90	noventa		https://www.dwds.de/wb/neunzig	zh::A1::m01::l02 zh::unchecked
+m01-l02-10	hundert	hundert	100	cien		https://www.dwds.de/wb/hundert	zh::A1::m01::l02 zh::unchecked
+m01-l02-11	de Rappe	der Rappen	centime (1/100 franc)	el céntimo	1 Franke = 100 Rappe	https://www.dwds.de/wb/Rappen	zh::A1::m01::l02 zh::unchecked
+m01-l02-12	de Füfliber	das Fünffrankenstück	5-franc coin	la moneda de 5 francos	⚠️ doubtful form, to be checked. the big coin	https://www.dwds.de/wb/Fünffrankenstück	zh::A1::m01::l02 zh::unchecked
+m01-l02-13	Das macht …	Das macht …	That comes to …	Son …	the total at the till		zh::A1::m01::l02 zh::unchecked
+m01-l02-14	Was choschtet …?	Was kostet …?	How much is …?	¿Cuánto cuesta …?	from M00		zh::A1::m01::l02 zh::unchecked
+m01-l02-15	tüür	teuer	expensive	caro	long üü	https://www.dwds.de/wb/teuer	zh::A1::m01::l02 zh::unchecked
+m01-l02-16	billig	billig	cheap	barato		https://www.dwds.de/wb/billig	zh::A1::m01::l02 zh::unchecked
+m01-l03-01	d Bäckerei	die Bäckerei	bakery	la panadería		https://www.dwds.de/wb/Bäckerei	zh::A1::m01::l03 zh::unchecked
+m01-l03-02	Was dörfs sii?	Was darf es sein?	What can I get you?	¿Qué le pongo?	what staff say first		zh::A1::m01::l03 zh::unchecked
+m01-l03-03	Ich hett gèèrn …	Ich hätte gern …	I'd like …	Querría … / Me pone …	from M00; the polite way to order		zh::A1::m01::l03 zh::unchecked
+m01-l03-04	s Gipfeli	das Gipfeli	croissant	el cruasán	Swiss word in both tracks; Germany says Croissant	https://www.dwds.de/wb/Gipfeli	zh::A1::m01::l03 zh::unchecked
+m01-l03-05	s Brötli	das Brötchen	bread roll	el panecillo		https://www.dwds.de/wb/Brötchen	zh::A1::m01::l03 zh::unchecked
+m01-l03-06	de Zopf	der Zopf	plaited Sunday bread	la trenza (pan)	made with butter and egg	https://www.dwds.de/wb/Zopf	zh::A1::m01::l03 zh::unchecked
+m01-l03-07	s Weggli	das Weggli	soft white roll	el bollito de leche	Swiss word	https://www.dwds.de/wb/Weggli	zh::A1::m01::l03 zh::unchecked
+m01-l03-08	Susch no öppis?	Sonst noch etwas?	Anything else?	¿Algo más?			zh::A1::m01::l03 zh::unchecked
+m01-l03-09	Das isch alles.	Das ist alles.	That's all.	Eso es todo.			zh::A1::m01::l03 zh::unchecked
+m01-l03-10	chlii	klein	small	pequeño	en chliine Zopf	https://www.dwds.de/wb/klein	zh::A1::m01::l03 zh::unchecked
+m01-l03-11	gross	gross	big	grande	es grosses Brot	https://www.dwds.de/wb/gross	zh::A1::m01::l03 zh::unchecked
+m01-l03-12	Chan ich mit Charte zale?	Kann ich mit Karte bezahlen?	Can I pay by card?	¿Puedo pagar con tarjeta?			zh::A1::m01::l03 zh::unchecked
+m01-l03-13	klaar	klar	sure	claro		https://www.dwds.de/wb/klar	zh::A1::m01::l03 zh::unchecked
+m01-l04-01	de Märt	der Markt	market	el mercado		https://www.dwds.de/wb/Markt	zh::A1::m01::l04 zh::unchecked
+m01-l04-02	en	ein	a (masculine)	un	en Salat		zh::A1::m01::l04 zh::unchecked
+m01-l04-03	e	eine	a (feminine)	una	e Gurke		zh::A1::m01::l04 zh::unchecked
+m01-l04-04	es	ein	a (neuter)	un / una	es Kilo; DE has only one form for m. and n.		zh::A1::m01::l04 zh::unchecked
+m01-l04-05	kei	kein / keine	no, not any	ningún / ninguna / no …	kei Gurke, kei Brot		zh::A1::m01::l04 zh::unchecked
+m01-l04-06	es Kilo	ein Kilo	a kilo	un kilo	no "of": es Kilo Öpfel	https://www.dwds.de/wb/Kilo	zh::A1::m01::l04 zh::unchecked
+m01-l04-07	es Pfund	ein Pfund	half a kilo	medio kilo	500 g	https://www.dwds.de/wb/Pfund	zh::A1::m01::l04 zh::unchecked
+m01-l04-08	hundert Gramm	hundert Gramm	100 grams	cien gramos			zh::A1::m01::l04 zh::unchecked
+m01-l04-09	s Rüebli	das Rüebli	carrot	la zanahoria	Swiss word in both tracks; Germany says Karotte	https://www.dwds.de/wb/Rüebli	zh::A1::m01::l04 zh::unchecked
+m01-l04-10	d Gurke	die Gurke	cucumber	el pepino		https://www.dwds.de/wb/Gurke	zh::A1::m01::l04 zh::unchecked
+m01-l04-11	d Bire	die Birne	pear	la pera		https://www.dwds.de/wb/Birne	zh::A1::m01::l04 zh::unchecked
+m01-l04-12	s Chriesi	die Kirsche	cherry	la cereza	gender differs from DE	https://www.dwds.de/wb/Kirsche	zh::A1::m01::l04 zh::unchecked
+m01-l04-13	Was hetted Si gèèrn?	Was hätten Sie gern?	What would you like?	¿Qué desea?	⚠️ doubtful form, to be checked.		zh::A1::m01::l04 zh::unchecked
+m01-l04-14	leider	leider	unfortunately, sorry	lamentablemente		https://www.dwds.de/wb/leider	zh::A1::m01::l04 zh::unchecked
+m01-l04-15	hüt	heute	today	hoy		https://www.dwds.de/wb/heute	zh::A1::m01::l04 zh::unchecked
+m01-l04-16	dänn	dann	then	entonces		https://www.dwds.de/wb/dann	zh::A1::m01::l04 zh::unchecked
+m01-l05-01	zale	bezahlen	to pay	pagar	Zale, bitte! = the bill, please (bar)	https://www.dwds.de/wb/bezahlen	zh::A1::m01::l05 zh::unchecked
+m01-l05-02	mit Charte	mit Karte	by card	con tarjeta			zh::A1::m01::l05 zh::unchecked
+m01-l05-03	bar	bar	(in) cash	en efectivo		https://www.dwds.de/wb/bar	zh::A1::m01::l05 zh::unchecked
+m01-l05-04	Twint	Twint	Twint (Swiss payment app)	Twint (app de pago)	used everywhere, also between friends	https://www.dwds.de/wb/Twint	zh::A1::m01::l05 zh::unchecked
+m01-l05-05	d Kasse	die Kasse	till, checkout	la caja		https://www.dwds.de/wb/Kasse	zh::A1::m01::l05 zh::unchecked
+m01-l05-06	d Quittig	die Quittung	receipt	el tique / el recibo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Quittung	zh::A1::m01::l05 zh::unchecked
+m01-l05-07	s Säckli	die Tüte	(plastic or paper) bag	la bolsa	⚠️ doubtful form, to be checked. bags cost a few centimes	https://www.dwds.de/wb/Tüte	zh::A1::m01::l05 zh::unchecked
+m01-l05-08	d Täsche	die Tasche	bag (your own)	el bolso / la bolsa		https://www.dwds.de/wb/Tasche	zh::A1::m01::l05 zh::unchecked
+m01-l05-09	Bruuched Si …?	Brauchen Sie …?	Do you need …?	¿Necesita …?			zh::A1::m01::l05 zh::unchecked
+m01-l05-10	Händ Si …?	Haben Sie …?	Do you have …?	¿Tiene …?			zh::A1::m01::l05 zh::unchecked
+m01-l05-11	Ich ha …	Ich habe …	I have …	Tengo …			zh::A1::m01::l05 zh::unchecked
+m01-l05-12	Isch guet so.	Stimmt so.	Keep the change.	Quédese con el cambio.	when you round up		zh::A1::m01::l05 zh::unchecked
+m01-l05-13	s Bier	das Bier	beer	la cerveza		https://www.dwds.de/wb/Bier	zh::A1::m01::l05 zh::unchecked
+m01-l05-14	Zale, bitte!	Zahlen, bitte!	The bill, please!	¡La cuenta, por favor!	in a bar or café		zh::A1::m01::l05 zh::unchecked
+m01-l06-01	im Coop	im Coop	at the Coop	en el Coop	im = i + em (masculine / neuter)		zh::A1::m01::l06 zh::unchecked
+m01-l06-02	i de Migros	in der Migros	at the Migros	en el Migros	de = dative feminine; Migros is feminine		zh::A1::m01::l06 zh::unchecked
+m01-l06-03	uf em Märt	auf dem Markt	at the market	en el mercado			zh::A1::m01::l06 zh::unchecked
+m01-l06-04	mit de Charte	mit der Karte	by card / with the card	con la tarjeta			zh::A1::m01::l06 zh::unchecked
+m01-l06-05	mit em Handy	mit dem Handy	with the (mobile) phone	con el móvil	s Handy = mobile phone		zh::A1::m01::l06 zh::unchecked
+m01-l06-06	bi de Kasse	bei der Kasse	at the till	en la caja			zh::A1::m01::l06 zh::unchecked
+m01-l06-07	chaufe	kaufen	to buy	comprar	ich chauf, du chaufsch	https://www.dwds.de/wb/kaufen	zh::A1::m01::l06 zh::unchecked
+m01-l06-08	De Chäs chauf ich …	Den Käse kaufe ich …	I buy the cheese …	El queso lo compro …	object = same article as subject		zh::A1::m01::l06 zh::unchecked
+m01-l06-09	meischtens	meistens	mostly	casi siempre		https://www.dwds.de/wb/meistens	zh::A1::m01::l06 zh::unchecked
+m01-l06-10	lieber	lieber	rather, preferably	más bien, prefiero	Ich gang lieber i d Migros	https://www.dwds.de/wb/lieber	zh::A1::m01::l06 zh::unchecked
+m01-l06-11	billiger	billiger	cheaper	más barato		https://www.dwds.de/wb/billiger	zh::A1::m01::l06 zh::unchecked
+m01-l06-12	de Lade	der Laden	shop	la tienda		https://www.dwds.de/wb/Laden	zh::A1::m01::l06 zh::unchecked
+m01-l07-01	d Aktion	die Aktion	special offer	la oferta	Swiss word; Germany says Angebot	https://www.dwds.de/wb/Aktion	zh::A1::m01::l07 zh::unchecked
+m01-l07-02		gültig von … bis …	valid from … to …	válido del … al …			zh::A1::m01::l07 zh::unchecked
+m01-l07-03		die Herkunft	origin	el origen	Herkunft: Schweiz = Swiss-grown	https://www.dwds.de/wb/Herkunft	zh::A1::m01::l07 zh::unchecked
+m01-l07-04		statt	instead of	en vez de	old price	https://www.dwds.de/wb/statt	zh::A1::m01::l07 zh::unchecked
+m01-l07-05		2 für 1	2 for 1	2 por 1	you pay one, take two		zh::A1::m01::l07 zh::unchecked
+m01-l07-06		solange Vorrat	while stocks last	hasta agotar existencias			zh::A1::m01::l07 zh::unchecked
+m01-l07-07		per kg / Preis/kg	per kilo	por kilo			zh::A1::m01::l07 zh::unchecked
+m01-l07-08		der Beutel	bag (packaging)	la bolsa (envase)	à 1 kg = of 1 kg each	https://www.dwds.de/wb/Beutel	zh::A1::m01::l07 zh::unchecked
+m01-l07-09	frisch	frisch	fresh	fresco		https://www.dwds.de/wb/frisch	zh::A1::m01::l07 zh::unchecked
+m01-l07-10		mindestens haltbar bis	best before	consumir preferentemente antes de	also zu verbrauchen bis = use by		zh::A1::m01::l07 zh::unchecked
+m01-l07-11		der Rabatt	discount	el descuento		https://www.dwds.de/wb/Rabatt	zh::A1::m01::l07 zh::unchecked
+m01-l07-12	d Etikette	die Etikette	label	la etiqueta	Swiss DE; Germany says das Etikett	https://www.dwds.de/wb/Etikette	zh::A1::m01::l07 zh::unchecked

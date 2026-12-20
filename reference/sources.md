@@ -16,6 +16,7 @@ Rules: link only, never re-host; quotes at most one sentence, with attribution; 
 | DW – Nicos Weg | 📝 DE | https://learngerman.dw.com/en/nicos-weg/c-36519789 | learngerman.dw.com | Free | DW terms (not readable by script; link only) | Link to lessons. Its audio is **Germany** Standard German | 2026-12-20 |
 | DWDS | 📝 DE | https://www.dwds.de | dwds.de | Free | [Terms](https://www.dwds.de/d/nutzungsbedingungen): reuse only with permission | Link to entries `https://www.dwds.de/wb/<word>` for word audio | 2026-12-20 |
 | Wiktionary (de) | 📝 DE | https://de.wiktionary.org | de.wiktionary.org | Free | CC BY-SA | Link only (course rule, even though the licence allows more) | 2026-12-20 |
+| Migros – weekly offers | 📝 DE | https://www.migros.ch/de/offers/home | migros.ch | Free | Commercial website | Link as a real example of offer flyers | 2026-12-20: blocks automated checks (HTTP 403); check by hand |
 | Kanton Zürich – Willkommen (newcomer information) | 📝 DE | https://www.zh.ch/de/migration-integration/willkommen/deutsch/ankommen.html | zh.ch | Free | Official website | Link as a real example of official texts | 2026-12-20 |
 
 ## Optional extras (paid, never required)

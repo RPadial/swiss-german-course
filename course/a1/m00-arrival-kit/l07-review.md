@@ -103,4 +103,4 @@ If you can't tick an item, redo that lesson's practice section before starting M
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: at the Kreisbüro (or the bank, or the phone shop), greet the person with *Grüezi*, give your name and where you come from, ask for *echli langsamer* at least once, and leave with *Merci vilmal, Adie!* No English unless you are truly stuck.
 
-← [previous lesson](l06-reading-registration.md) · ↑ [module](README.md) · [next lesson: Module 01 (not written yet)](../../../README.md#a1-modules-0005) →
+← [previous lesson](l06-reading-registration.md) · ↑ [module](README.md) · [next lesson](../m01-shopping/l01-supermarket.md) →

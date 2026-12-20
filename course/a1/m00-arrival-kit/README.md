@@ -18,4 +18,4 @@
 
 📇 **Anki**: import [`anki/m00.csv`](../../../anki/m00.csv) (95 notes, tags `zh::A1::m00::l01` … `l06`, plus `zh::unchecked`).
 
-← [course home](../../../README.md) · next module: Module 01, Shopping (not written yet)
+← [course home](../../../README.md) · next module: [Module 01, Shopping](../m01-shopping/README.md)
