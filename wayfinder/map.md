@@ -28,11 +28,11 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 - [Which outside audio and learning resources exist for Züritüütsch and Standard German A1–A2?](tickets/002-audio-resources.md): no linkable per-word Zurich audio exists; candidate defaults are a Zurich YouTube channel and podcast, plus DW Nicos Weg and DWDS.
 - [What must A1–A2 cover, and where do Züritüütsch and Standard German grammar diverge at that level?](tickets/003-cefr-and-grammar-differences.md): fide's 11 everyday areas work as module themes; the key grammar differences and a 12-step learning order are documented, but the CEFR wording is unverified.
 - [Which spelling and pronunciation notation will the course use?](tickets/004-spelling-and-pronunciation-notation.md): practical Dieth with è and loanwords in source spelling, plus chat variants for recognition; one sound key with Spanish hints; Swiss Standard German with ss; 🗣️ ZH / 📝 DE labels, dialect first.
+- [What are the levels, modules and lesson count?](tickets/005-levels-and-modules.md): about 118 lessons at 3/week; A1 = Modules 0–5 (arrival kit to free time), A2 = Modules 6–12 (past tense to Zurich social life); both tracks in every lesson; a review per module and a self-check per level; the 12-step grammar backbone.
 
 ## Not yet specified
 
-- **Grammar sequencing across the two tracks**: which structures appear in which module, and how Swiss and Standard German differences are introduced (perfect tense only in dialect vs. simple past in reading; case reductions). This becomes tickets once the module structure is decided.
-- **Review and self-assessment format**: how review lessons and the "I can…" checklists work, and whether self-checks are scored.
+- **Review and self-assessment format**: what a review lesson and an "I can…" self-check lesson contain, and whether self-checks are scored. The cadence is decided (module-end review, level-end self-check); the format probably follows from the lesson template.
 - **Repo layout and naming**: folder structure for levels, modules and lessons, plus where the Anki CSVs, audio link lists and the sound key live.
 - **Writing workflow**: how lessons get written after the map (order, batch size, quality checklist). This may stay outside the map if it's pure execution.
 
@@ -40,5 +40,6 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 
 - **B1 and above**: this effort stops at A2. Once A2 is reached, start a new effort.
 - ***fide* exam preparation**: no mock tests or exam-format practice. Only its situation themes are borrowed.
+- **fide areas Kinder, Arbeitssuche, Weiterbildung**: they don't match the learner's situation (no children, job already found); see [What are the levels, modules and lesson count?](tickets/005-levels-and-modules.md).
 - **Dialects other than Zurich**: mentioned only in passing, never taught.
 - **Writing the full lesson content**: this is execution after the blueprint is locked, not part of this map.

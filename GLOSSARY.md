@@ -41,3 +41,12 @@ The course's single reference for how letters map to sounds, with IPA, Spanish/E
 
 **🗣️ ZH / 📝 DE**
 The labels marking a form as Züritüütsch (spoken track) or Standard German (written track). ZH always comes first.
+
+**Reading lesson**
+A lesson in each module built around a real Standard German text type (a sign, form, letter or notice). It belongs to the written track.
+
+**Self-check lesson**
+The last lesson of a level, in which the learner rates themselves against "I can…" statements.
+
+**Module goal**
+The single "by the end you can…" statement that defines what a module is for.
