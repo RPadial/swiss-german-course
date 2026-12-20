@@ -98,4 +98,4 @@ If you can't tick an item, redo that lesson's practice section before Module 07.
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: next Monday, tell one person about your weekend in at least five sentences, with one thing that went wrong.
 
-← [previous lesson](l09-reading-holiday-email.md) · ↑ [module](README.md) · [next lesson: Module 07 (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l09-reading-holiday-email.md) · ↑ [module](README.md) · [next lesson](../m07-health/l01-it-hurts.md) →
