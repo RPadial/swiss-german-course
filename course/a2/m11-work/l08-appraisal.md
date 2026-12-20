@@ -14,7 +14,7 @@ End of February. Lucía's annual review with her team lead Andrea. They say *du*
 
 | | 🗣️ ZH | 📝 DE | English |
 |---|---|---|---|
-| 👩‍💼 | Lucía, wie isch s èrschti Jaar für dich gsii? ⚠️ | Lucía, wie war das erste Jahr für dich? | Lucía, how was the first year for you? |
+| 👩‍💼 | Lucía, wie isch s letscht Jaar für dich gsii? ⚠️ | Lucía, wie war das letzte Jahr für dich? | Lucía, how was last year for you? |
 | 🙋 | Sehr guet. Am Afang isch d Sprach schwirig gsii, aber jetzt verstah ich di meischte Sitzige. ⚠️ | Sehr gut. Am Anfang war die Sprache schwierig, aber jetzt verstehe ich die meisten Sitzungen. | Very good. At the start the language was hard, but now I understand most meetings. |
 | 👩‍💼 | Das merkt mer! D Kunde sind sehr zfriede mit dir. Und s Website-Projekt lauft super. ⚠️ | Das merkt man! Die Kunden sind sehr zufrieden mit dir. Und das Website-Projekt läuft super. | It shows! The customers are very happy with you. And the website project is going really well. |
 | 🙋 | Merci, das freut mi. ⚠️ | Danke, das freut mich. | Thanks, I'm glad. |
