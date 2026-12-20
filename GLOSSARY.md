@@ -1,0 +1,30 @@
+# Glossary
+
+**Züritüütsch**
+The Zurich dialect of Swiss German. In this course it is the spoken track (listening and speaking).
+_Avoid_: "Swiss German" when Zurich specifically is meant; "Schwiizerdütsch" (the umbrella term for all dialects).
+
+**Standard German** (Hochdeutsch, Schriftdeutsch)
+The written standard used in Switzerland for signs, forms, email and news. In this course it is the reading and writing track.
+_Avoid_: "German" on its own, which is ambiguous.
+
+**Track**
+One of the two parallel strands of the course: the spoken track (Züritüütsch) or the written track (Standard German).
+
+**Level**
+A CEFR band the course targets (A1, A2). It ends with a self-check.
+
+**Module**
+A group of lessons within a level, built around one situation theme.
+
+**Situation theme**
+A real-life Zurich setting that a module prepares the learner for (e.g. registering at the Kreisbüro, shopping at Migros).
+
+**Lesson**
+One 20–30 minute study unit that follows the lesson template.
+
+**Review lesson**
+A lesson that recycles earlier material and introduces nothing new.
+
+**Spanish tip**
+A callout box in a lesson where the learner's Spanish helps or misleads them.
