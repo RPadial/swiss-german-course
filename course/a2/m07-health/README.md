@@ -19,4 +19,4 @@
 
 📇 **Anki**: import [`anki/m07.csv`](../../../anki/m07.csv) (tags `zh::A2::m07::l01` … `l09`, plus `zh::unchecked`).
 
-← [Module 06](../m06-telling-what-happened/README.md) · [course home](../../../README.md) · next module: Module 08, Authorities (not written yet)
+← [Module 06](../m06-telling-what-happened/README.md) · [course home](../../../README.md) · next module: [Module 08, Authorities](../m08-authorities/README.md)

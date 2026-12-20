@@ -103,4 +103,4 @@ If you can't tick an item, redo that lesson's practice section before Module 08.
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: at your next pharmacy or doctor's visit, speak only dialect from *Grüezi* to *Adie*, even if they answer in Standard German.
 
-← [previous lesson](l09-reading-leaflet.md) · ↑ [module](README.md) · [next lesson: Module 08 (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l09-reading-leaflet.md) · ↑ [module](README.md) · [next lesson](../m08-authorities/l01-whose-is-it.md) →
