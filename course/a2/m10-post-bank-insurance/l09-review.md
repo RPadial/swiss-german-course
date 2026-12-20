@@ -99,4 +99,4 @@ If you can't tick an item, redo that lesson's practice section before Module 11.
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: at your next post office or bank visit, do the whole errand in dialect, from *Grüezi* to *Adie*, even if they answer in Standard German.
 
-← [previous lesson](l08-reading-insurance-letter.md) · ↑ [module](README.md) · [next lesson: Module 11 (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l08-reading-insurance-letter.md) · ↑ [module](README.md) · [next lesson](../m11-work/l01-taking-a-message.md) →

@@ -20,4 +20,4 @@ Banks, insurers and amounts in this module are made up. Fees, premiums, excess a
 
 📇 **Anki**: import [`anki/m10.csv`](../../../anki/m10.csv) (tags `zh::A2::m10::l01` … `l08`, plus `zh::unchecked`).
 
-← [Module 09](../m09-housing/README.md) · [course home](../../../README.md) · next module: Module 11, Work A2 (not written yet)
+← [Module 09](../m09-housing/README.md) · [course home](../../../README.md) · next module: [Module 11, Work A2](../m11-work/README.md)
