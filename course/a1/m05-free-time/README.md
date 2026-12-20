@@ -17,4 +17,4 @@
 
 📇 **Anki**: import [`anki/m05.csv`](../../../anki/m05.csv) (tags `zh::A1::m05::l01` … `l07`, plus `zh::unchecked`).
 
-← [Module 04](../m04-work/README.md) · [course home](../../../README.md) · next: A1 self-check (not written yet)
+← [Module 04](../m04-work/README.md) · [course home](../../../README.md) · next: [A1 self-check](../self-check-a1.md)

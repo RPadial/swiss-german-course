@@ -4,6 +4,7 @@
 Usage:
     python3 tools/check_lessons.py              # every lesson and module
     python3 tools/check_lessons.py m00          # one module
+    python3 tools/check_lessons.py a1           # a level's self-check lesson
 
 Exit code 0 when everything passes, 1 otherwise. Spelling quality, content accuracy,
 Spanish tips and the single <details> block are checked by hand.
@@ -15,15 +16,16 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-from lessons import (COURSE, LESSON_FILE_RE, MODULE_DIR_RE, ROOT, VOCAB_HEADER, header_value,
-                     lesson_files, load_lesson, vocab_table)
+from lessons import (COURSE, LESSON_FILE_RE, MODULE_DIR_RE, ROOT, SELF_CHECK_RE, VOCAB_HEADER,
+                     header_value, lesson_files, load_lesson, self_check_files, vocab_table)
 
 SECTIONS = {
     "standard": ["Dialogue", "Vocabulary", "How it works", "Practice", "Self-check"],
     "reading": ["The text", "Vocabulary", "How it works", "Practice", "Self-check"],
     "review": ["Recall", "Listen again", "Mixed role-play", "Module goal check", "Real-life mission"],
+    "self-check": ["Part A", "Part B1", "Part B2", "Part B3", "What next"],
 }
-TOTAL = 25
+TOTALS = {"self-check": 45}  # every other kind: 25
 CLIP_RE = re.compile(r"🎧 \[(?P<source>[^\]]+?) – \"(?P<title>[^\"]+)\" @ (?P<ts>\d+:\d{2})\]\((?P<url>[^)]+)\)")
 LINK_RE = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)\)")
 
@@ -50,12 +52,17 @@ def check_lesson(path: Path, domains: set[str]) -> list[str]:
     level_dir, module_dir = path.parent.parent.name, path.parent.name
 
     # 1. name, place, header
-    if level_dir not in ("a1", "a2") or not MODULE_DIR_RE.match(module_dir) or not LESSON_FILE_RE.match(path.name):
+    sc = SELF_CHECK_RE.match(path.name)
+    if sc:
+        if sc.group(1) != module_dir or module_dir not in ("a1", "a2"):
+            return [f"{rel}: name or place does not follow BLUEPRINT §9"]
+    elif level_dir not in ("a1", "a2") or not MODULE_DIR_RE.match(module_dir) or not LESSON_FILE_RE.match(path.name):
         return [f"{rel}: name or place does not follow BLUEPRINT §9"]
     lesson = load_lesson(path)
     first = lesson.lines[0] if lesson.lines else ""
-    if not first.startswith(f"# M{lesson.module} · L{lesson.lesson} · "):
-        errs.append(f"{rel}:1: title must start with '# M{lesson.module} · L{lesson.lesson} · '")
+    title = f"# {lesson.level} · Self-check · " if sc else f"# M{lesson.module} · L{lesson.lesson} · "
+    if not first.startswith(title):
+        errs.append(f"{rel}:1: title must start with '{title}'")
     quote = "\n".join(l for l in lesson.lines[:8] if l.startswith(">"))
     if "⏱️" not in quote:
         errs.append(f"{rel}: header has no ⏱️ time")
@@ -67,7 +74,7 @@ def check_lesson(path: Path, domains: set[str]) -> list[str]:
     if not dc or not (dc.startswith("⚠️ not yet checked") or re.match(r"✅ checked by a native speaker, \d{4}-\d{2}-\d{2}", dc)):
         errs.append(f"{rel}: header needs '**Dialect check**: ⚠️ not yet checked' or '✅ checked by a native speaker, YYYY-MM-DD'")
 
-    # 2. sections in order, ⏱️ on each, total 25
+    # 2. sections in order, ⏱️ on each, total 25 (45 for a self-check)
     heads = [(i, l) for i, l in enumerate(lesson.lines) if l.startswith("## ")]
     expected = SECTIONS[lesson.kind]
     names = [l for _, l in heads]
@@ -80,8 +87,9 @@ def check_lesson(path: Path, domains: set[str]) -> list[str]:
             errs.append(f"{rel}:{i + 1}: section heading has no '(⏱️ N min)'")
         else:
             total += int(m.group(1))
-    if total != TOTAL:
-        errs.append(f"{rel}: section times add up to {total} min, not {TOTAL}")
+    want = TOTALS.get(lesson.kind, 25)
+    if total != want:
+        errs.append(f"{rel}: section times add up to {total} min, not {want}")
 
     # 3. no sharp s
     for i, l in enumerate(lesson.lines):
@@ -108,9 +116,9 @@ def check_lesson(path: Path, domains: set[str]) -> list[str]:
 
     # 5. vocabulary table
     header, rows = vocab_table(lesson)
-    if lesson.kind == "review":
+    if lesson.kind in ("review", "self-check"):
         if header is not None:
-            errs.append(f"{rel}: review lessons have no vocabulary table")
+            errs.append(f"{rel}: {lesson.kind} lessons have no vocabulary table")
     else:
         if header != VOCAB_HEADER:
             errs.append(f"{rel}: vocabulary header must be {' | '.join(VOCAB_HEADER)} (found {header})")
@@ -126,8 +134,9 @@ def check_lesson(path: Path, domains: set[str]) -> list[str]:
 
     # 6. footer and relative links
     tail = [l for l in lesson.lines if l.strip()][-1]
-    if not (tail.startswith("← ") and "↑ [module](README.md)" in tail and tail.endswith("→")):
-        errs.append(f"{rel}: last line must be the footer '← … · ↑ [module](README.md) · … →'")
+    up = "↑ [course home](../../README.md)" if sc else "↑ [module](README.md)"
+    if not (tail.startswith("← ") and up in tail and tail.endswith("→")):
+        errs.append(f"{rel}: last line must be the footer '← … · {up} · … →'")
     for i, l in enumerate(lesson.lines):
         for url in LINK_RE.findall(l):
             if url.startswith(("http", "mailto:", "#")):
@@ -170,8 +179,10 @@ def check_module(module_dir: Path) -> list[str]:
 def main() -> int:
     domains = allowed_domains()
     modules = sorted(p for p in COURSE.glob("a*/m*") if p.is_dir())
+    checks = self_check_files()
     if len(sys.argv) > 1:
         modules = [m for m in modules if m.name[:3] in sys.argv[1:]]
+        checks = [c for c in checks if c.parent.name in sys.argv[1:]]
     errs: list[str] = []
     count = 0
     for m in modules:
@@ -179,6 +190,9 @@ def main() -> int:
             errs += check_lesson(f, domains)
             count += 1
         errs += check_module(m)
+    for c in checks:
+        errs += check_lesson(c, domains)
+        count += 1
     for e in errs:
         print(e)
     print(f"\n{count} lessons in {len(modules)} module(s) checked: {'OK' if not errs else f'{len(errs)} problem(s)'}")

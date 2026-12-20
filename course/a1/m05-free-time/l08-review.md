@@ -102,4 +102,4 @@ If you can't tick an item, redo that lesson's practice section before the A1 sel
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: organise one real get-together (a coffee, a dinner or a hike) entirely in dialect, from the invitation to the toast.
 
-← [previous lesson](l07-reading-event.md) · ↑ [module](README.md) · [next lesson: A1 self-check (not written yet)](../../../README.md#a1-modules-0005) →
+← [previous lesson](l07-reading-event.md) · ↑ [module](README.md) · [next lesson: A1 self-check](../self-check-a1.md) →

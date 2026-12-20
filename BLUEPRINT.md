@@ -163,6 +163,7 @@ No vocabulary table and no new Anki notes.
 
 - **Part A**: 15–20 "I can…" statements (🗣️ listening, 🗣️ speaking, 📝 reading), drawn from the module goals and CEFR A1/A2 (paraphrased). Each statement links to its module.
 - **Part B**: one listening clip with questions; one 📝 DE notice to read; one role-play the learner **records on their phone** for the next tutor hour.
+- Sections, in order (the checker uses these names): 1. Part A: "I can…" (⏱️ 15) · 2. Part B1: Listening (⏱️ 10) · 3. Part B2: Reading (⏱️ 8) · 4. Part B3: Record a role-play (⏱️ 10) · 5. What next (⏱️ 2). File: `course/a<n>/self-check-a<n>.md`, title `# A1 · Self-check · …`, footer `↑ [course home](../../README.md)`.
 - Each statement is rated **✅ confident / 🟡 sometimes / ❌ not yet**, with no numeric score. If ≥ ⅓ of a module's statements are ❌, redo that module's review lesson before moving on. The learner is never blocked from the next level.
 
 ## 6. Sources and audio
@@ -261,7 +262,7 @@ wayfinder/                        planning map and decisions
 
 ## 11. Known gaps to keep in mind while writing
 
-- The CEFR paraphrases were not checked against the official PDF (it could not be downloaded). Check them before writing the self-check lessons.
+- The CEFR paraphrases: the A1 self-assessment grid wording was checked on 2026-12-20 against the official grid (Europass copy, © EU and Council of Europe; coe.int still answers HTTP 403 to automated fetching). The Companion Volume scales in the CEFR research are still unchecked; check the A2 grid row before writing the A2 self-check.
 - Zurich pronoun, dative-article and clitic forms need the native reviewer.
 - *Uf Widerluege* has no primary Zurich source; prefer *Adie* / *Tschau* until it is confirmed.
 - Swiss DE *ich bin gesessen* (perfect with *sein*): confirm in the Variantenwörterbuch before teaching it.

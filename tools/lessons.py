@@ -17,6 +17,7 @@ NO_ZH = {"–", "-", "—", ""}
 
 MODULE_DIR_RE = re.compile(r"^m(\d{2})-[a-z0-9-]+$")
 LESSON_FILE_RE = re.compile(r"^l(\d{2})-(reading-)?[a-z0-9-]+\.md$")
+SELF_CHECK_RE = re.compile(r"^self-check-(a\d)\.md$")
 
 
 @dataclass
@@ -36,7 +37,7 @@ class Lesson:
     level: str  # "A1" / "A2"
     module: str  # "00"
     lesson: str  # "01"
-    kind: str  # standard | reading | review
+    kind: str  # standard | reading | review | self-check
     text: str
     lines: list[str] = field(default_factory=list)
 
@@ -52,6 +53,8 @@ class Lesson:
 
 def lesson_kind(path: Path) -> str:
     name = path.name
+    if SELF_CHECK_RE.match(name):
+        return "self-check"
     if re.match(r"^l\d{2}-review\.md$", name):
         return "review"
     if re.match(r"^l\d{2}-reading-", name):
@@ -61,6 +64,8 @@ def lesson_kind(path: Path) -> str:
 
 def load_lesson(path: Path) -> Lesson:
     text = path.read_text(encoding="utf-8")
+    if SELF_CHECK_RE.match(path.name):  # level-end lesson: course/a1/self-check-a1.md
+        return Lesson(path, path.parent.name.upper(), "", "", "self-check", text, text.splitlines())
     level = path.parent.parent.name.upper()
     module = MODULE_DIR_RE.match(path.parent.name).group(1)
     lesson = path.name[1:3]
@@ -73,6 +78,10 @@ def lesson_files(module_dir: Path | None = None) -> list[Path]:
     for d in dirs:
         out += sorted(p for p in d.glob("l*.md"))
     return out
+
+
+def self_check_files() -> list[Path]:
+    return sorted(p for p in COURSE.glob("a*/self-check-*.md"))
 
 
 def header_value(text: str, key: str) -> str | None:

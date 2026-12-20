@@ -19,6 +19,7 @@ Rules: link only, never re-host; quotes at most one sentence, with attribution; 
 | Migros – weekly offers | 📝 DE | https://www.migros.ch/de/offers/home | migros.ch | Free | Commercial website | Link as a real example of offer flyers | 2026-12-20: blocks automated checks (HTTP 403); check by hand |
 | Kanton Zürich – Willkommen (newcomer information) | 📝 DE | https://www.zh.ch/de/migration-integration/willkommen/deutsch/ankommen.html | zh.ch | Free | Official website | Link as a real example of official texts | 2026-12-20 |
 | ZVV – Abos und Tickets (Zurich public transport fares) | 📝 DE | https://www.zvv.ch/de/abos-und-tickets.html | zvv.ch | Free | Official website of the Zurich transport network | Link as a real example of fare information | 2026-12-20 |
+| Europass – CEFR self-assessment grid (official A1–C2 "I can…" descriptors, PDF) | 📝 DE, 🗣️ ZH (level descriptors) | https://europass.europa.eu/system/files/2020-05/CEFR%20self-assessment%20grid%20EN.pdf | europass.europa.eu | Free | © European Union and Council of Europe | Link; self-check statements paraphrase it (coe.int blocks automated fetching, so this copy was used to check the wording) | 2026-12-20 |
 
 ## Optional extras (paid, never required)
 
