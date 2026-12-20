@@ -5,6 +5,8 @@ title: Züritüütsch course for a Spanish speaker moving to Zurich
 
 ## Destination
 
+> ✅ **Reached 2026-12-20**: the locked blueprint is [BLUEPRINT.md](../BLUEPRINT.md). No open tickets remain; lesson writing is the next effort.
+
 A **locked course blueprint**: levels, a module list with a goal for each module, a fixed lesson template, spelling and pronunciation conventions, the flashcard format, and rules for using sources. Together these are enough to write every lesson as `.md` without deciding anything else. Writing the lessons happens after this map, not inside it.
 
 ## Notes
@@ -35,6 +37,7 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 - [How will dialect content be checked for accuracy?](tickets/009-dialect-accuracy-check.md): a paid Zurich tutor checks one review sheet per module; pre-checks against the linked clip and references; lesson status ⚠️/✅ plus inline ⚠️; study allowed before the check (tag `zh::unchecked`); a stable `#` ID column (this amends the Anki decision).
 - [What do reading, review and self-check lessons look like?](tickets/010-special-lesson-types.md): reading lesson = template with a 📄 DE text instead of the dialogue; review lesson = no new words, five recall/role-play blocks; self-check = 45 min with an "I can…" list and recorded tasks, rated ✅🟡❌, redo the module review if ≥⅓ ❌.
 - [How is the course laid out in the repo?](tickets/011-repo-layout.md): `course/a1|a2/m<nn>-<slug>/l<nn>-<slug>.md` with module READMEs and review sheets; `course/start/` for the sound key and Anki setup; `anki/`, `tools/`, `reference/sources.md`; zero-padded IDs everywhere (amends Anki and dialect check); footer navigation.
+- [When is a lesson or module "done"?](tickets/012-definition-of-done.md): lesson/module/level checklists, mechanical items checked by a `tools/` script and the rest by hand; everything consolidated in [BLUEPRINT.md](../BLUEPRINT.md).
 
 ## Not yet specified
 
