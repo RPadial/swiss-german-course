@@ -56,3 +56,6 @@ The single list of outside resources a lesson is allowed to link to, each with i
 
 **Optional extra**
 A resource (usually paid) that is suggested but never required to complete a lesson.
+
+**Real-life mission**
+The last item of every lesson: one concrete task to do in Zurich using that lesson's phrases.

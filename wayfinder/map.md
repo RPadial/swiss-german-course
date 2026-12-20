@@ -30,10 +30,10 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 - [Which spelling and pronunciation notation will the course use?](tickets/004-spelling-and-pronunciation-notation.md): practical Dieth with è and loanwords in source spelling, plus chat variants for recognition; one sound key with Spanish hints; Swiss Standard German with ss; 🗣️ ZH / 📝 DE labels, dialect first.
 - [What are the levels, modules and lesson count?](tickets/005-levels-and-modules.md): about 118 lessons at 3/week; A1 = Modules 0–5 (arrival kit to free time), A2 = Modules 6–12 (past tense to Zurich social life); both tracks in every lesson; a review per module and a self-check per level; the 12-step grammar backbone.
 - [How may lessons use outside sources?](tickets/008-source-use-rules.md): link only, free resources only; default sources are Swiss German for Beginners (dialect, by timestamp) and Nicos Weg + DWDS (Standard German); at least one dialect clip per lesson; one source list with last-checked dates; a link-rot policy.
+- [What does a lesson look like?](tickets/006-lesson-template.md): textbook template (dialogue table → vocabulary → how it works → practice with a hidden answer key → self-check → Anki pointer → real-life mission), ⏱️ per section.
 
 ## Not yet specified
 
-- **Review and self-assessment format**: what a review lesson and an "I can…" self-check lesson contain, and whether self-checks are scored. The cadence is decided (module-end review, level-end self-check); the format probably follows from the lesson template.
 - **Repo layout and naming**: folder structure for levels, modules and lessons, plus where the Anki CSVs, the source list and the sound key live.
 - **Writing workflow**: how lessons get written after the map (order, batch size, quality checklist). This may stay outside the map if it's pure execution.
 
