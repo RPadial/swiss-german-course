@@ -32,6 +32,7 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 - [How may lessons use outside sources?](tickets/008-source-use-rules.md): link only, free resources only; default sources are Swiss German for Beginners (dialect, by timestamp) and Nicos Weg + DWDS (Standard German); at least one dialect clip per lesson; one source list with last-checked dates; a link-rot policy.
 - [What does a lesson look like?](tickets/006-lesson-template.md): textbook template (dialogue table → vocabulary → how it works → practice with a hidden answer key → self-check → Anki pointer → real-life mission), ⏱️ per section.
 - [What format do vocabulary tables and the Anki CSV use?](tickets/007-anki-export.md): lesson tables are the source and the CSVs are generated per module; two cards (recognise ZH, produce from a Spanish prompt) with DE on the back; a custom note type with a one-page setup guide; hierarchical tags.
+- [How will dialect content be checked for accuracy?](tickets/009-dialect-accuracy-check.md): a paid Zurich tutor checks one review sheet per module; pre-checks against the linked clip and references; lesson status ⚠️/✅ plus inline ⚠️; study allowed before the check (tag `zh::unchecked`); a stable `#` ID column (this amends the Anki decision).
 
 ## Not yet specified
 

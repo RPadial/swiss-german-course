@@ -65,3 +65,9 @@ The table in each lesson listing its words and key phrases. It is the only place
 
 **Recognise card / Produce card**
 The two flashcards made from each vocabulary row: 🗣️ ZH → meaning, and Spanish prompt → 🗣️ ZH.
+
+**Review sheet**
+The per-module list of every 🗣️ ZH form, given to a native speaker to check.
+
+**Dialect check status**
+A lesson's state: ⚠️ not yet checked, or ✅ checked by a native speaker. An individual form can also carry an inline ⚠️ when it is doubtful.

@@ -30,3 +30,10 @@ Decided with the learner (grilling, 2026-12-20), building on [What does a lesson
    - tab-separated UTF-8 with Anki file headers (`#separator:tab`, `#notetype:Züritüütsch`, `#deck:Züritüütsch`, `#tags column:<n>`)
 7. **DWDS field**: auto-generated link `https://www.dwds.de/wb/<word>` for **single-word** 📝 DE entries only (articles stripped); it stays empty for phrases.
 8. **Custom note type** `Züritüütsch` with fields ZH, DE, EN, ES, Notes, DWDS and the two card templates. A one-page **Anki setup guide** in the course gives copy-paste templates, so the learner creates the note type once.
+
+### Amendment (2026-12-20)
+
+Changed by [How will dialect content be checked for accuracy?](009-dialect-accuracy-check.md):
+- The vocabulary table gains a first column `#` with stable row numbers.
+- The note type's first field is now `ID` (`m<n>-l<nn>-<#>`), so the fields are ID, ZH, DE, EN, ES, Notes, DWDS.
+- Notes from modules not yet checked by a native speaker carry the extra tag `zh::unchecked`.
