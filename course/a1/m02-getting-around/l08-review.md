@@ -100,4 +100,4 @@ If you can't tick an item, redo that lesson's practice section before starting M
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: make a day trip by train (Winterthur, Baden or Lucerne). Buy the ticket at a counter, ask one person the way, and send one voice message to a friend saying when you arrive.
 
-← [previous lesson](l07-reading-fares.md) · ↑ [module](README.md) · [next lesson: Module 03 (not written yet)](../../../README.md#a1-modules-0005) →
+← [previous lesson](l07-reading-fares.md) · ↑ [module](README.md) · [next lesson](../m03-home-and-neighbours/l01-flat.md) →

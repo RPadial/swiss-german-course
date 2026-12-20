@@ -1,0 +1,103 @@
+#separator:tab
+#notetype:Züritüütsch
+#deck:Züritüütsch
+#tags column:8
+m03-l01-01	d Wonig	die Wohnung	flat, apartment	el piso		https://www.dwds.de/wb/Wohnung	zh::A1::m03::l01 zh::unchecked
+m03-l01-02	s Zimmer	das Zimmer	room	la habitación	plural the same	https://www.dwds.de/wb/Zimmer	zh::A1::m03::l01 zh::unchecked
+m03-l01-03	drüüehalb Zimmer	dreieinhalb Zimmer	three and a half rooms	tres habitaciones y media	⚠️ doubtful form, to be checked. how flats are sized; see section 3		zh::A1::m03::l01 zh::unchecked
+m03-l01-04	es git …	es gibt …	there is / there are …	hay …	Git s …? = Is there …?		zh::A1::m03::l01 zh::unchecked
+m03-l01-05	d Chuchi	die Küche	kitchen	la cocina		https://www.dwds.de/wb/Küche	zh::A1::m03::l01 zh::unchecked
+m03-l01-06	s Badzimmer	das Badezimmer	bathroom	el baño	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Badezimmer	zh::A1::m03::l01 zh::unchecked
+m03-l01-07	s Schlaafzimmer	das Schlafzimmer	bedroom	el dormitorio		https://www.dwds.de/wb/Schlafzimmer	zh::A1::m03::l01 zh::unchecked
+m03-l01-08	s Wonzimmer	das Wohnzimmer	living room	el salón		https://www.dwds.de/wb/Wohnzimmer	zh::A1::m03::l01 zh::unchecked
+m03-l01-09	de Balkon	der Balkon	balcony	el balcón		https://www.dwds.de/wb/Balkon	zh::A1::m03::l01 zh::unchecked
+m03-l01-10	de Chäller	der Keller	basement, cellar	el sótano, el trastero	every flat usually has a cellar room	https://www.dwds.de/wb/Keller	zh::A1::m03::l01 zh::unchecked
+m03-l01-11	d Wöschchuchi	die Waschküche	(shared) laundry room	la lavandería (común)	⚠️ doubtful form, to be checked. literally "washing kitchen"	https://www.dwds.de/wb/Waschküche	zh::A1::m03::l01 zh::unchecked
+m03-l01-12	d Wöschmaschine	die Waschmaschine	washing machine	la lavadora	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Waschmaschine	zh::A1::m03::l01 zh::unchecked
+m03-l01-13	de Chreis	der Kreis	district (of Zurich)	el distrito	Zurich has 12: Chreis äis to Chreis zwölf	https://www.dwds.de/wb/Kreis	zh::A1::m03::l01 zh::unchecked
+m03-l01-14	gross / chlii	gross / klein	big / small	grande / pequeño	en chliine Balkon before a noun		zh::A1::m03::l01 zh::unchecked
+m03-l01-15	nöi / alt	neu / alt	new / old	nuevo / viejo			zh::A1::m03::l01 zh::unchecked
+m03-l02-01	de Nachber	der Nachbar	neighbour (man)	el vecino	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Nachbar	zh::A1::m03::l02 zh::unchecked
+m03-l02-02	d Nachbarin	die Nachbarin	neighbour (woman)	la vecina	⚠️ doubtful form, to be checked. plural d Nachbere	https://www.dwds.de/wb/Nachbarin	zh::A1::m03::l02 zh::unchecked
+m03-l02-03	s Huus	das Haus	house, building	la casa, el edificio	also a block of flats	https://www.dwds.de/wb/Haus	zh::A1::m03::l02 zh::unchecked
+m03-l02-04	de Stock	der Stock	floor, storey	el piso, la planta		https://www.dwds.de/wb/Stock	zh::A1::m03::l02 zh::unchecked
+m03-l02-05	s Parterre	das Parterre / das Erdgeschoss	ground floor	la planta baja	from French; say par-terr		zh::A1::m03::l02 zh::unchecked
+m03-l02-06	im èrschte Stock	im ersten Stock	on the first floor	en el primer piso	⚠️ doubtful form, to be checked.		zh::A1::m03::l02 zh::unchecked
+m03-l02-07	im dritte Stock	im dritten Stock	on the third floor	en el tercer piso	⚠️ doubtful form, to be checked.		zh::A1::m03::l02 zh::unchecked
+m03-l02-08	Sind Si nöi da?	Sind Sie neu hier?	Are you new here?	¿Es usted nuevo/a aquí?			zh::A1::m03::l02 zh::unchecked
+m03-l02-09	eläi	allein	alone	solo/a	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/allein	zh::A1::m03::l02 zh::unchecked
+m03-l02-10	Willkomme!	Willkommen!	Welcome!	¡Bienvenido/a!	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Willkommen	zh::A1::m03::l02 zh::unchecked
+m03-l02-11	Mir chönd Du säge.	Wir können uns duzen.	We can say du (to each other).	Podemos tutearnos.	⚠️ doubtful form, to be checked. the offer to switch to du		zh::A1::m03::l02 zh::unchecked
+m03-l02-12	unde / obe	unten / oben	downstairs / upstairs	abajo / arriba			zh::A1::m03::l02 zh::unchecked
+m03-l02-13	bruuche	brauchen	to need	necesitar	du bruuchsch	https://www.dwds.de/wb/brauchen	zh::A1::m03::l02 zh::unchecked
+m03-l02-14	Das isch lieb!	Das ist lieb!	That's kind!	¡Qué amable!			zh::A1::m03::l02 zh::unchecked
+m03-l03-01	de Mäntig	der Montag	Monday	el lunes	⚠️ doubtful form, to be checked. am Mäntig = on Monday	https://www.dwds.de/wb/Montag	zh::A1::m03::l03 zh::unchecked
+m03-l03-02	de Ziischtig	der Dienstag	Tuesday	el martes	an old name, very different from DE	https://www.dwds.de/wb/Dienstag	zh::A1::m03::l03 zh::unchecked
+m03-l03-03	de Mittwuch	der Mittwoch	Wednesday	el miércoles		https://www.dwds.de/wb/Mittwoch	zh::A1::m03::l03 zh::unchecked
+m03-l03-04	de Dunschtig	der Donnerstag	Thursday	el jueves		https://www.dwds.de/wb/Donnerstag	zh::A1::m03::l03 zh::unchecked
+m03-l03-05	de Friitig	der Freitag	Friday	el viernes		https://www.dwds.de/wb/Freitag	zh::A1::m03::l03 zh::unchecked
+m03-l03-06	de Sunntig	der Sonntag	Sunday	el domingo	de Samschtig from M02	https://www.dwds.de/wb/Sonntag	zh::A1::m03::l03 zh::unchecked
+m03-l03-07	d Wuche	die Woche	week	la semana	alli zwäi Wuche = every two weeks	https://www.dwds.de/wb/Woche	zh::A1::m03::l03 zh::unchecked
+m03-l03-08	de Abfall	der Abfall	rubbish	la basura		https://www.dwds.de/wb/Abfall	zh::A1::m03::l03 zh::unchecked
+m03-l03-09	de Züri-Sack	der Züri-Sack	official City of Zurich rubbish bag	la bolsa oficial de basura	⚠️ doubtful form, to be checked. the price of the bag pays for the collection; other towns have their own bags	https://www.dwds.de/wb/Züri-Sack	zh::A1::m03::l03 zh::unchecked
+m03-l03-10	s Papier / de Karton	das Papier / der Karton	paper / cardboard	el papel / el cartón	tie them in bundles		zh::A1::m03::l03 zh::unchecked
+m03-l03-11	s Glas	das Glas	glass	el vidrio		https://www.dwds.de/wb/Glas	zh::A1::m03::l03 zh::unchecked
+m03-l03-12	s PET	das PET	plastic drink bottles	las botellas de plástico	say pe-e-te	https://www.dwds.de/wb/PET	zh::A1::m03::l03 zh::unchecked
+m03-l03-13	d Sammelstell	die Sammelstelle	collection point	el punto de reciclaje	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Sammelstelle	zh::A1::m03::l03 zh::unchecked
+m03-l03-14	zruggbringe	zurückbringen	to take back	devolver	⚠️ doubtful form, to be checked. Ich bring s PET zrugg.	https://www.dwds.de/wb/zurückbringen	zh::A1::m03::l03 zh::unchecked
+m03-l03-15	use	hinaus / raus	out(side)	afuera	de Sack usestelle = put the bag out		zh::A1::m03::l03 zh::unchecked
+m03-l04-01	dörfe	dürfen	may, to be allowed to	poder (tener permiso)	⚠️ doubtful form, to be checked. ich dörf, du dörfsch; see section 3	https://www.dwds.de/wb/dürfen	zh::A1::m03::l04 zh::unchecked
+m03-l04-02	Dörf ich …?	Darf ich …?	May I …?	¿Puedo …?	⚠️ doubtful form, to be checked. verb at the end: Dörf ich hüt wäsche?		zh::A1::m03::l04 zh::unchecked
+m03-l04-03	Mer dörf nöd …	Man darf nicht …	You're not allowed to …	No se puede …	⚠️ doubtful form, to be checked. rules for everyone		zh::A1::m03::l04 zh::unchecked
+m03-l04-04	wäsche	waschen	to do the washing, to wash	lavar (la ropa)		https://www.dwds.de/wb/waschen	zh::A1::m03::l04 zh::unchecked
+m03-l04-05	d Wösch	die Wäsche	laundry, washing	la colada, la ropa sucia	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Wäsche	zh::A1::m03::l04 zh::unchecked
+m03-l04-06	de Wöschtag	der Waschtag	(your) washing day	el día de lavandería	⚠️ doubtful form, to be checked. each flat has its days on a rota	https://www.dwds.de/wb/Waschtag	zh::A1::m03::l04 zh::unchecked
+m03-l04-07	de Plan	der Plan	rota, schedule	el turno, el calendario	de Wöschplan	https://www.dwds.de/wb/Plan	zh::A1::m03::l04 zh::unchecked
+m03-l04-08	de Tumbler	der Tumbler	tumble dryer	la secadora	English loan; Germany says Trockner	https://www.dwds.de/wb/Tumbler	zh::A1::m03::l04 zh::unchecked
+m03-l04-09	de Tröchniruum	der Trocknungsraum	drying room	el tendedero (cuarto)	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Trocknungsraum	zh::A1::m03::l04 zh::unchecked
+m03-l04-10	uufhänke	aufhängen	to hang up	tender	⚠️ doubtful form, to be checked. Ich häng d Wösch uuf.	https://www.dwds.de/wb/aufhängen	zh::A1::m03::l04 zh::unchecked
+m03-l04-11	putze	putzen	to clean	limpiar		https://www.dwds.de/wb/putzen	zh::A1::m03::l04 zh::unchecked
+m03-l04-12	de Filter	der Filter	(lint) filter	el filtro		https://www.dwds.de/wb/Filter	zh::A1::m03::l04 zh::unchecked
+m03-l04-13	nachher	nachher	afterwards	después		https://www.dwds.de/wb/nachher	zh::A1::m03::l04 zh::unchecked
+m03-l04-14	natürli	natürlich	of course	por supuesto		https://www.dwds.de/wb/natürlich	zh::A1::m03::l04 zh::unchecked
+m03-l04-15	min …	mein …	my …	mi …	min Wöschtag; learn as a phrase for now		zh::A1::m03::l04 zh::unchecked
+m03-l05-01	d Nachtrueh	die Nachtruhe	quiet hours (at night)	las horas de silencio	⚠️ doubtful form, to be checked. often 22:00–7:00; check your house rules	https://www.dwds.de/wb/Nachtruhe	zh::A1::m03::l05 zh::unchecked
+m03-l05-02	d Rueh	die Ruhe	peace and quiet	la tranquilidad	Rueh, bitte!	https://www.dwds.de/wb/Ruhe	zh::A1::m03::l05 zh::unchecked
+m03-l05-03	luut	laut	loud	ruidoso, alto	z luut = too loud	https://www.dwds.de/wb/laut	zh::A1::m03::l05 zh::unchecked
+m03-l05-04	liislig	leise	quiet(ly)	bajo, silencioso	⚠️ doubtful form, to be checked. liisliger = quieter	https://www.dwds.de/wb/leise	zh::A1::m03::l05 zh::unchecked
+m03-l05-05	müese	müssen	must, to have to	tener que	ich mues, du muesch; see section 3	https://www.dwds.de/wb/müssen	zh::A1::m03::l05 zh::unchecked
+m03-l05-06	Ich mues …	Ich muss …	I have to …	Tengo que …	verb at the end		zh::A1::m03::l05 zh::unchecked
+m03-l05-07	Mer mues …	Man muss …	You have to … (people in general)	Hay que …	mer = "one", "people"		zh::A1::m03::l05 zh::unchecked
+m03-l05-08	uufstaa	aufstehen	to get up	levantarse	⚠️ doubtful form, to be checked. Ich staa am sibni uuf.	https://www.dwds.de/wb/aufstehen	zh::A1::m03::l05 zh::unchecked
+m03-l05-09	Das tuet mer läid!	Das tut mir leid!	I'm sorry!	¡Lo siento!	⚠️ doubtful form, to be checked. for real apologies; Äxgüsi for small things		zh::A1::m03::l05 zh::unchecked
+m03-l05-10	d Musig	die Musik	music	la música	stress on Mu-	https://www.dwds.de/wb/Musik	zh::A1::m03::l05 zh::unchecked
+m03-l05-11	Guet Nacht!	Gute Nacht!	Good night!	¡Buenas noches!	when going to bed		zh::A1::m03::l05 zh::unchecked
+m03-l05-12	de Herr … / d Frau …	Herr … / Frau …	Mr … / Ms …	el señor … / la señora …	with Si		zh::A1::m03::l05 zh::unchecked
+m03-l06-01	de Abwart	der Hauswart	caretaker	el portero, el conserje	⚠️ doubtful form, to be checked. very common Swiss word; Hauswart in writing	https://www.dwds.de/wb/Hauswart	zh::A1::m03::l06 zh::unchecked
+m03-l06-02	Da isch …	Hier ist …	This is … (on the phone)	Soy … / Habla …	not Ich bi …		zh::A1::m03::l06 zh::unchecked
+m03-l06-03	Was isch los?	Was ist los?	What's the matter?	¿Qué pasa?			zh::A1::m03::l06 zh::unchecked
+m03-l06-04	… gaat nöd.	… funktioniert nicht.	… doesn't work.	… no funciona.	⚠️ doubtful form, to be checked. s Liecht gaat nöd = the light doesn't work		zh::A1::m03::l06 zh::unchecked
+m03-l06-05	kaputt	kaputt	broken	roto	D Wöschmaschine isch kaputt.	https://www.dwds.de/wb/kaputt	zh::A1::m03::l06 zh::unchecked
+m03-l06-06	d Heizig	die Heizung	heating	la calefacción	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Heizung	zh::A1::m03::l06 zh::unchecked
+m03-l06-07	s Liecht	das Licht	light	la luz	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Licht	zh::A1::m03::l06 zh::unchecked
+m03-l06-08	Es tropft.	Es tropft.	It's dripping.	Gotea.	a tap, the ceiling …		zh::A1::m03::l06 zh::unchecked
+m03-l06-09	sit wänn?	seit wann?	since when?	¿desde cuándo?	⚠️ doubtful form, to be checked.		zh::A1::m03::l06 zh::unchecked
+m03-l06-10	wèr	wer	who	quién	⚠️ doubtful form, to be checked. open è	https://www.dwds.de/wb/wer	zh::A1::m03::l06 zh::unchecked
+m03-l06-11	wieso	warum / wieso	why	por qué	⚠️ doubtful form, to be checked.		zh::A1::m03::l06 zh::unchecked
+m03-l06-12	dihäi	zu Hause	at home	en casa	⚠️ doubtful form, to be checked. häi = (to) home, M02		zh::A1::m03::l06 zh::unchecked
+m03-l06-13	Ich chume go luege.	Ich komme schauen.	I'll come and have a look.	Vengo a mirar.	go + verb, M02		zh::A1::m03::l06 zh::unchecked
+m03-l06-14	oje	oje	oh dear	ay, vaya		https://www.dwds.de/wb/oje	zh::A1::m03::l06 zh::unchecked
+m03-l07-01	d Hausornig	die Hausordnung	house rules	el reglamento de la comunidad	⚠️ doubtful form, to be checked. part of your rental contract	https://www.dwds.de/wb/Hausordnung	zh::A1::m03::l07 zh::unchecked
+m03-l07-02		die Ruhezeiten	quiet hours	las horas de silencio		https://www.dwds.de/wb/Ruhezeiten	zh::A1::m03::l07 zh::unchecked
+m03-l07-03		an Sonn- und Feiertagen	on Sundays and public holidays	domingos y festivos			zh::A1::m03::l07 zh::unchecked
+m03-l07-04		ganztags	all day	todo el día		https://www.dwds.de/wb/ganztags	zh::A1::m03::l07 zh::unchecked
+m03-l07-05		auf Zimmerlautstärke	at a volume that stays in the room	a volumen bajo			zh::A1::m03::l07 zh::unchecked
+m03-l07-06		gemäss	according to	según	Swiss ss	https://www.dwds.de/wb/gemäss	zh::A1::m03::l07 zh::unchecked
+m03-l07-07		nach Absprache	by arrangement	previo acuerdo			zh::A1::m03::l07 zh::unchecked
+m03-l07-08	s Stägehuus	das Treppenhaus	stairwell	la escalera (del edificio)	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Treppenhaus	zh::A1::m03::l07 zh::unchecked
+m03-l07-09		gehören in …	belong in …	van en …			zh::A1::m03::l07 zh::unchecked
+m03-l07-10	de Chinderwage	der Kinderwagen	pram, pushchair	el cochecito	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Kinderwagen	zh::A1::m03::l07 zh::unchecked
+m03-l07-11		der Kehricht	household rubbish	la basura doméstica	Swiss official word	https://www.dwds.de/wb/Kehricht	zh::A1::m03::l07 zh::unchecked
+m03-l07-12	lüfte	lüften	to air (a room)	ventilar		https://www.dwds.de/wb/lüften	zh::A1::m03::l07 zh::unchecked
+m03-l07-13		gekippt	tilted open	abatida (ventana)	Swiss windows open two ways	https://www.dwds.de/wb/gekippt	zh::A1::m03::l07 zh::unchecked
+m03-l07-14	grilliere	grillieren	to barbecue	hacer barbacoa	Swiss; Germany says grillen	https://www.dwds.de/wb/grillieren	zh::A1::m03::l07 zh::unchecked
