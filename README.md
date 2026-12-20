@@ -35,7 +35,7 @@ A self-study course to reach about **A2** in spoken and heard Zurich German (�
 | 02 | [Getting around](course/a1/m02-getting-around/README.md) | …buy tickets, understand transport announcements and ask the way | written · ⚠️ dialect not yet checked |
 | 03 | [Home and neighbours](course/a1/m03-home-and-neighbours/README.md) | …talk about your flat and follow building rules | written · ⚠️ dialect not yet checked |
 | 04 | [Work A1](course/a1/m04-work/README.md) | …introduce yourself and make small talk at work | written · ⚠️ dialect not yet checked |
-| 05 | Free time A1 | …accept or turn down invitations and make plans | not written yet |
+| 05 | [Free time A1](course/a1/m05-free-time/README.md) | …accept or turn down invitations and make plans | written · ⚠️ dialect not yet checked |
 | | Self-check A1 | | not written yet |
 
 ### A2 (modules 06–12)

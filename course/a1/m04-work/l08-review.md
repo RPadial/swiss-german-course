@@ -100,4 +100,4 @@ If you can't tick an item, redo that lesson's practice section before starting M
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: for one whole day at work, start every short exchange (greeting, coffee, lunch, goodbye) in dialect. Count how many you manage before anyone switches to English.
 
-← [previous lesson](l07-reading-welcome-email.md) · ↑ [module](README.md) · [next lesson: Module 05 (not written yet)](../../../README.md#a1-modules-0005) →
+← [previous lesson](l07-reading-welcome-email.md) · ↑ [module](README.md) · [next lesson](../m05-free-time/l01-invitation.md) →
