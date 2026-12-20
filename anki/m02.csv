@@ -1,0 +1,104 @@
+#separator:tab
+#notetype:Züritüütsch
+#deck:Züritüütsch
+#tags column:8
+m02-l01-01	s Billett	das Billett	ticket	el billete	Swiss word; Germany says die Fahrkarte. Stress the first syllable: bi-let	https://www.dwds.de/wb/Billett	zh::A1::m02::l01 zh::unchecked
+m02-l01-02	uf Bern	nach Bern	to Bern	a Berna	uf + town name = "to"		zh::A1::m02::l01 zh::unchecked
+m02-l01-03	äifach	einfach	single (one way)	(solo) ida	also means "simple, easy"	https://www.dwds.de/wb/einfach	zh::A1::m02::l01 zh::unchecked
+m02-l01-04	retour	retour	return	ida y vuelta	from French; say re-tuur	https://www.dwds.de/wb/retour	zh::A1::m02::l01 zh::unchecked
+m02-l01-05	erschti / zwäiti Klass	erste / zweite Klasse	first / second class	primera / segunda clase			zh::A1::m02::l01 zh::unchecked
+m02-l01-06	s Halbtax	das Halbtax	half-fare card	la tarjeta de medio precio	a yearly card: you pay half on most trains, trams and buses	https://www.dwds.de/wb/Halbtax	zh::A1::m02::l01 zh::unchecked
+m02-l01-07	s GA	das GA (Generalabonnement)	travelcard for all of Switzerland	el abono general	say gee-aa		zh::A1::m02::l01 zh::unchecked
+m02-l01-08	Ich wott …	Ich möchte … / Ich will …	I want …	Quiero …	normal and not rude at a counter		zh::A1::m02::l01 zh::unchecked
+m02-l01-09	Wänd Si …?	Wollen Sie …?	Do you want …? (formal)	¿Quiere (usted) …?			zh::A1::m02::l01 zh::unchecked
+m02-l01-10	Ich ha …	Ich habe …	I have …	Tengo …			zh::A1::m02::l01 zh::unchecked
+m02-l01-11	faare	fahren	to travel, to go (by train, tram, car, bike)	ir (en tren, coche …)	on foot is a different verb	https://www.dwds.de/wb/fahren	zh::A1::m02::l01 zh::unchecked
+m02-l01-12	de Zug	der Zug	train	el tren		https://www.dwds.de/wb/Zug	zh::A1::m02::l01 zh::unchecked
+m02-l01-13	de Billettautomat	der Billettautomat	ticket machine	la máquina de billetes		https://www.dwds.de/wb/Billettautomat	zh::A1::m02::l01 zh::unchecked
+m02-l01-14	jetzt grad	gleich jetzt	right now	ahora mismo			zh::A1::m02::l01 zh::unchecked
+m02-l02-01	s Tram	das Tram	tram	el tranvía	neuter in Switzerland; Germany says die Strassenbahn	https://www.dwds.de/wb/Tram	zh::A1::m02::l02 zh::unchecked
+m02-l02-02	de Bus	der Bus	bus	el autobús		https://www.dwds.de/wb/Bus	zh::A1::m02::l02 zh::unchecked
+m02-l02-03	gaa	gehen	to go (on foot)	ir	ich gang, du gasch; see section 3	https://www.dwds.de/wb/gehen	zh::A1::m02::l02 zh::unchecked
+m02-l02-04	Wo gasch hii?	Wohin gehst du?	Where are you going?	¿Adónde vas?	⚠️ doubtful form, to be checked.		zh::A1::m02::l02 zh::unchecked
+m02-l02-05	häi	nach Hause	home(wards)	a casa	Ich gang häi.		zh::A1::m02::l02 zh::unchecked
+m02-l02-06	uusstiige	aussteigen	to get off	bajar(se)	Ich stiig uus.	https://www.dwds.de/wb/aussteigen	zh::A1::m02::l02 zh::unchecked
+m02-l02-07	iistiige	einsteigen	to get on	subir(se)	Ich stiig ii.	https://www.dwds.de/wb/einsteigen	zh::A1::m02::l02 zh::unchecked
+m02-l02-08	umstiige	umsteigen	to change (tram, train)	hacer transbordo	Ich stiig am Central um.	https://www.dwds.de/wb/umsteigen	zh::A1::m02::l02 zh::unchecked
+m02-l02-09	wiiterfaare	weiterfahren	to stay on, ride on	seguir (en el tranvía)	Du faarsch wiiter.	https://www.dwds.de/wb/weiterfahren	zh::A1::m02::l02 zh::unchecked
+m02-l02-10	de Halt	der Halt / die Haltestelle	stop	la parada			zh::A1::m02::l02 zh::unchecked
+m02-l02-11		Nächster Halt: …	Next stop: …	Próxima parada: …	the announcement		zh::A1::m02::l02 zh::unchecked
+m02-l02-12		Endstation, bitte alle aussteigen.	Last stop, everybody off, please.	Final de trayecto, bajen todos, por favor.			zh::A1::m02::l02 zh::unchecked
+m02-l02-13	zäme	zusammen	together	juntos	from M00	https://www.dwds.de/wb/zusammen	zh::A1::m02::l02 zh::unchecked
+m02-l02-14	bis morn	bis morgen	see you tomorrow	hasta mañana	morn = tomorrow		zh::A1::m02::l02 zh::unchecked
+m02-l03-01	Wie chum ich zum …?	Wie komme ich zum …?	How do I get to …?	¿Cómo llego a …?	chum: short form of chume in questions		zh::A1::m02::l03 zh::unchecked
+m02-l03-02	rächts	rechts	(on the) right	a la derecha		https://www.dwds.de/wb/rechts	zh::A1::m02::l03 zh::unchecked
+m02-l03-03	links	links	(on the) left	a la izquierda		https://www.dwds.de/wb/links	zh::A1::m02::l03 zh::unchecked
+m02-l03-04	graduus	geradeaus	straight on	todo recto	long uu	https://www.dwds.de/wb/geradeaus	zh::A1::m02::l03 zh::unchecked
+m02-l03-05	da	hier	here	aquí	DE da often means "there"	https://www.dwds.de/wb/hier	zh::A1::m02::l03 zh::unchecked
+m02-l03-06	det	dort	there	allí	from M01	https://www.dwds.de/wb/dort	zh::A1::m02::l03 zh::unchecked
+m02-l03-07	wiit	weit	far	lejos		https://www.dwds.de/wb/weit	zh::A1::m02::l03 zh::unchecked
+m02-l03-08	nööch	nah	near	cerca	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/nah	zh::A1::m02::l03 zh::unchecked
+m02-l03-09	z Fuess	zu Fuss	on foot	a pie	walking is laufe, not "running"		zh::A1::m02::l03 zh::unchecked
+m02-l03-10	d Ampele	die Ampel	traffic lights	el semáforo		https://www.dwds.de/wb/Ampel	zh::A1::m02::l03 zh::unchecked
+m02-l03-11	d Strass	die Strasse	street	la calle		https://www.dwds.de/wb/Strasse	zh::A1::m02::l03 zh::unchecked
+m02-l03-12	de Platz	der Platz	square	la plaza		https://www.dwds.de/wb/Platz	zh::A1::m02::l03 zh::unchecked
+m02-l03-13	öppe	etwa	about, roughly	más o menos		https://www.dwds.de/wb/etwa	zh::A1::m02::l03 zh::unchecked
+m02-l03-14	d Minuute	die Minute	minute	el minuto	⚠️ doubtful form, to be checked. plural the same: füf Minuute	https://www.dwds.de/wb/Minute	zh::A1::m02::l03 zh::unchecked
+m02-l03-15	Gönd Si …!	Gehen Sie …!	Go …! (formal)	¡Vaya …!	the same form as Si gönd (you go)		zh::A1::m02::l03 zh::unchecked
+m02-l04-01	Wie spaat isch es?	Wie spät ist es?	What time is it?	¿Qué hora es?	also Was isch für Ziit?		zh::A1::m02::l04 zh::unchecked
+m02-l04-02	Es isch achti.	Es ist acht Uhr.	It's eight o'clock.	Son las ocho.	hours take -i: vieri, füfi, sächsi …		zh::A1::m02::l04 zh::unchecked
+m02-l04-03	halbi achti	halb acht	half past seven (7:30)	las siete y media	not 8:30!		zh::A1::m02::l04 zh::unchecked
+m02-l04-04	Viertel ab sibni	Viertel nach sieben	quarter past seven	las siete y cuarto	ab = past		zh::A1::m02::l04 zh::unchecked
+m02-l04-05	Viertel vor sibni	Viertel vor sieben	quarter to seven	las siete menos cuarto			zh::A1::m02::l04 zh::unchecked
+m02-l04-06	füf ab halbi achti	fünf nach halb acht	7:35	las ocho menos veinticinco			zh::A1::m02::l04 zh::unchecked
+m02-l04-07	am achti	um acht Uhr	at eight	a las ocho	am = "at" before a time		zh::A1::m02::l04 zh::unchecked
+m02-l04-08	wänn	wann	when	cuándo		https://www.dwds.de/wb/wann	zh::A1::m02::l04 zh::unchecked
+m02-l04-09	de nööchscht Zug	der nächste Zug	the next train	el próximo tren	⚠️ doubtful form, to be checked.		zh::A1::m02::l04 zh::unchecked
+m02-l04-10	s Gleis	das Gleis	platform, track	la vía, el andén	Swiss signs use Gleis; you'll also hear Perron	https://www.dwds.de/wb/Gleis	zh::A1::m02::l04 zh::unchecked
+m02-l04-11	d Verspäätig	die Verspätung	delay	el retraso	⚠️ doubtful form, to be checked. De Zug hät Verspäätig.	https://www.dwds.de/wb/Verspätung	zh::A1::m02::l04 zh::unchecked
+m02-l04-12	z spaat	zu spät	late, too late	tarde	Ich bi z spaat.		zh::A1::m02::l04 zh::unchecked
+m02-l04-13		die Abfahrt / die Ankunft	departure / arrival	la salida / la llegada	on boards		zh::A1::m02::l04 zh::unchecked
+m02-l04-14		fällt aus	cancelled	cancelado	Der Zug fällt aus.		zh::A1::m02::l04 zh::unchecked
+m02-l05-01	Ich gang go poschte.	Ich gehe einkaufen.	I'm going shopping.	Voy a hacer la compra.	go + verb at the end		zh::A1::m02::l05 zh::unchecked
+m02-l05-02	Ich chume go luege.	Ich komme zuschauen.	I'll come and watch.	Vengo a mirar.	works with choo too		zh::A1::m02::l05 zh::unchecked
+m02-l05-03	bade	baden	to swim (in a lake), to bathe	bañarse	go bade = go for a swim	https://www.dwds.de/wb/baden	zh::A1::m02::l05 zh::unchecked
+m02-l05-04	ässe	essen	to eat	comer	Mir gönd go ässe.	https://www.dwds.de/wb/essen	zh::A1::m02::l05 zh::unchecked
+m02-l05-05	luege	schauen	to look, to watch	mirar		https://www.dwds.de/wb/schauen	zh::A1::m02::l05 zh::unchecked
+m02-l05-06	schaffe	arbeiten	to work	trabajar	DE schaffen means "to manage"	https://www.dwds.de/wb/arbeiten	zh::A1::m02::l05 zh::unchecked
+m02-l05-07	s Velo	das Velo	bike	la bici	Swiss; Germany says das Fahrrad	https://www.dwds.de/wb/Velo	zh::A1::m02::l05 zh::unchecked
+m02-l05-08	velofaare	Velo fahren	to cycle	ir en bici	Ich faar Velo.		zh::A1::m02::l05 zh::unchecked
+m02-l05-09	de Samschtig	der Samstag	Saturday	el sábado	⚠️ doubtful form, to be checked. am Samschtig = on Saturday	https://www.dwds.de/wb/Samstag	zh::A1::m02::l05 zh::unchecked
+m02-l05-10	am Morge	am Morgen	in the morning	por la mañana			zh::A1::m02::l05 zh::unchecked
+m02-l05-11	am Namittag	am Nachmittag	in the afternoon	por la tarde	⚠️ doubtful form, to be checked.		zh::A1::m02::l05 zh::unchecked
+m02-l05-12	Was machsch …?	Was machst du …?	What are you doing …?	¿Qué haces …?			zh::A1::m02::l05 zh::unchecked
+m02-l05-13	de See	der See	lake	el lago	Zurich's lake: de Zürisee	https://www.dwds.de/wb/See	zh::A1::m02::l05 zh::unchecked
+m02-l05-14	chalt	kalt	cold	frío	z chalt = too cold	https://www.dwds.de/wb/kalt	zh::A1::m02::l05 zh::unchecked
+m02-l05-15	Abgmacht!	Abgemacht!	Deal! Agreed!	¡Hecho!		https://www.dwds.de/wb/Abgemacht	zh::A1::m02::l05 zh::unchecked
+m02-l06-01	chöne	können	can, to be able	poder	ich chan, du chasch; see section 3	https://www.dwds.de/wb/können	zh::A1::m02::l06 zh::unchecked
+m02-l06-02	Chönd Si mir hälfe?	Können Sie mir helfen?	Can you help me? (formal)	¿Me puede ayudar?			zh::A1::m02::l06 zh::unchecked
+m02-l06-03	Chönd Si eus hälfe?	Können Sie uns helfen?	Can you help us? (formal)	¿Nos puede ayudar?	⚠️ doubtful form, to be checked. eus = us		zh::A1::m02::l06 zh::unchecked
+m02-l06-04	Chasch mir hälfe?	Kannst du mir helfen?	Can you help me? (informal)	¿Me ayudas?	du is often dropped		zh::A1::m02::l06 zh::unchecked
+m02-l06-05	hälfe	helfen	to help	ayudar		https://www.dwds.de/wb/helfen	zh::A1::m02::l06 zh::unchecked
+m02-l06-06	Chan ich …?	Kann ich …?	Can I …?	¿Puedo …?	verb at the end: Chan ich da zale?		zh::A1::m02::l06 zh::unchecked
+m02-l06-07	aachoo	ankommen	to arrive	llegar	De Zug chunnt am nüüni aa.	https://www.dwds.de/wb/ankommen	zh::A1::m02::l06 zh::unchecked
+m02-l06-08	diräkt	direkt	direct	directo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/direkt	zh::A1::m02::l06 zh::unchecked
+m02-l06-09	zwäi Persone	zwei Personen	two people	dos personas	⚠️ doubtful form, to be checked.		zh::A1::m02::l06 zh::unchecked
+m02-l06-10	d App	die App	app	la app		https://www.dwds.de/wb/App	zh::A1::m02::l06 zh::unchecked
+m02-l06-11	de Automat	der Automat	(ticket) machine	la máquina	short for Billettautomat	https://www.dwds.de/wb/Automat	zh::A1::m02::l06 zh::unchecked
+m02-l06-12	Klar!	Klar!	Sure!	¡Claro!		https://www.dwds.de/wb/Klar	zh::A1::m02::l06 zh::unchecked
+m02-l06-13	S Handy isch leer.	Das Handy ist leer.	My phone's dead.	Tengo el móvil sin batería.	⚠️ doubtful form, to be checked.		zh::A1::m02::l06 zh::unchecked
+m02-l06-14	de Uusflug	der Ausflug	day trip, outing	la excursión	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Ausflug	zh::A1::m02::l06 zh::unchecked
+m02-l07-01	d Zone	die Zone	(fare) zone	la zona		https://www.dwds.de/wb/Zone	zh::A1::m02::l07 zh::unchecked
+m02-l07-02		der Zonenplan	zone map	el plano de zonas		https://www.dwds.de/wb/Zonenplan	zh::A1::m02::l07 zh::unchecked
+m02-l07-03	s Einzelbillett	das Einzelbillett	single ticket	el billete sencillo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Einzelbillett	zh::A1::m02::l07 zh::unchecked
+m02-l07-04	d Tageskarte	die Tageskarte	day pass	el abono de un día	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Tageskarte	zh::A1::m02::l07 zh::unchecked
+m02-l07-05		die Gültigkeit	validity	la validez	from gültig (M01)	https://www.dwds.de/wb/Gültigkeit	zh::A1::m02::l07 zh::unchecked
+m02-l07-06		24 Stunden ab Kauf	24 hours from purchase	24 horas desde la compra			zh::A1::m02::l07 zh::unchecked
+m02-l07-07	gratis	gratis	free (of charge)	gratis		https://www.dwds.de/wb/gratis	zh::A1::m02::l07 zh::unchecked
+m02-l07-08		in Begleitung einer erwachsenen Person	with an adult	acompañado de un adulto			zh::A1::m02::l07 zh::unchecked
+m02-l07-09		erlaubt / nicht erlaubt	allowed / not allowed	permitido / prohibido			zh::A1::m02::l07 zh::unchecked
+m02-l07-10		solange	as long as	mientras		https://www.dwds.de/wb/solange	zh::A1::m02::l07 zh::unchecked
+m02-l07-11	de Schalter	der Schalter	ticket counter	la taquilla		https://www.dwds.de/wb/Schalter	zh::A1::m02::l07 zh::unchecked
+m02-l07-12		vor der Fahrt	before the journey	antes del viaje			zh::A1::m02::l07 zh::unchecked
+m02-l07-13	d Kontrolle	die Kontrolle	ticket inspection	el control (de billetes)		https://www.dwds.de/wb/Kontrolle	zh::A1::m02::l07 zh::unchecked
+m02-l07-14		der Zuschlag	surcharge, fine	el recargo, la multa		https://www.dwds.de/wb/Zuschlag	zh::A1::m02::l07 zh::unchecked

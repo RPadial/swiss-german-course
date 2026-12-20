@@ -17,4 +17,4 @@
 
 📇 **Anki**: import [`anki/m01.csv`](../../../anki/m01.csv) (tags `zh::A1::m01::l01` … `l07`, plus `zh::unchecked`).
 
-← [Module 00](../m00-arrival-kit/README.md) · [course home](../../../README.md) · next module: Module 02, Getting around (not written yet)
+← [Module 00](../m00-arrival-kit/README.md) · [course home](../../../README.md) · next module: [Module 02, Getting around](../m02-getting-around/README.md)

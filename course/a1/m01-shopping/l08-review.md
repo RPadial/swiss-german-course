@@ -103,4 +103,4 @@ If you can't tick an item, redo that lesson's practice section before starting M
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: one Saturday, do your whole shopping round (bakery, market or supermarket, till) without a word of English. Note every phrase you didn't understand and look it up afterwards.
 
-← [previous lesson](l07-reading-offers.md) · ↑ [module](README.md) · [next lesson: Module 02 (not written yet)](../../../README.md#a1-modules-0005) →
+← [previous lesson](l07-reading-offers.md) · ↑ [module](README.md) · [next lesson](../m02-getting-around/l01-ticket.md) →
