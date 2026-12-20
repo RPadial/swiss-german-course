@@ -16,7 +16,7 @@ m01-l01-11	s Gmües	das Gemüse	vegetables	la verdura		https://www.dwds.de/wb/Ge
 m01-l01-12	de Salat	der Salat	lettuce / salad	la lechuga / la ensalada		https://www.dwds.de/wb/Salat	zh::A1::m01::l01 zh::unchecked
 m01-l01-13	s Fleisch	das Fleisch	meat	la carne		https://www.dwds.de/wb/Fleisch	zh::A1::m01::l01 zh::unchecked
 m01-l01-14	d Schoggi	die Schokolade	chocolate	el chocolate	Swiss DE writes Schokolade	https://www.dwds.de/wb/Schokolade	zh::A1::m01::l01 zh::unchecked
-m01-l01-15	det	dort	there	allí		https://www.dwds.de/wb/dort	zh::A1::m01::l01 zh::unchecked
+m01-l01-15	dèt	dort	there	allí		https://www.dwds.de/wb/dort	zh::A1::m01::l01 zh::unchecked
 m01-l01-16	au	auch	also, too	también		https://www.dwds.de/wb/auch	zh::A1::m01::l01 zh::unchecked
 m01-l02-01	zwänzg	zwanzig	20	veinte	from M00	https://www.dwds.de/wb/zwanzig	zh::A1::m01::l02 zh::unchecked
 m01-l02-02	äinezwänzg	einundzwanzig	21	veintiuno	⚠️ doubtful form, to be checked. units first: "one-and-twenty"	https://www.dwds.de/wb/einundzwanzig	zh::A1::m01::l02 zh::unchecked
@@ -47,7 +47,7 @@ m01-l03-10	chlii	klein	small	pequeño	en chliine Zopf	https://www.dwds.de/wb/kle
 m01-l03-11	gross	gross	big	grande	es grosses Brot	https://www.dwds.de/wb/gross	zh::A1::m01::l03 zh::unchecked
 m01-l03-12	Chan ich mit Charte zale?	Kann ich mit Karte bezahlen?	Can I pay by card?	¿Puedo pagar con tarjeta?			zh::A1::m01::l03 zh::unchecked
 m01-l03-13	klaar	klar	sure	claro		https://www.dwds.de/wb/klar	zh::A1::m01::l03 zh::unchecked
-m01-l04-01	de Märt	der Markt	market	el mercado		https://www.dwds.de/wb/Markt	zh::A1::m01::l04 zh::unchecked
+m01-l04-01	de Mèèrt	der Markt	market	el mercado		https://www.dwds.de/wb/Markt	zh::A1::m01::l04 zh::unchecked
 m01-l04-02	en	ein	a (masculine)	un	en Salat		zh::A1::m01::l04 zh::unchecked
 m01-l04-03	e	eine	a (feminine)	una	e Gurke		zh::A1::m01::l04 zh::unchecked
 m01-l04-04	es	ein	a (neuter)	un / una	es Kilo; DE has only one form for m. and n.		zh::A1::m01::l04 zh::unchecked
@@ -79,7 +79,7 @@ m01-l05-13	s Bier	das Bier	beer	la cerveza		https://www.dwds.de/wb/Bier	zh::A1::
 m01-l05-14	Zale, bitte!	Zahlen, bitte!	The bill, please!	¡La cuenta, por favor!	in a bar or café		zh::A1::m01::l05 zh::unchecked
 m01-l06-01	im Coop	im Coop	at the Coop	en el Coop	im = i + em (masculine / neuter)		zh::A1::m01::l06 zh::unchecked
 m01-l06-02	i de Migros	in der Migros	at the Migros	en el Migros	de = dative feminine; Migros is feminine		zh::A1::m01::l06 zh::unchecked
-m01-l06-03	uf em Märt	auf dem Markt	at the market	en el mercado			zh::A1::m01::l06 zh::unchecked
+m01-l06-03	uf em Mèèrt	auf dem Markt	at the market	en el mercado			zh::A1::m01::l06 zh::unchecked
 m01-l06-04	mit de Charte	mit der Karte	by card / with the card	con la tarjeta			zh::A1::m01::l06 zh::unchecked
 m01-l06-05	mit em Handy	mit dem Handy	with the (mobile) phone	con el móvil	s Handy = mobile phone		zh::A1::m01::l06 zh::unchecked
 m01-l06-06	bi de Kasse	bei der Kasse	at the till	en la caja			zh::A1::m01::l06 zh::unchecked

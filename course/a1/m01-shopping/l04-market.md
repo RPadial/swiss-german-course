@@ -1,4 +1,4 @@
-# M01 · L04 · At the market: "a", "no" and quantities (*Uf em Märt*)
+# M01 · L04 · At the market: "a", "no" and quantities (*Uf em Mèèrt*)
 
 > **Module 01: Shopping** · Lesson 4 of 8 · ⏱️ about 25 min · Level A1
 > **Goal**: ask for fruit and vegetables by number or weight at a market stall, using *en, e, es* and *kei*.
@@ -31,7 +31,7 @@ Saturday at the Bürkliplatz market.
 
 | # | 🗣️ ZH | 📝 DE | English | Español | Notes |
 |---|---|---|---|---|---|
-| 01 | de Märt | der Markt | market | el mercado | |
+| 01 | de Mèèrt | der Markt | market | el mercado | |
 | 02 | en | ein | a (masculine) | un | *en Salat* |
 | 03 | e | eine | a (feminine) | una | *e Gurke* |
 | 04 | es | ein | a (neuter) | un / una | *es Kilo*; DE has only one form for m. and n. |

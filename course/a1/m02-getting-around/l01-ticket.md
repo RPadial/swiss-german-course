@@ -18,7 +18,7 @@ At the ticket counter in Zurich main station (*HB*). Staff say *Si*.
 | 🙋 | Grüezi. Ich wott es Billett uf Bern, bitte. | Grüezi. Ich möchte ein Billett nach Bern, bitte. | Hello. I want a ticket to Bern, please. |
 | 🧑‍💼 | Äifach oder retour? | Einfach oder retour? | Single or return? |
 | 🙋 | Retour, bitte. | Retour, bitte. | Return, please. |
-| 🧑‍💼 | Erschti oder zwäiti Klass? | Erste oder zweite Klasse? | First or second class? |
+| 🧑‍💼 | Èrschti oder zwäiti Klass? | Erste oder zweite Klasse? | First or second class? |
 | 🙋 | Zwäiti Klass. | Zweite Klasse. | Second class. |
 | 🧑‍💼 | Händ Si es Halbtax? | Haben Sie ein Halbtax? | Do you have a half-fare card? |
 | 🙋 | Ja, ich ha es Halbtax. | Ja, ich habe ein Halbtax. | Yes, I have a half-fare card. |
@@ -38,7 +38,7 @@ At the ticket counter in Zurich main station (*HB*). Staff say *Si*.
 | 02 | uf Bern | nach Bern | to Bern | a Berna | *uf* + town name = "to" ⚠️ |
 | 03 | äifach | einfach | single (one way) | (solo) ida | also means "simple, easy" |
 | 04 | retour | retour | return | ida y vuelta | from French; say *re-tuur* |
-| 05 | erschti / zwäiti Klass | erste / zweite Klasse | first / second class | primera / segunda clase | |
+| 05 | èrschti / zwäiti Klass | erste / zweite Klasse | first / second class | primera / segunda clase | |
 | 06 | s Halbtax | das Halbtax | half-fare card | la tarjeta de medio precio | a yearly card: you pay half on most trains, trams and buses |
 | 07 | s GA | das GA (Generalabonnement) | travelcard for all of Switzerland | el abono general | say *gee-aa* |
 | 08 | Ich wott … | Ich möchte … / Ich will … | I want … | Quiero … | normal and not rude at a counter |

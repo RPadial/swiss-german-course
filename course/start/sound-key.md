@@ -63,7 +63,7 @@ The house spelling is *practical Dieth* ([BLUEPRINT §3](../../BLUEPRINT.md#3-ho
 | h | [h] | English *h*: soft breath, not Spanish *j* | *hoi*, *heisse* |
 | b, d, g | [b̥], [d̥], [ɡ̊] | soft and unvoiced: softer than English, close to Spanish *b, d, g* at the start of a sentence | *bitte*, *Tag*, *guet* |
 | p, t, k | [p], [t], [k] | not breathy, like Spanish *p, t, k* | *Pass*, *Tag* |
-| double consonant (tt, ss, ff, ll) | long | hold it, like the *rr* in Spanish *perro* vs *pero* | *bitte*, *Pass*, *elf* |
+| double consonant (tt, ss, ff, ll) | long | hold it, like the *rr* in Spanish *perro* vs *pero* | *bitte*, *Pass*, *èlf* |
 | ng | [ŋ] | English *ng* in *sing*, no *g* after it | *Änglisch*, *lang* |
 | gg (shortened *ge-* before g) | long [ɡ̊ː] | hold the g | *ggange* |
 

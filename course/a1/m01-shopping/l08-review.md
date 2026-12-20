@@ -27,7 +27,7 @@ Say each one aloud in 🗣️ ZH **before** you open the answers. Look up the on
 <details>
 <summary>✅ Answers</summary>
 
-1. *Wo isch de Chäs? / Wo sind d Eier?* · 2. *Was choschtet s Brot?* · 3. *Das macht sibe Franke füfzg.* · 4. *Ich hett gèèrn zwäi Gipfeli, bitte.* · 5. *Susch no öppis? – Nei, das isch alles, merci.* · 6. *Es Kilo Öpfel und en Salat, bitte.* · 7. *Mir händ hüt leider kei Chriesi.* ⚠️ · 8. *Chan ich mit Charte zale? / Mit Twint.* · 9. *Bruuched Si es Säckli? – Nei, merci.* ⚠️ · 10. *Isch guet so.* · 11. *Ich gang i d Migros go poschte, und de Chäs chauf ich uf em Märt.* ⚠️
+1. *Wo isch de Chäs? / Wo sind d Eier?* · 2. *Was choschtet s Brot?* · 3. *Das macht sibe Franke füfzg.* · 4. *Ich hett gèèrn zwäi Gipfeli, bitte.* · 5. *Susch no öppis? – Nei, das isch alles, merci.* · 6. *Es Kilo Öpfel und en Salat, bitte.* · 7. *Mir händ hüt leider kei Chriesi.* ⚠️ · 8. *Chan ich mit Charte zale? / Mit Twint.* · 9. *Bruuched Si es Säckli? – Nei, merci.* ⚠️ · 10. *Isch guet so.* · 11. *Ich gang i d Migros go poschte, und de Chäs chauf ich uf em Mèèrt.* ⚠️
 </details>
 
 ---

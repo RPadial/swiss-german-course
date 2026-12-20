@@ -91,7 +91,7 @@ Like all the verbs in this module: four forms, one plural. *Ich bi z spaat* ("I'
 
 **4.1** 1. *Es isch achti.* · 2. *Es isch halbi achti.* · 3. *Es isch Viertel ab nüüni.* · 4. *Es isch Viertel vor drüü.* · 5. *Es isch füf vor halbi sibni.* · 6. *Es isch halbi äis.*
 
-**4.2** *Ich bi z spaat. De Zug hät Verspäätig. Ich bi am halbi sibni det.* ⚠️
+**4.2** *Ich bi z spaat. De Zug hät Verspäätig. Ich bi am halbi sibni dèt.* ⚠️
 
 **4.3** 1. sind · 2. Bisch · 3. isch · 4. bi
 

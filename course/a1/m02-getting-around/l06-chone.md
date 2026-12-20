@@ -14,12 +14,12 @@ You and your friend Sara want to make a day trip to Lucerne. At the station you 
 
 | | 🗣️ ZH | 📝 DE | English |
 |---|---|---|---|
-| 👩 | Mir wänd uf Luzärn. ⚠️ Chasch du d Billett mit de App chaufe? | Wir wollen nach Luzern. Kannst du die Billette mit der App kaufen? | We want to go to Lucerne. Can you buy the tickets with the app? |
+| 👩 | Mir wänd uf Luzern. Chasch du d Billett mit de App chaufe? | Wir wollen nach Luzern. Kannst du die Billette mit der App kaufen? | We want to go to Lucerne. Can you buy the tickets with the app? |
 | 🙋 | Nei, s Handy isch leer. ⚠️ | Nein, das Handy ist leer. | No, my phone's dead. |
 | 👩 | Dänn chaufed mir s am Automat. ⚠️ | Dann kaufen wir sie am Automaten. | Then we'll buy them at the machine. |
 | 🙋 | Äxgüsi, chönd Si eus hälfe? ⚠️ | Entschuldigung, können Sie uns helfen? | Excuse me, can you help us? |
 | 👨 | Klar. Wo wänd Si hii? ⚠️ | Klar. Wohin wollen Sie? | Sure. Where do you want to go? |
-| 🙋 | Uf Luzärn, zwäi Persone, retour. Chan ich mit de Charte zale? ⚠️ | Nach Luzern, zwei Personen, retour. Kann ich mit der Karte zahlen? | To Lucerne, two people, return. Can I pay by card? |
+| 🙋 | Uf Luzern, zwäi Persone, retour. Chan ich mit de Charte zale? ⚠️ | Nach Luzern, zwei Personen, retour. Kann ich mit der Karte zahlen? | To Lucerne, two people, return. Can I pay by card? |
 | 👨 | Ja, da chönd Si mit de Charte oder mit Twint zale. | Ja, hier können Sie mit der Karte oder mit Twint zahlen. | Yes, here you can pay by card or with Twint. |
 | 👩 | Chönd mir diräkt faare? ⚠️ | Können wir direkt fahren? | Can we go direct? |
 | 👨 | Ja, de Zug faart diräkt. Er chunnt am halbi zäni aa. | Ja, der Zug fährt direkt. Er kommt um halb zehn an. | Yes, the train goes direct. It arrives at half past nine. |
@@ -87,7 +87,7 @@ You and your friend Sara want to make a day trip to Lucerne. At the station you 
 3. Ask your friend (*du*) if he can buy the tickets.
 
 **4.3 The six verbs (🗣️ ZH)**: put the verb in the right form.
-1. Mir ___ uf Luzärn. (*wele*) · 2. Wänn ___ de Zug aa? (*choo*) · 3. ___ du es Halbtax? (*haa*) · 4. Si ___ z Fuess. (*gaa*, formal) · 5. Ich ___ z spaat. (*sii*)
+1. Mir ___ uf Luzern. (*wele*) · 2. Wänn ___ de Zug aa? (*choo*) · 3. ___ du es Halbtax? (*haa*) · 4. Si ___ z Fuess. (*gaa*, formal) · 5. Ich ___ z spaat. (*sii*)
 
 **4.4 Read it (📝 DE)**: a sticker on a ticket machine. Can you pay with a 20-franc note here?
 > *Dieser Automat nimmt keine Banknoten an. Sie können mit Karte, TWINT oder Münzen bezahlen.*

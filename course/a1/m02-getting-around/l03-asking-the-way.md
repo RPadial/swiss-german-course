@@ -18,7 +18,7 @@ You get off the tram at Bellevue and ask a woman the way to the art museum, the 
 | 👩 | Zum Kunsthuus? Das isch nöd wiit. | Zum Kunsthaus? Das ist nicht weit. | To the Kunsthaus? It's not far. |
 | 👩 | Gönd Si da graduus und dänn bi de Ampele rächts. ⚠️ | Gehen Sie hier geradeaus und dann bei der Ampel rechts. | Go straight on here and then right at the traffic lights. |
 | 🙋 | Graduus und dänn rächts. | Geradeaus und dann rechts. | Straight on and then right. |
-| 👩 | Gnau. Dänn chunnt en Platz, und s Kunsthuus isch det, links. | Genau. Dann kommt ein Platz, und das Kunsthaus ist dort, links. | Exactly. Then there's a square, and the Kunsthaus is there, on the left. |
+| 👩 | Gnau. Dänn chunnt en Platz, und s Kunsthuus isch dèt, links. | Genau. Dann kommt ein Platz, und das Kunsthaus ist dort, links. | Exactly. Then there's a square, and the Kunsthaus is there, on the left. |
 | 🙋 | Wie lang gaat das z Fuess? | Wie lange geht das zu Fuss? | How long is it on foot? |
 | 👩 | Öppe füf Minuute. ⚠️ | Etwa fünf Minuten. | About five minutes. |
 | 🙋 | Merci vilmal! | Vielen Dank! | Thanks a lot! |
@@ -37,7 +37,7 @@ You get off the tram at Bellevue and ask a woman the way to the art museum, the 
 | 03 | links | links | (on the) left | a la izquierda | |
 | 04 | graduus | geradeaus | straight on | todo recto | long *uu* |
 | 05 | da | hier | here | aquí | ⚠️ DE *da* often means "there" |
-| 06 | det | dort | there | allí | from M01 |
+| 06 | dèt | dort | there | allí | from M01 |
 | 07 | wiit | weit | far | lejos | |
 | 08 | nööch ⚠️ | nah | near | cerca | |
 | 09 | z Fuess | zu Fuss | on foot | a pie | walking is *laufe*, not "running" |
@@ -65,7 +65,7 @@ You know two of them from M00: *Ich chume us Spanie*, *Wo chunsch du här?* In a
 
 **Directions and the polite command.** To tell someone formally where to go, use the *Si* form with the verb first: *Gönd Si graduus!* ("Go straight on!"). It is the same form as the statement *Si gönd graduus* ("You go straight on"), only the order changes. *zum* (= *zu* + *em*) is "to the" before masculine and neuter nouns: *zum Baanhof*, *zum Kunsthuus*.
 
-> 🇪🇸 **Spanish tip**: *da* = *aquí*, *det* = *allí*. Careful: in 📝 DE and in Germany, *da* is often "there", so a German may point away when they say it. In Zurich, *da* is where you stand. And *graduus* is your *todo recto*, *z Fuess* your *a pie*.
+> 🇪🇸 **Spanish tip**: *da* = *aquí*, *dèt* = *allí*. Careful: in 📝 DE and in Germany, *da* is often "there", so a German may point away when they say it. In Zurich, *da* is where you stand. And *graduus* is your *todo recto*, *z Fuess* your *a pie*.
 
 ---
 
@@ -89,7 +89,7 @@ You know two of them from M00: *Ich chume us Spanie*, *Wo chunsch du här?* In a
 
 **4.2** *Gönd Si graduus und dänn bi de Ampele links. Es isch öppe zää Minuute z Fuess.* ⚠️
 
-**4.3** 1. *Ich bi da.* · 2. *S Tram isch det.* · 3. *Isch es wiit? – Nei, es isch nööch.* ⚠️
+**4.3** 1. *Ich bi da.* · 2. *S Tram isch dèt.* · 3. *Isch es wiit? – Nei, es isch nööch.* ⚠️
 
 **4.4** For the train: right, 300 metres to Stadelhofen station. The old town (*Altstadt*) is to the left, a 10-minute walk. Straight on is the lake (*See*).
 </details>
@@ -99,7 +99,7 @@ You know two of them from M00: *Ich chume us Spanie*, *Wo chunsch du här?* In a
 ## 5. Self-check (⏱️ 2 min)
 
 - [ ] I can ask *Wie chum ich zum …?* and understand *rächts, links, graduus*.
-- [ ] I know that *da* means "here" in dialect, and *det* "there".
+- [ ] I know that *da* means "here" in dialect, and *dèt* "there".
 - [ ] I can say the four forms of *choo*.
 
 📇 **Anki**: `anki/m02.csv`, tag `zh::A1::m02::l03`

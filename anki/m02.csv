@@ -6,7 +6,7 @@ m02-l01-01	s Billett	das Billett	ticket	el billete	Swiss word; Germany says die 
 m02-l01-02	uf Bern	nach Bern	to Bern	a Berna	uf + town name = "to"		zh::A1::m02::l01 zh::unchecked
 m02-l01-03	äifach	einfach	single (one way)	(solo) ida	also means "simple, easy"	https://www.dwds.de/wb/einfach	zh::A1::m02::l01 zh::unchecked
 m02-l01-04	retour	retour	return	ida y vuelta	from French; say re-tuur	https://www.dwds.de/wb/retour	zh::A1::m02::l01 zh::unchecked
-m02-l01-05	erschti / zwäiti Klass	erste / zweite Klasse	first / second class	primera / segunda clase			zh::A1::m02::l01 zh::unchecked
+m02-l01-05	èrschti / zwäiti Klass	erste / zweite Klasse	first / second class	primera / segunda clase			zh::A1::m02::l01 zh::unchecked
 m02-l01-06	s Halbtax	das Halbtax	half-fare card	la tarjeta de medio precio	a yearly card: you pay half on most trains, trams and buses	https://www.dwds.de/wb/Halbtax	zh::A1::m02::l01 zh::unchecked
 m02-l01-07	s GA	das GA (Generalabonnement)	travelcard for all of Switzerland	el abono general	say gee-aa		zh::A1::m02::l01 zh::unchecked
 m02-l01-08	Ich wott …	Ich möchte … / Ich will …	I want …	Quiero …	normal and not rude at a counter		zh::A1::m02::l01 zh::unchecked
@@ -35,7 +35,7 @@ m02-l03-02	rächts	rechts	(on the) right	a la derecha		https://www.dwds.de/wb/re
 m02-l03-03	links	links	(on the) left	a la izquierda		https://www.dwds.de/wb/links	zh::A1::m02::l03 zh::unchecked
 m02-l03-04	graduus	geradeaus	straight on	todo recto	long uu	https://www.dwds.de/wb/geradeaus	zh::A1::m02::l03 zh::unchecked
 m02-l03-05	da	hier	here	aquí	DE da often means "there"	https://www.dwds.de/wb/hier	zh::A1::m02::l03 zh::unchecked
-m02-l03-06	det	dort	there	allí	from M01	https://www.dwds.de/wb/dort	zh::A1::m02::l03 zh::unchecked
+m02-l03-06	dèt	dort	there	allí	from M01	https://www.dwds.de/wb/dort	zh::A1::m02::l03 zh::unchecked
 m02-l03-07	wiit	weit	far	lejos		https://www.dwds.de/wb/weit	zh::A1::m02::l03 zh::unchecked
 m02-l03-08	nööch	nah	near	cerca	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/nah	zh::A1::m02::l03 zh::unchecked
 m02-l03-09	z Fuess	zu Fuss	on foot	a pie	walking is laufe, not "running"		zh::A1::m02::l03 zh::unchecked

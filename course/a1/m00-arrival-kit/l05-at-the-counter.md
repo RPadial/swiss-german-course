@@ -45,7 +45,7 @@ Your second day in Zurich: a phone shop on Langstrasse.
 | 09 | acht | acht | eight | ocho | |
 | 10 | nüün | neun | nine | nueve | |
 | 11 | zää | zehn | ten | diez | |
-| 12 | elf | elf | eleven | once | |
+| 12 | èlf | elf | eleven | once | |
 | 13 | zwölf | zwölf | twelve | doce | |
 | 14 | drizää ⚠️ | dreizehn | thirteen | trece | 13–19 = number + *-zää* |
 | 15 | füfzää ⚠️ | fünfzehn | fifteen | quince | |
@@ -67,7 +67,7 @@ Your second day in Zurich: a phone shop on Langstrasse.
 
 **Prices**: *Das choschtet zwänzg Franke* (20 francs). On price tags you read *20.–* or *CHF 20.00*.
 
-> 🇪🇸 **Spanish tip**: like *once, doce*, the Zurich *elf* and *zwölf* are irregular; from 13 the pattern is regular, like your *dieci-*: *dieciséis* = "ten-six", *sächzää* = "six-ten". Careful: German puts the units **first**.
+> 🇪🇸 **Spanish tip**: like *once, doce*, the Zurich *èlf* and *zwölf* are irregular; from 13 the pattern is regular, like your *dieci-*: *dieciséis* = "ten-six", *sächzää* = "six-ten". Careful: German puts the units **first**.
 
 🔊 **New sound: *ä*** in *sächs*, *zää*, *zwänzg*: wider than Spanish *e*, like English *a* in *cat*. See the [sound key](../../start/sound-key.md#2-vowels).
 

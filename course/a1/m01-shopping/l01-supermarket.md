@@ -15,9 +15,9 @@ Saturday morning at a big Migros. You can't find the milk.
 | | 🗣️ ZH | 📝 DE | English |
 |---|---|---|---|
 | 🙋 | Äxgüsi, wo isch d Milch? | Entschuldigung, wo ist die Milch? | Excuse me, where's the milk? |
-| 👩‍💼 | D Milch isch det hine, näbed de Eier. ⚠️ | Die Milch ist dort hinten, neben den Eiern. | The milk is back there, next to the eggs. |
+| 👩‍💼 | D Milch isch dèt hine, näbed de Eier. ⚠️ | Die Milch ist dort hinten, neben den Eiern. | The milk is back there, next to the eggs. |
 | 🙋 | Merci. Und de Chäs? | Danke. Und der Käse? | Thanks. And the cheese? |
-| 👩‍💼 | De Chäs isch au det. | Der Käse ist auch dort. | The cheese is there too. |
+| 👩‍💼 | De Chäs isch au dèt. | Der Käse ist auch dort. | The cheese is there too. |
 | 🙋 | Und s Brot? | Und das Brot? | And the bread? |
 | 👩‍💼 | S Brot isch vorne, bim Iigang. ⚠️ | Das Brot ist vorne, beim Eingang. | The bread is at the front, by the entrance. |
 | 🙋 | Super, merci vilmal! | Super, vielen Dank! | Great, thanks a lot! |
@@ -45,7 +45,7 @@ Saturday morning at a big Migros. You can't find the milk.
 | 12 | de Salat | der Salat | lettuce / salad | la lechuga / la ensalada | |
 | 13 | s Fleisch | das Fleisch | meat | la carne | |
 | 14 | d Schoggi | die Schokolade | chocolate | el chocolate | Swiss DE writes *Schokolade* |
-| 15 | det | dort | there | allí | |
+| 15 | dèt | dort | there | allí | |
 | 16 | au | auch | also, too | también | |
 
 ---
@@ -90,7 +90,7 @@ ZH articles are tiny: *d* and *s* stick to the next word (*d Milch* sounds like 
 
 **4.2** 1. *Äxgüsi, wo isch de Chäs?* · 2. *Wo sind d Eier?* · 3. *Wo isch d Schoggi?*
 
-**4.3** 1. *S Brot isch det.* · 2. *D Härdöpfel sind det.*
+**4.3** 1. *S Brot isch dèt.* · 2. *D Härdöpfel sind dèt.*
 
 **4.4** *Öpfel* and *Härdöpfel*: aisle 1 (fruit and vegetables). *Chäs*: aisle 3 (dairy and cheese). DE *Gang* = aisle, *Backwaren* = baked goods.
 </details>

@@ -18,7 +18,7 @@ You and a colleague, Nico, talk about shopping in the lunch break. Colleagues sa
 | 🙋 | Meischtens im Coop, nöchi bim Büro. ⚠️ | Meistens im Coop, nahe beim Büro. | Mostly at the Coop, near the office. |
 | 🧑 | Ich gang lieber i d Migros. ⚠️ D Migros isch billiger. | Ich gehe lieber in die Migros. Die Migros ist billiger. | I prefer the Migros. The Migros is cheaper. |
 | 🙋 | Und de Chäs? Wo chaufsch de Chäs? | Und der Käse? Wo kaufst du den Käse? | And cheese? Where do you buy the cheese? |
-| 🧑 | De Chäs chauf ich uf em Märt. | Den Käse kaufe ich auf dem Markt. | I buy the cheese at the market. |
+| 🧑 | De Chäs chauf ich uf em Mèèrt. | Den Käse kaufe ich auf dem Markt. | I buy the cheese at the market. |
 | 🙋 | Und zalsch du mit de Charte? | Und zahlst du mit der Karte? | And do you pay by card? |
 | 🧑 | Nei, mit em Handy, mit Twint. | Nein, mit dem Handy, mit Twint. | No, with my phone, with Twint. |
 
@@ -32,7 +32,7 @@ You and a colleague, Nico, talk about shopping in the lunch break. Colleagues sa
 |---|---|---|---|---|---|
 | 01 | im Coop | im Coop | at the Coop | en el Coop | *im* = *i* + *em* (masculine / neuter) |
 | 02 | i de Migros | in der Migros | at the Migros | en el Migros | *de* = dative feminine; *Migros* is feminine |
-| 03 | uf em Märt | auf dem Markt | at the market | en el mercado | |
+| 03 | uf em Mèèrt | auf dem Markt | at the market | en el mercado | |
 | 04 | mit de Charte | mit der Karte | by card / with the card | con la tarjeta | |
 | 05 | mit em Handy | mit dem Handy | with the (mobile) phone | con el móvil | *s Handy* = mobile phone |
 | 06 | bi de Kasse | bei der Kasse | at the till | en la caja | |
@@ -53,21 +53,21 @@ You and a colleague, Nico, talk about shopping in the lunch break. Colleagues sa
 
 | | "the" (subject / object) | after *i, uf, mit, bi* | 📝 DE |
 |---|---|---|---|
-| masculine | de Märt | uf **em** Märt | auf dem Markt |
+| masculine | de Mèèrt | uf **em** Mèèrt | auf dem Markt |
 | neuter | s Handy | mit **em** Handy | mit dem Handy |
 | feminine | d Charte | mit **de** Charte | mit der Karte |
 | plural | d Eier | mit **de** Eier | mit den Eiern |
 
 *i* + *em* is shortened to *im*: *im Coop*. ⚠️ Dative forms vary across Zurich and are on the review sheet.
 
-> 🇪🇸 **Spanish tip**: Spanish changes the article after *a* + *el* (*al*) and *de* + *el* (*del*). Zurich does the same kind of merging: *i* + *em* = *im*, like *a + el = al*. And *De Chäs chauf ich uf em Märt* is your *El queso lo compro en el mercado*: putting the object first is normal in both languages.
+> 🇪🇸 **Spanish tip**: Spanish changes the article after *a* + *el* (*al*) and *de* + *el* (*del*). Zurich does the same kind of merging: *i* + *em* = *im*, like *a + el = al*. And *De Chäs chauf ich uf em Mèèrt* is your *El queso lo compro en el mercado*: putting the object first is normal in both languages.
 
 ---
 
 ## 4. Practice (⏱️ 8 min)
 
 **4.1 *em* or *de*? (🗣️ ZH)**
-1. mit ___ Velo (s Velo) · 2. bi ___ Kasse (d Kasse) · 3. uf ___ Märt (de Märt) · 4. i ___ Bäckerei (d Bäckerei)
+1. mit ___ Velo (s Velo) · 2. bi ___ Kasse (d Kasse) · 3. uf ___ Mèèrt (de Mèèrt) · 4. i ___ Bäckerei (d Bäckerei)
 
 **4.2 Say it (🗣️ ZH)**
 1. I pay with my phone. · 2. I buy the bread at the bakery. · 3. Where do you (du) buy the cheese?
@@ -88,14 +88,14 @@ You and a colleague, Nico, talk about shopping in the lunch break. Colleagues sa
 
 **4.3** 1. *Ich chauf de Salat.* · 2. *Ich hett gèèrn de Zopf.*
 
-**4.4** *den Käse* = object (ZH *de Chäs*); *auf dem Markt* = after a preposition (ZH *uf em Märt*); *mit der Karte* (ZH *mit de Charte*).
+**4.4** *den Käse* = object (ZH *de Chäs*); *auf dem Markt* = after a preposition (ZH *uf em Mèèrt*); *mit der Karte* (ZH *mit de Charte*).
 </details>
 
 ---
 
 ## 5. Self-check (⏱️ 2 min)
 
-- [ ] I can say where I shop: *im Coop, i de Migros, uf em Märt*.
+- [ ] I can say where I shop: *im Coop, i de Migros, uf em Mèèrt*.
 - [ ] I can say how I pay: *mit de Charte, mit em Handy*.
 - [ ] I recognise DE *den* and *dem*, but use *de* and *em* when I speak.
 

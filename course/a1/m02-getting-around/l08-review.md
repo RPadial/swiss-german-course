@@ -71,7 +71,7 @@ Say each one aloud in 🗣️ ZH **before** you open the answers. Look up the on
 | 🧑‍💼 | Händ Si es Halbtax? | Do you have a half-fare card? |
 | 🙋 | Ja, ich ha es Halbtax. Wänn faart de nööchscht Zug? ⚠️ | Yes, I do. When does the next train leave? |
 | 🧑‍💼 | Am Viertel ab zäni, uf Gleis sibe. | At quarter past ten, from platform seven. |
-| 🙋 | Hoi Sara! Ich bi z spaat, de Zug hät Verspäätig. Ich bi am halbi zwölfi det. ⚠️ | Hi Sara! I'm late, the train is delayed. I'll be there at half past eleven. |
+| 🙋 | Hoi Sara! Ich bi z spaat, de Zug hät Verspäätig. Ich bi am halbi zwölfi dèt. ⚠️ | Hi Sara! I'm late, the train is delayed. I'll be there at half past eleven. |
 | 🙋 | Äxgüsi, wie chum ich zum Museum? | Excuse me, how do I get to the museum? |
 | 👩 | Gönd Si graduus und dänn rächts. Es isch nöd wiit. | Go straight on and then right. It's not far. |
 | 👩 | Was mached mir am Namittag? ⚠️ | What shall we do in the afternoon? |
@@ -87,7 +87,7 @@ Say each one aloud in 🗣️ ZH **before** you open the answers. Look up the on
 
 - [ ] I can buy a train ticket at the counter: destination, single or return, class, half-fare card (L01).
 - [ ] I understand stop announcements, and can say where I get on, get off and change (L02).
-- [ ] I can ask the way and understand *rächts, links, graduus, da, det* (L03).
+- [ ] I can ask the way and understand *rächts, links, graduus, da, dèt* (L03).
 - [ ] I can tell the time, read a departure board and say I'm late (L04).
 - [ ] I can use *ich gang go …* correctly and say the six key verbs in the present (L05, L06).
 - [ ] I can read the main points of a fare information sheet (L07).
