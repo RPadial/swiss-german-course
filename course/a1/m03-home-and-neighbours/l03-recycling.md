@@ -84,7 +84,7 @@ Your neighbour Jonas explains the rubbish rules. Neighbours of your age say *du*
 1. es Joghurt-Becherli (a yoghurt pot) · 2. e leeri Wiiflasche (an empty wine bottle) · 3. e PET-Flasche ⚠️
 
 **4.4 Read it (📝 DE)**: a collection calendar for your street. You have a pile of newspapers and an old box. Which day do they go out, and how?
-> *Kehricht (Züri-Sack): Montag und Donnerstag · Papier: Mittwoch, 8. und 22. Januar (gebündelt, nicht in Tüten) · Karton: Mittwoch, 15. und 29. Januar (zusammengefaltet und gebündelt) · Bereitstellung bis 7.00 Uhr*
+> *Kehricht (Züri-Sack): Montag und Donnerstag · Papier: Mittwoch, 6. und 20. Januar (gebündelt, nicht in Tüten) · Karton: Mittwoch, 13. und 27. Januar (zusammengefaltet und gebündelt) · Bereitstellung bis 7.00 Uhr*
 
 <details>
 <summary>✅ Answers</summary>
@@ -95,7 +95,7 @@ Your neighbour Jonas explains the rubbish rules. Neighbours of your age say *du*
 
 **4.3** 1. *In Züri-Sack.* · 2. *A d Sammelstell.* · 3. *Is Gschäft zrugg.* ⚠️
 
-**4.4** Newspapers: Wednesday 8 or 22 January, tied in a bundle, not in a bag. The box: Wednesday 15 or 29 January, folded flat and bundled. Put them out by 7:00 in the morning (*Bereitstellung* = putting out). *Kehricht* is the official word for household rubbish.
+**4.4** Newspapers: Wednesday 6 or 20 January, tied in a bundle, not in a bag. The box: Wednesday 13 or 27 January, folded flat and bundled. Put them out by 7:00 in the morning (*Bereitstellung* = putting out). *Kehricht* is the official word for household rubbish.
 </details>
 
 ---

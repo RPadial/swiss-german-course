@@ -16,7 +16,7 @@ This email was written for the course; the company, the people and the phone num
 >
 > Liebe Frau Ruiz
 >
-> Wir freuen uns, Sie am Montag, 3. Februar, bei uns begrüssen zu dürfen.
+> Wir freuen uns, Sie am Montag, 8. Februar, bei uns begrüssen zu dürfen.
 >
 > **Ihr erster Tag**
 > 8.30 Uhr: Empfang im Erdgeschoss. Ihre Teamleiterin, Frau Andrea Wyss, holt Sie dort ab.
@@ -92,7 +92,7 @@ This email was written for the course; the company, the people and the phone num
 <details>
 <summary>✅ Answers</summary>
 
-**4.1** 1. Monday 3 February, 8:30, at reception on the ground floor. · 2. Your team leader, Andrea Wyss. · 3. Your badge and your laptop. · 4. No: lunch with the team is on the company. · 5. Passport or foreign national's permit, social security (AHV) card, bank details (IBAN).
+**4.1** 1. Monday 8 February, 8:30, at reception on the ground floor. · 2. Your team leader, Andrea Wyss. · 3. Your badge and your laptop. · 4. No: lunch with the team is on the company. · 5. Passport or foreign national's permit, social security (AHV) card, bank details (IBAN).
 
 **4.2** 1. Yes: you're there during both core-hour blocks. · 2. No: core hours start at 9:00. · 3. Yes: 11:30–13:30 is outside the core hours.
 

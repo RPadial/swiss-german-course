@@ -79,7 +79,7 @@ The question words you know now: *was* (what), *wo* (where), *wänn* (when), *wi
 1. You're at home this afternoon. (*Si*) · 2. The heating works again (*wider*). · 3. You (*du*) have time tomorrow.
 
 **4.4 Read it (📝 DE)**: a notice in the lift. What happens, when, and what should you do?
-> *Wartungsarbeiten Heizung: Am Dienstag, 14.1., von 8.00 bis 12.00 Uhr gibt es kein Warmwasser. Bitte Wasserhähne geschlossen halten. Danke für Ihr Verständnis. Ihr Hauswart, R. Brunner*
+> *Wartungsarbeiten Heizung: Am Dienstag, 12.1., von 8.00 bis 12.00 Uhr gibt es kein Warmwasser. Bitte Wasserhähne geschlossen halten. Danke für Ihr Verständnis. Ihr Hauswart, R. Brunner*
 
 <details>
 <summary>✅ Answers</summary>
@@ -90,7 +90,7 @@ The question words you know now: *was* (what), *wo* (where), *wänn* (when), *wi
 
 **4.3** 1. *Sind Si hüt am Namittag dihäi?* · 2. *Gaat d Heizig wider?* ⚠️ · 3. *Häsch du morn Ziit?* ⚠️
 
-**4.4** Heating maintenance (*Wartungsarbeiten*) on Tuesday 14 January, 8:00–12:00: no hot water. Keep your taps closed.
+**4.4** Heating maintenance (*Wartungsarbeiten*) on Tuesday 12 January, 8:00–12:00: no hot water. Keep your taps closed.
 </details>
 
 ---
