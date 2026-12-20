@@ -27,6 +27,8 @@ defaults:
     values: { layout: default }
 
 exclude:
+  - BLUEPRINT.md
+  - wayfinder/
   - tools/
   - build/
   - "**/__pycache__/"
