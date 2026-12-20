@@ -8,7 +8,7 @@
 
 ## 1. Dialogue (⏱️ 5 min)
 
-🎧 [Swiss German for Beginners – "100 Verbs Every Swiss German Beginner Must-Know" @ 4:53](https://youtu.be/Wz-L-QKls3M?t=293): listen for the "Senses" chapter (to about 6:43): the verbs for seeing, hearing, smelling and tasting. Note which body part goes with each.
+🎧 [Swiss German for Beginners – "Learn Swiss German | Body Parts |  Vocabulary" @ 0:35](https://youtu.be/fW6U3dKt-40?t=35): listen for the face, part by part: hair, ears ("with your ears you hear"), mouth, lips and teeth (@ 3:46: *Zää*, with a singular that varies "depending on your dialect").
 
 Tuesday morning at work. Lucía doesn't look well, and Nico notices.
 

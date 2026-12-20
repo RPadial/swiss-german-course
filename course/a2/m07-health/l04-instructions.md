@@ -8,7 +8,7 @@
 
 ## 1. Dialogue (⏱️ 5 min)
 
-🎧 [Swiss German for Beginners – "100 Verbs Every Swiss German Beginner Must-Know" @ 10:28](https://youtu.be/Wz-L-QKls3M?t=628): listen for the "Give and Take" chapter (to about 11:24): *nää* and *gää* with their forms. The *du* command *Nimm!* comes from *du nimmsch*.
+🎧 [Swiss German for Beginners – "Learn the Swiss German Imperative the Fun Way!" @ 2:17](https://youtu.be/EksGOrlzwGI?t=137): listen for how she builds the three commands from *trinke*: for one person, drop the pronoun and the ending; for several, drop the pronoun; for the formal form, "keep the personal pronoun but put it at the end".
 
 Dr Bachmann explains the treatment. Lucía checks that she has understood.
 
