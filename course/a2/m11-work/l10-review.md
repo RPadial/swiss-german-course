@@ -101,4 +101,4 @@ If you can't tick an item, redo that lesson's practice section before Module 12.
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: this week, take one phone call or join one short meeting in dialect from start to finish, and use at least one repair phrase from L05.
 
-← [previous lesson](l09-reading-minutes.md) · ↑ [module](README.md) · [next lesson: Module 12 (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l09-reading-minutes.md) · ↑ [module](README.md) · [next lesson](../m12-social-life/l01-joining-a-club.md) →

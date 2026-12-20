@@ -21,4 +21,4 @@ Lucía works in the IT team of Alpina AG (A1 Module 04). Suppliers, numbers and 
 
 📇 **Anki**: import [`anki/m11.csv`](../../../anki/m11.csv) (tags `zh::A2::m11::l01` … `l09`, plus `zh::unchecked`).
 
-← [Module 10](../m10-post-bank-insurance/README.md) · [course home](../../../README.md) · next module: Module 12, Zurich social life (not written yet)
+← [Module 10](../m10-post-bank-insurance/README.md) · [course home](../../../README.md) · next module: [Module 12, Zurich social life](../m12-social-life/README.md)

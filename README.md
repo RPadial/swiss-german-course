@@ -48,7 +48,7 @@ A self-study course to reach about **A2** in spoken and heard Zurich German (�
 | 09 | [Housing A2](course/a2/m09-housing/README.md) | …look at flats and deal with the landlord | written · ⚠️ dialect not yet checked |
 | 10 | [Post, bank, insurance](course/a2/m10-post-bank-insurance/README.md) | …handle parcels, payments and health insurance | written · ⚠️ dialect not yet checked |
 | 11 | [Work A2](course/a2/m11-work/README.md) | …handle phone calls and simple meetings | written · ⚠️ dialect not yet checked |
-| 12 | Zurich social life | …join a club and talk about local customs | not written yet |
+| 12 | [Zurich social life](course/a2/m12-social-life/README.md) | …join a club and talk about local customs | written · ⚠️ dialect not yet checked |
 | | Self-check A2 | | not written yet |
 
 ## For the writer
