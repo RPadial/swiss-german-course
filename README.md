@@ -45,7 +45,7 @@ A self-study course to reach about **A2** in spoken and heard Zurich German (�
 | 06 | [Telling what happened](course/a2/m06-telling-what-happened/README.md) | …say what you did and what happened | written · ⚠️ dialect not yet checked |
 | 07 | [Health](course/a2/m07-health/README.md) | …make an appointment and describe symptoms | written · ⚠️ dialect not yet checked |
 | 08 | [Authorities](course/a2/m08-authorities/README.md) | …handle permits and official letters | written · ⚠️ dialect not yet checked |
-| 09 | Housing A2 | …look at flats and deal with the landlord | not written yet |
+| 09 | [Housing A2](course/a2/m09-housing/README.md) | …look at flats and deal with the landlord | written · ⚠️ dialect not yet checked |
 | 10 | Post, bank, insurance | …handle parcels, payments and health insurance | not written yet |
 | 11 | Work A2 | …handle phone calls and simple meetings | not written yet |
 | 12 | Zurich social life | …join a club and talk about local customs | not written yet |

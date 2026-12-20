@@ -1,0 +1,129 @@
+#separator:tab
+#notetype:Züritüütsch
+#deck:Züritüütsch
+#tags column:8
+m09-l01-01	e Wonig sueche	eine Wohnung suchen	look for a flat	buscar piso	⚠️ doubtful form, to be checked.		zh::A2::m09::l01 zh::unchecked
+m09-l01-02	wo	der / die / das (relative)	who, which, that	que	⚠️ doubtful form, to be checked. never changes		zh::A2::m09::l01 zh::unchecked
+m09-l01-03	Was für e …?	Was für ein …?	What kind of …?	¿Qué tipo de …?	⚠️ doubtful form, to be checked.		zh::A2::m09::l01 zh::unchecked
+m09-l01-04	hell / dunkel	hell / dunkel	bright / dark	luminoso / oscuro	⚠️ doubtful form, to be checked.		zh::A2::m09::l01 zh::unchecked
+m09-l01-05	tüür / günschtig	teuer / günstig	expensive / cheap	caro / barato	⚠️ doubtful form, to be checked.		zh::A2::m09::l01 zh::unchecked
+m09-l01-06	zwäiehalb Zimmer	zweieinhalb Zimmer	2½ rooms	2 habitaciones + salón pequeño	⚠️ doubtful form, to be checked. the ½ = a small living area		zh::A2::m09::l01 zh::unchecked
+m09-l01-07	rèèche	reichen	be enough	bastar	⚠️ doubtful form, to be checked. Das rèècht.	https://www.dwds.de/wb/reichen	zh::A2::m09::l01 zh::unchecked
+m09-l01-08	am liebschte	am liebsten	ideally, most of all	preferiblemente	⚠️ doubtful form, to be checked.		zh::A2::m09::l01 zh::unchecked
+m09-l01-09	s Quartier	das Quartier	neighbourhood	el barrio	⚠️ doubtful form, to be checked. Helvetism	https://www.dwds.de/wb/Quartier	zh::A2::m09::l01 zh::unchecked
+m09-l01-10	jetzig	jetzig	current	actual	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/jetzig	zh::A2::m09::l01 zh::unchecked
+m09-l01-11	uuszie	ausziehen	move out	dejar el piso	⚠️ doubtful form, to be checked. er ziet uus	https://www.dwds.de/wb/ausziehen	zh::A2::m09::l01 zh::unchecked
+m09-l01-12	iizie	einziehen	move in	entrar a vivir	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/einziehen	zh::A2::m09::l01 zh::unchecked
+m09-l01-13	schnäll wäg	schnell weg	gone fast	vuela	⚠️ doubtful form, to be checked.		zh::A2::m09::l01 zh::unchecked
+m09-l01-14	schwirig	schwierig	hard, difficult	difícil	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/schwierig	zh::A2::m09::l01 zh::unchecked
+m09-l02-01	s Inserat	das Inserat	ad	el anuncio	⚠️ doubtful form, to be checked. Helvetism	https://www.dwds.de/wb/Inserat	zh::A2::m09::l02 zh::unchecked
+m09-l02-02	frei	frei	available, free	libre, disponible	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/frei	zh::A2::m09::l02 zh::unchecked
+m09-l02-03	Ab wänn?	Ab wann?	From when?	¿A partir de cuándo?	⚠️ doubtful form, to be checked.		zh::A2::m09::l02 zh::unchecked
+m09-l02-04	ab em èrschte Oktober	ab dem ersten Oktober / per 1. Oktober	from 1 October	a partir del 1 de octubre	⚠️ doubtful form, to be checked. ads write per		zh::A2::m09::l02 zh::unchecked
+m09-l02-05	d Nebechoschte (Pl.)	die Nebenkosten	service charges	los gastos de comunidad	⚠️ doubtful form, to be checked. heating, water, caretaker	https://www.dwds.de/wb/Nebenkosten	zh::A2::m09::l02 zh::unchecked
+m09-l02-06	inbegriffe	inbegriffen (inkl.)	included	incluido	⚠️ doubtful form, to be checked.		zh::A2::m09::l02 zh::unchecked
+m09-l02-07	de Mietziis	der Mietzins / die Miete	rent	el alquiler	⚠️ doubtful form, to be checked. Swiss DE: Mietzins		zh::A2::m09::l02 zh::unchecked
+m09-l02-08	tuusig	tausend	thousand	mil	⚠️ doubtful form, to be checked. zwäituusig	https://www.dwds.de/wb/tausend	zh::A2::m09::l02 zh::unchecked
+m09-l02-09	hundert	hundert	hundred	cien	zwäihundert	https://www.dwds.de/wb/hundert	zh::A2::m09::l02 zh::unchecked
+m09-l02-10	s Huustier	das Haustier	pet	la mascota	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Haustier	zh::A2::m09::l02 zh::unchecked
+m09-l02-11	aaluege	anschauen	look at, view	ver	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/anschauen	zh::A2::m09::l02 zh::unchecked
+m09-l02-12	d Bsichtigung	die Besichtigung	viewing	la visita	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Besichtigung	zh::A2::m09::l02 zh::unchecked
+m09-l02-13	d Verwaltig	die Verwaltung	management company	la administración de fincas	⚠️ doubtful form, to be checked. M08 L04	https://www.dwds.de/wb/Verwaltung	zh::A2::m09::l02 zh::unchecked
+m09-l02-14	de Vermieter / d Vermieterin	der Vermieter / die Vermieterin	landlord / landlady	el/la casero/a	⚠️ doubtful form, to be checked.		zh::A2::m09::l02 zh::unchecked
+m09-l03-01	de Quadratmeter	der Quadratmeter (m²)	square metre	el metro cuadrado	⚠️ doubtful form, to be checked.		zh::A2::m09::l03 zh::unchecked
+m09-l03-02	grösser / am gröschte	grösser / am grössten	bigger / biggest	más grande / el más grande	⚠️ doubtful form, to be checked.		zh::A2::m09::l03 zh::unchecked
+m09-l03-03	heller	heller	brighter	más luminoso	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/heller	zh::A2::m09::l03 zh::unchecked
+m09-l03-04	ruhig / ruhiger	ruhig / ruhiger	quiet / quieter	tranquilo / más tranquilo	⚠️ doubtful form, to be checked.		zh::A2::m09::l03 zh::unchecked
+m09-l03-05	nööch / nööcher	nah / näher	near / nearer	cerca / más cerca	⚠️ doubtful form, to be checked.		zh::A2::m09::l03 zh::unchecked
+m09-l03-06	tüürer	teurer	more expensive	más caro	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/teurer	zh::A2::m09::l03 zh::unchecked
+m09-l03-07	schöner	schöner	nicer	más bonito	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/schöner	zh::A2::m09::l03 zh::unchecked
+m09-l03-08	besser / am beschte	besser / am besten	better / best	mejor / lo mejor	⚠️ doubtful form, to be checked. irregular		zh::A2::m09::l03 zh::unchecked
+m09-l03-09	meh / weniger	mehr / weniger	more / less	más / menos	⚠️ doubtful form, to be checked.		zh::A2::m09::l03 zh::unchecked
+m09-l03-10	als	als	than	que	⚠️ doubtful form, to be checked. grösser als	https://www.dwds.de/wb/als	zh::A2::m09::l03 zh::unchecked
+m09-l03-11	glich … wie	gleich … wie	as … as	tan … como	⚠️ doubtful form, to be checked. glich gross wie		zh::A2::m09::l03 zh::unchecked
+m09-l03-12	vill	viel	much	mucho	⚠️ doubtful form, to be checked. vill grösser	https://www.dwds.de/wb/viel	zh::A2::m09::l03 zh::unchecked
+m09-l03-13	stimmt	stimmt	true, right	es verdad	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/stimmt	zh::A2::m09::l03 zh::unchecked
+m09-l03-14	sich aamälde	sich bewerben	apply (for a flat)	presentar la solicitud	⚠️ doubtful form, to be checked. M08 L07		zh::A2::m09::l03 zh::unchecked
+m09-l04-01	d Bewerbig	die Bewerbung	application	la solicitud	⚠️ doubtful form, to be checked. for flats and jobs	https://www.dwds.de/wb/Bewerbung	zh::A2::m09::l04 zh::unchecked
+m09-l04-02	s Formular uusfülle	das Formular ausfüllen	fill in the form	rellenar el formulario	⚠️ doubtful form, to be checked. M08 L07		zh::A2::m09::l04 zh::unchecked
+m09-l04-03	de Betreibigsregisterauszug	der Betreibungsregisterauszug	debt record extract	certificado de no tener deudas	⚠️ doubtful form, to be checked. almost always required	https://www.dwds.de/wb/Betreibungsregisterauszug	zh::A2::m09::l04 zh::unchecked
+m09-l04-04	s Betreibigsamt	das Betreibungsamt	debt collection office	la oficina de cobro de deudas	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Betreibungsamt	zh::A2::m09::l04 zh::unchecked
+m09-l04-05	d Schulde (Pl.)	die Schulden	debts	las deudas	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Schulden	zh::A2::m09::l04 zh::unchecked
+m09-l04-06	bstelle	bestellen	order	pedir, encargar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/bestellen	zh::A2::m09::l04 zh::unchecked
+m09-l04-07	d Referenz	die Referenz	reference	la referencia	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Referenz	zh::A2::m09::l04 zh::unchecked
+m09-l04-08	s Iikomme	das Einkommen	income	los ingresos	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Einkommen	zh::A2::m09::l04 zh::unchecked
+m09-l04-09	aagää	angeben	state, give (information)	indicar	⚠️ doubtful form, to be checked. Ich gib s aa.	https://www.dwds.de/wb/angeben	zh::A2::m09::l04 zh::unchecked
+m09-l04-10	vollständig	vollständig	complete	completo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/vollständig	zh::A2::m09::l04 zh::unchecked
+m09-l04-11	susch	sonst	otherwise	si no	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/sonst	zh::A2::m09::l04 zh::unchecked
+m09-l04-12	Lueg, dass …	Schau, dass …	Make sure that …	Asegúrate de que …	⚠️ doubtful form, to be checked. verb last		zh::A2::m09::l04 zh::unchecked
+m09-l04-13	derzue	dazu	as well, with it	además	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/dazu	zh::A2::m09::l04 zh::unchecked
+m09-l04-14	öpper anders	jemand anderen	someone else	otra persona	⚠️ doubtful form, to be checked.		zh::A2::m09::l04 zh::unchecked
+m09-l05-01	de Mietvertrag	der Mietvertrag	rental contract	el contrato de alquiler	⚠️ doubtful form, to be checked. M08 L02	https://www.dwds.de/wb/Mietvertrag	zh::A2::m09::l05 zh::unchecked
+m09-l05-02	dureläse	durchlesen	read through	leer entero	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/durchlesen	zh::A2::m09::l05 zh::unchecked
+m09-l05-03	akonto	akonto	paid in advance	a cuenta	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/akonto	zh::A2::m09::l05 zh::unchecked
+m09-l05-04	d Abrächnig	die Abrechnung	statement	la liquidación	⚠️ doubtful form, to be checked. Nebenkostenabrechnung	https://www.dwds.de/wb/Abrechnung	zh::A2::m09::l05 zh::unchecked
+m09-l05-05	s Depot	das Mietzinsdepot / die Mietkaution	deposit	la fianza	⚠️ doubtful form, to be checked. max. 3 months' rent		zh::A2::m09::l05 zh::unchecked
+m09-l05-06	s Sperrkonto	das Sperrkonto	blocked account	la cuenta bloqueada	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Sperrkonto	zh::A2::m09::l05 zh::unchecked
+m09-l05-07	d Chündigungsfrischt	die Kündigungsfrist	notice period	el plazo de preaviso	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Kündigungsfrist	zh::A2::m09::l05 zh::unchecked
+m09-l05-08	chünde	kündigen	give notice	rescindir el contrato	⚠️ doubtful form, to be checked. L08	https://www.dwds.de/wb/kündigen	zh::A2::m09::l05 zh::unchecked
+m09-l05-09	d Unterschrift	die Unterschrift	signature	la firma	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Unterschrift	zh::A2::m09::l05 zh::unchecked
+m09-l05-10	underschriibe	unterschreiben	sign	firmar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/unterschreiben	zh::A2::m09::l05 zh::unchecked
+m09-l05-11	Wäm sini …?	Wessen …?	Whose …?	¿De quién …?	⚠️ doubtful form, to be checked. M08 L01		zh::A2::m09::l05 zh::unchecked
+m09-l05-12	d Wonigsabgab	die Wohnungsübergabe	flat handover	la entrega del piso	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Wohnungsübergabe	zh::A2::m09::l05 zh::unchecked
+m09-l05-13	s Protokoll	das (Übergabe)protokoll	handover report	el acta de entrega	⚠️ doubtful form, to be checked.		zh::A2::m09::l05 zh::unchecked
+m09-l05-14	de Schade / d Schäde	der Schaden / die Schäden	damage	el daño	⚠️ doubtful form, to be checked.		zh::A2::m09::l05 zh::unchecked
+m09-l06-01	iizie → iizoge	einziehen → eingezogen	move in	entrar a vivir	⚠️ doubtful form, to be checked. with sii		zh::A2::m09::l06 zh::unchecked
+m09-l06-02	de Mangel / d Mängel	der Mangel / die Mängel	defect	el desperfecto	⚠️ doubtful form, to be checked.		zh::A2::m09::l06 zh::unchecked
+m09-l06-03	d Abwäschmaschine	die Abwaschmaschine (Germany: Spülmaschine)	dishwasher	el lavavajillas	⚠️ doubtful form, to be checked. Helvetism		zh::A2::m09::l06 zh::unchecked
+m09-l06-04	s Gräusch	das Geräusch	noise	el ruido	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Geräusch	zh::A2::m09::l06 zh::unchecked
+m09-l06-05	probiere	probieren, versuchen	try	intentar	⚠️ doubtful form, to be checked.		zh::A2::m09::l06 zh::unchecked
+m09-l06-06	de Schimmel	der Schimmel	mould	el moho	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Schimmel	zh::A2::m09::l06 zh::unchecked
+m09-l06-07	s Fänschter	das Fenster	window	la ventana	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Fenster	zh::A2::m09::l06 zh::unchecked
+m09-l06-08	de Vorhang	der Vorhang	curtain	la cortina	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Vorhang	zh::A2::m09::l06 zh::unchecked
+m09-l06-09	s Foto / d Fotene	das Foto / die Fotos	photo / photos	la foto	⚠️ doubtful form, to be checked.		zh::A2::m09::l06 zh::unchecked
+m09-l06-10	de Handwerker	der Handwerker	tradesman, repair person	el operario	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Handwerker	zh::A2::m09::l06 zh::unchecked
+m09-l06-11	d Reparatur	die Reparatur	repair	la reparación	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Reparatur	zh::A2::m09::l06 zh::unchecked
+m09-l06-12	vorher	vorher	before	antes	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/vorher	zh::A2::m09::l06 zh::unchecked
+m09-l06-13	für … abzmache	um … zu vereinbaren	in order to arrange	para acordar	⚠️ doubtful form, to be checked.		zh::A2::m09::l06 zh::unchecked
+m09-l07-01	s Brocki	das Brockenhaus	second-hand shop	la tienda de segunda mano	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Brockenhaus	zh::A2::m09::l07 zh::unchecked
+m09-l07-02	de Tisch / d Tisch	der Tisch / die Tische	table	la mesa	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-03	de Stuel / d Stüel	der Stuhl / die Stühle	chair	la silla	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-04	de Chaschte	der Schrank (Swiss DE: Kasten)	wardrobe, cupboard	el armario	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-05	s Gstell	das Regal (Swiss DE: Gestell)	shelf, shelving	la estantería	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-06	de Zantimeter / de Meter	der Zentimeter / der Meter	cm / metre	el centímetro / el metro	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-07	lang / bräit / höch	lang / breit / hoch	long / wide / high	largo / ancho / alto	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-08	praktisch nöi	praktisch neu	as good as new	casi nuevo	⚠️ doubtful form, to be checked.		zh::A2::m09::l07 zh::unchecked
+m09-l07-09	s Stück	das Stück	each, a piece	la unidad	⚠️ doubtful form, to be checked. zwänzg Franke s Stück	https://www.dwds.de/wb/Stück	zh::A2::m09::l07 zh::unchecked
+m09-l07-10	klemme	klemmen	stick, jam	atascarse	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/klemmen	zh::A2::m09::l07 zh::unchecked
+m09-l07-11	passe	passen	fit	caber, quedar bien	⚠️ doubtful form, to be checked. Das passt nöd.	https://www.dwds.de/wb/passen	zh::A2::m09::l07 zh::unchecked
+m09-l07-12	liifere	liefern	deliver	entregar a domicilio	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/liefern	zh::A2::m09::l07 zh::unchecked
+m09-l07-13	abhole	abholen	pick up	recoger	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/abholen	zh::A2::m09::l07 zh::unchecked
+m09-l07-14	Abgmacht!	Abgemacht!	Deal!	¡Trato hecho!	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Abgemacht	zh::A2::m09::l07 zh::unchecked
+m09-l08-01	zügle zu …	ziehen zu … / umziehen	move in with …	irse a vivir con …	⚠️ doubtful form, to be checked.		zh::A2::m09::l08 zh::unchecked
+m09-l08-02	chünde	kündigen	give notice	rescindir el contrato	⚠️ doubtful form, to be checked. L05	https://www.dwds.de/wb/kündigen	zh::A2::m09::l08 zh::unchecked
+m09-l08-03	d Chündigung	die Kündigung	(letter of) notice	la rescisión	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Kündigung	zh::A2::m09::l08 zh::unchecked
+m09-l08-04	de Termin	der Kündigungstermin	end date (for notice)	la fecha de fin	⚠️ doubtful form, to be checked. L05	https://www.dwds.de/wb/Kündigungstermin	zh::A2::m09::l08 zh::unchecked
+m09-l08-05	de Nachmieter / d Nachmieterin	der Nachmieter / die Nachmieterin	replacement tenant	el nuevo inquilino	⚠️ doubtful form, to be checked.		zh::A2::m09::l08 zh::unchecked
+m09-l08-06	übernää	übernehmen	take over	asumir	⚠️ doubtful form, to be checked. er übernimmt	https://www.dwds.de/wb/übernehmen	zh::A2::m09::l08 zh::unchecked
+m09-l08-07	schriftlich	schriftlich	in writing	por escrito	⚠️ doubtful form, to be checked. M08 L05	https://www.dwds.de/wb/schriftlich	zh::A2::m09::l08 zh::unchecked
+m09-l08-08	igschriebe	eingeschrieben	registered (post)	certificado	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/eingeschrieben	zh::A2::m09::l08 zh::unchecked
+m09-l08-09	d Abgab	die Wohnungsabgabe	handover (move-out)	la entrega de llaves	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Wohnungsabgabe	zh::A2::m09::l08 zh::unchecked
+m09-l08-10	putze	putzen, reinigen	clean	limpiar	⚠️ doubtful form, to be checked. d Endreinigung		zh::A2::m09::l08 zh::unchecked
+m09-l08-11	s Loch / d Löcher	das Loch / die Löcher	hole	el agujero	⚠️ doubtful form, to be checked.		zh::A2::m09::l08 zh::unchecked
+m09-l08-12	zuemache	zumachen	close, fill	cerrar, tapar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/zumachen	zh::A2::m09::l08 zh::unchecked
+m09-l08-13	verchaufe / behalte	verkaufen / behalten	sell / keep	vender / quedarse con	⚠️ doubtful form, to be checked.		zh::A2::m09::l08 zh::unchecked
+m09-l08-14	Doch.	Doch.	Yes (contradicting a "not")	Sí (que sí)	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Doch	zh::A2::m09::l08 zh::unchecked
+m09-l09-01		gesucht	wanted	se busca		https://www.dwds.de/wb/gesucht	zh::A2::m09::l09 zh::unchecked
+m09-l09-02		Zi. / OG / EG	rooms / upper floor / ground floor	hab. / planta / bajo	2. OG = 2nd floor		zh::A2::m09::l09 zh::unchecked
+m09-l09-03		Bezug per …	available from …	disponible a partir de …			zh::A2::m09::l09 zh::unchecked
+m09-l09-04		nach Vereinbarung	by arrangement	a convenir			zh::A2::m09::l09 zh::unchecked
+m09-l09-05		die Gehminute	minute's walk	minuto a pie		https://www.dwds.de/wb/Gehminute	zh::A2::m09::l09 zh::unchecked
+m09-l09-06		der Geschirrspüler	dishwasher	el lavavajillas	Swiss usage: Abwaschmaschine (L06)	https://www.dwds.de/wb/Geschirrspüler	zh::A2::m09::l09 zh::unchecked
+m09-l09-07	d Badwanne	die Badewanne	bathtub	la bañera	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Badewanne	zh::A2::m09::l09 zh::unchecked
+m09-l09-08		ausgerichtet nach Westen	facing west	orientado al oeste			zh::A2::m09::l09 zh::unchecked
+m09-l09-09	s Chällerabteil	das Kellerabteil	storage room in the basement	el trastero	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Kellerabteil	zh::A2::m09::l09 zh::unchecked
+m09-l09-10		die Partei	household (in a building)	el vecino, la vivienda		https://www.dwds.de/wb/Partei	zh::A2::m09::l09 zh::unchecked
+m09-l09-11		nach Absprache	by agreement	previo acuerdo			zh::A2::m09::l09 zh::unchecked
+m09-l09-12		/Mt.	per month	al mes			zh::A2::m09::l09 zh::unchecked
+m09-l09-13		der Nichtraucher	non-smoker	no fumador		https://www.dwds.de/wb/Nichtraucher	zh::A2::m09::l09 zh::unchecked
+m09-l09-14		sich eignen für	be suitable for	ser adecuado para			zh::A2::m09::l09 zh::unchecked

@@ -103,4 +103,4 @@ If you can't tick an item, redo that lesson's practice section before Module 09.
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: at your next visit to an office or counter (Kreisbüro, post office, bank), speak only dialect from *Grüezi* to *Adie*, even if they answer in Standard German.
 
-← [previous lesson](l09-reading-official-letter.md) · ↑ [module](README.md) · [next lesson: Module 09 (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l09-reading-official-letter.md) · ↑ [module](README.md) · [next lesson](../m09-housing/l01-flat-hunting.md) →

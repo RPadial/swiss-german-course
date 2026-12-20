@@ -21,4 +21,4 @@ Offices, towns and procedures in this module are made up or simplified. **For yo
 
 📇 **Anki**: import [`anki/m08.csv`](../../../anki/m08.csv) (tags `zh::A2::m08::l01` … `l09`, plus `zh::unchecked`).
 
-← [Module 07](../m07-health/README.md) · [course home](../../../README.md) · next module: Module 09, Housing (not written yet)
+← [Module 07](../m07-health/README.md) · [course home](../../../README.md) · next module: [Module 09, Housing](../m09-housing/README.md)
