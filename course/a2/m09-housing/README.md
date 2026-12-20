@@ -21,4 +21,4 @@ Companies, streets, ads and prices in this module are made up. Rules on deposits
 
 📇 **Anki**: import [`anki/m09.csv`](../../../anki/m09.csv) (tags `zh::A2::m09::l01` … `l09`, plus `zh::unchecked`).
 
-← [Module 08](../m08-authorities/README.md) · [course home](../../../README.md) · next module: Module 10, Post, bank, insurance (not written yet)
+← [Module 08](../m08-authorities/README.md) · [course home](../../../README.md) · next module: [Module 10, Post, bank, insurance](../m10-post-bank-insurance/README.md)

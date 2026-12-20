@@ -99,4 +99,4 @@ If you can't tick an item, redo that lesson's practice section before Module 10.
 
 🏃 **Do the module for real, fully in 🗣️ ZH**: next time you talk to your caretaker, landlord or a neighbour, describe one thing in the building with a *wo* sentence, from *Grüezi* to *Adie*, all in dialect.
 
-← [previous lesson](l09-reading-flat-ad.md) · ↑ [module](README.md) · [next lesson: Module 10 (not written yet)](../../../README.md#a2-modules-0612) →
+← [previous lesson](l09-reading-flat-ad.md) · ↑ [module](README.md) · [next lesson](../m10-post-bank-insurance/l01-sending-a-parcel.md) →

@@ -1,0 +1,113 @@
+#separator:tab
+#notetype:Züritüütsch
+#deck:Züritüütsch
+#tags column:8
+m10-l01-01	s Päckli	das Paket (Swiss DE: das Päckli)	parcel	el paquete	⚠️ doubtful form, to be checked.		zh::A2::m10::l01 zh::unchecked
+m10-l01-02	de Brief	der Brief	letter	la carta		https://www.dwds.de/wb/Brief	zh::A2::m10::l01 zh::unchecked
+m10-l01-03	schicke	schicken, senden	send	enviar			zh::A2::m10::l01 zh::unchecked
+m10-l01-04	uf Spanie	nach Spanien	to Spain	a España	⚠️ doubtful form, to be checked. countries: uf		zh::A2::m10::l01 zh::unchecked
+m10-l01-05	d A-Post / d B-Post	die A-Post / die B-Post	first / second class	correo urgente / normal	⚠️ doubtful form, to be checked. A: usually next working day		zh::A2::m10::l01 zh::unchecked
+m10-l01-06	iigschriebe	eingeschrieben (Einschreiben)	registered	certificado	⚠️ doubtful form, to be checked. needs a signature		zh::A2::m10::l01 zh::unchecked
+m10-l01-07	d Zolldeklaration	die Zollinhaltserklärung	customs declaration	la declaración de aduana	⚠️ doubtful form, to be checked. for abroad	https://www.dwds.de/wb/Zollinhaltserklärung	zh::A2::m10::l01 zh::unchecked
+m10-l01-08	de Inhalt / de Wärt	der Inhalt / der Wert	contents / value	el contenido / el valor	⚠️ doubtful form, to be checked.		zh::A2::m10::l01 zh::unchecked
+m10-l01-09	s Gschänk	das Geschenk	present	el regalo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Geschenk	zh::A2::m10::l01 zh::unchecked
+m10-l01-10	wiege	wiegen	weigh	pesar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/wiegen	zh::A2::m10::l01 zh::unchecked
+m10-l01-11	d Quittig	die Quittung	receipt	el recibo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Quittung	zh::A2::m10::l01 zh::unchecked
+m10-l01-12	d Sendigsnummer	die Sendungsnummer	tracking number	el número de seguimiento	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Sendungsnummer	zh::A2::m10::l01 zh::unchecked
+m10-l01-13	aachoo	ankommen	arrive	llegar	⚠️ doubtful form, to be checked. er chunnt aa	https://www.dwds.de/wb/ankommen	zh::A2::m10::l01 zh::unchecked
+m10-l01-14	Was dörf s sii?	Was darf es sein?	What would you like?	¿Qué desea?	⚠️ doubtful form, to be checked. counter phrase		zh::A2::m10::l01 zh::unchecked
+m10-l02-01	d Abholiiladig	die Abholungseinladung	pick-up slip	el aviso de recogida	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Abholungseinladung	zh::A2::m10::l02 zh::unchecked
+m10-l02-02	dihäi	zu Hause	at home	en casa			zh::A2::m10::l02 zh::unchecked
+m10-l02-03	de Briefchaschte	der Briefkasten	letterbox	el buzón	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Briefkasten	zh::A2::m10::l02 zh::unchecked
+m10-l02-04	abhole	abholen	collect, pick up	recoger	⚠️ doubtful form, to be checked. M09 L07	https://www.dwds.de/wb/abholen	zh::A2::m10::l02 zh::unchecked
+m10-l02-05	unterschriibe	unterschreiben	sign	firmar	⚠️ doubtful form, to be checked. M09 L05	https://www.dwds.de/wb/unterschreiben	zh::A2::m10::l02 zh::unchecked
+m10-l02-06	uufhebe	aufbewahren (Swiss DE: aufheben)	keep, store	guardar	⚠️ doubtful form, to be checked.		zh::A2::m10::l02 zh::unchecked
+m10-l02-07	sibe Täg	sieben Tage	seven days	siete días	⚠️ doubtful form, to be checked. usual time limit		zh::A2::m10::l02 zh::unchecked
+m10-l02-08	wähle	wählen	choose	elegir	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/wählen	zh::A2::m10::l02 zh::unchecked
+m10-l02-09	schicke la	schicken lassen	have sent	hacer enviar	⚠️ doubtful form, to be checked. M07 L06		zh::A2::m10::l02 zh::unchecked
+m10-l02-10	öpper anders	jemand anderes	someone else	otra persona	⚠️ doubtful form, to be checked. M09 L04		zh::A2::m10::l02 zh::unchecked
+m10-l02-11	d Vollmacht	die Vollmacht	authorisation	la autorización	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Vollmacht	zh::A2::m10::l02 zh::unchecked
+m10-l02-12	us Spanie	aus Spanien	from Spain	de España	⚠️ doubtful form, to be checked.		zh::A2::m10::l02 zh::unchecked
+m10-l02-13	vilicht	vielleicht	maybe	quizás	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/vielleicht	zh::A2::m10::l02 zh::unchecked
+m10-l03-01	es Konto eröffne	ein Konto eröffnen	open an account	abrir una cuenta	⚠️ doubtful form, to be checked.		zh::A2::m10::l03 zh::unchecked
+m10-l03-02	s Privatkonto / s Sparkonto	das Privatkonto / das Sparkonto	current / savings account	la cuenta corriente / de ahorro	⚠️ doubtful form, to be checked.		zh::A2::m10::l03 zh::unchecked
+m10-l03-03	Ich hett gèèrn …	Ich hätte gern …	I'd like …	Quisiera …	⚠️ doubtful form, to be checked. M01		zh::A2::m10::l03 zh::unchecked
+m10-l03-04	d Wohnsitzbestätigung	die Wohnsitzbestätigung	confirmation of residence	el certificado de empadronamiento	⚠️ doubtful form, to be checked. from the Kreisbüro (M08)	https://www.dwds.de/wb/Wohnsitzbestätigung	zh::A2::m10::l03 zh::unchecked
+m10-l03-05	d Debitcharte	die Debitkarte	debit card	la tarjeta de débito	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Debitkarte	zh::A2::m10::l03 zh::unchecked
+m10-l03-06	d Kreditcharte	die Kreditkarte	credit card	la tarjeta de crédito	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Kreditkarte	zh::A2::m10::l03 zh::unchecked
+m10-l03-07	gratis	gratis, kostenlos	free (of charge)	gratis	⚠️ doubtful form, to be checked.		zh::A2::m10::l03 zh::unchecked
+m10-l03-08	Gält abhebe	Geld abheben	withdraw money	sacar dinero	⚠️ doubtful form, to be checked.		zh::A2::m10::l03 zh::unchecked
+m10-l03-09	de Bancomat	der Bancomat (Geldautomat)	cash machine	el cajero	⚠️ doubtful form, to be checked. Helvetism		zh::A2::m10::l03 zh::unchecked
+m10-l03-10	im Ussland	im Ausland	abroad	en el extranjero	⚠️ doubtful form, to be checked.		zh::A2::m10::l03 zh::unchecked
+m10-l03-11	d Gebühr	die Gebühr	fee	la comisión	⚠️ doubtful form, to be checked. M08 L03	https://www.dwds.de/wb/Gebühr	zh::A2::m10::l03 zh::unchecked
+m10-l03-12	s E-Banking	das E-Banking	online banking	la banca online	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/E-Banking	zh::A2::m10::l03 zh::unchecked
+m10-l03-13	d IBAN	die IBAN	IBAN	el IBAN	⚠️ doubtful form, to be checked. CH…	https://www.dwds.de/wb/IBAN	zh::A2::m10::l03 zh::unchecked
+m10-l03-14	… worde	… geworden	become, turned (age)	cumplido	⚠️ doubtful form, to be checked. sächsedrissg worde		zh::A2::m10::l03 zh::unchecked
+m10-l04-01	d Rächnig	die Rechnung	bill	la factura	⚠️ doubtful form, to be checked. M08 L08	https://www.dwds.de/wb/Rechnung	zh::A2::m10::l04 zh::unchecked
+m10-l04-02	d QR-Rächnig	die QR-Rechnung	QR bill	la factura con código QR	⚠️ doubtful form, to be checked. standard in CH	https://www.dwds.de/wb/QR-Rechnung	zh::A2::m10::l04 zh::unchecked
+m10-l04-03	scanne	scannen	scan	escanear	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/scannen	zh::A2::m10::l04 zh::unchecked
+m10-l04-04	d Mahnig	die Mahnung	payment reminder	el recordatorio de pago	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Mahnung	zh::A2::m10::l04 zh::unchecked
+m10-l04-05	d Mahngebühr	die Mahngebühr	reminder fee	el recargo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Mahngebühr	zh::A2::m10::l04 zh::unchecked
+m10-l04-06	vergässe → vergässe	vergessen → vergessen	forget	olvidar	⚠️ doubtful form, to be checked. Ich ha s vergässe.		zh::A2::m10::l04 zh::unchecked
+m10-l04-07	de Dauerauftrag	der Dauerauftrag	standing order	la transferencia periódica	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Dauerauftrag	zh::A2::m10::l04 zh::unchecked
+m10-l04-08	automatisch	automatisch	automatically	automáticamente	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/automatisch	zh::A2::m10::l04 zh::unchecked
+m10-l04-09	d Miete	die Miete	rent	el alquiler	⚠️ doubtful form, to be checked. also de Mietziis (M09)	https://www.dwds.de/wb/Miete	zh::A2::m10::l04 zh::unchecked
+m10-l04-10	de Strom	der Strom	electricity	la luz	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Strom	zh::A2::m10::l04 zh::unchecked
+m10-l04-11	bestätige	bestätigen	confirm	confirmar	⚠️ doubtful form, to be checked. M08 L05	https://www.dwds.de/wb/bestätigen	zh::A2::m10::l04 zh::unchecked
+m10-l04-12	d Betreibig	die Betreibung	debt collection	el procedimiento de cobro	⚠️ doubtful form, to be checked. M09 L04	https://www.dwds.de/wb/Betreibung	zh::A2::m10::l04 zh::unchecked
+m10-l04-13	nüme	nicht mehr	no longer, not again	ya no	⚠️ doubtful form, to be checked. M07		zh::A2::m10::l04 zh::unchecked
+m10-l04-14	z zale	zu bezahlen	to pay	pagar	⚠️ doubtful form, to be checked. vergässe z zale		zh::A2::m10::l04 zh::unchecked
+m10-l05-01	d Chrankekasse	die Krankenkasse	health insurer	la aseguradora médica	M07	https://www.dwds.de/wb/Krankenkasse	zh::A2::m10::l05 zh::unchecked
+m10-l05-02	d Prämie	die Prämie	premium (monthly fee)	la cuota	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Prämie	zh::A2::m10::l05 zh::unchecked
+m10-l05-03	d Franchise	die Franchise	(annual) excess	la franquicia	⚠️ doubtful form, to be checked. French word	https://www.dwds.de/wb/Franchise	zh::A2::m10::l05 zh::unchecked
+m10-l05-04	de Selbstbehalt	der Selbstbehalt	co-payment	el copago	⚠️ doubtful form, to be checked. usually 10 %	https://www.dwds.de/wb/Selbstbehalt	zh::A2::m10::l05 zh::unchecked
+m10-l05-05	d Grundversicherig	die Grundversicherung	basic insurance	el seguro básico	⚠️ doubtful form, to be checked. compulsory	https://www.dwds.de/wb/Grundversicherung	zh::A2::m10::l05 zh::unchecked
+m10-l05-06	d Zuesatzversicherig	die Zusatzversicherung	supplementary insurance	el seguro complementario	⚠️ doubtful form, to be checked. optional	https://www.dwds.de/wb/Zusatzversicherung	zh::A2::m10::l05 zh::unchecked
+m10-l05-07	d Leischtig	die Leistung	benefit, what's covered	la prestación	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Leistung	zh::A2::m10::l05 zh::unchecked
+m10-l05-08	erhöhe	erhöhen	raise	subir	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/erhöhen	zh::A2::m10::l05 zh::unchecked
+m10-l05-09	wächsle	wechseln	change, switch	cambiar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/wechseln	zh::A2::m10::l05 zh::unchecked
+m10-l05-10	vergliiche	vergleichen	compare	comparar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/vergleichen	zh::A2::m10::l05 zh::unchecked
+m10-l05-11	tüüf / di tüüfscht	tief / die tiefste	low / the lowest	bajo / la más baja	⚠️ doubtful form, to be checked. Swiss DE tief = low		zh::A2::m10::l05 zh::unchecked
+m10-l05-12	Ich würd …	Ich würde …	I would …	Yo … (-ría)	⚠️ doubtful form, to be checked. advice		zh::A2::m10::l05 zh::unchecked
+m10-l05-13	sälber	selbst, selber	yourself	uno mismo	⚠️ doubtful form, to be checked.		zh::A2::m10::l05 zh::unchecked
+m10-l05-14	s Prozänt	das Prozent	per cent	el por ciento	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Prozent	zh::A2::m10::l05 zh::unchecked
+m10-l06-01	d Versicherig	die Versicherung	insurance, insurer	el seguro	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Versicherung	zh::A2::m10::l06 zh::unchecked
+m10-l06-02	d Privathaftpflicht	die Privathaftpflichtversicherung	personal liability insurance	el seguro de responsabilidad civil	⚠️ doubtful form, to be checked. damage you cause to others	https://www.dwds.de/wb/Privathaftpflichtversicherung	zh::A2::m10::l06 zh::unchecked
+m10-l06-03	d Husratversicherig	die Hausratversicherung	household contents insurance	el seguro del hogar	⚠️ doubtful form, to be checked. your own things	https://www.dwds.de/wb/Hausratversicherung	zh::A2::m10::l06 zh::unchecked
+m10-l06-04	en Schade mälde	einen Schaden melden	report damage, make a claim	dar un parte	⚠️ doubtful form, to be checked.		zh::A2::m10::l06 zh::unchecked
+m10-l06-05	Was isch passiert?	Was ist passiert?	What happened?	¿Qué ha pasado?	⚠️ doubtful form, to be checked.		zh::A2::m10::l06 zh::unchecked
+m10-l06-06	umghei → umgheit	umfallen, umkippen	fall over	volcarse, caerse	⚠️ doubtful form, to be checked. with sii		zh::A2::m10::l06 zh::unchecked
+m10-l06-07	abeghei → abegheit	herunterfallen	fall down	caerse	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/herunterfallen	zh::A2::m10::l06 zh::unchecked
+m10-l06-08	Mir isch …	Mir ist …	(it happened) to me	Se me …	⚠️ doubtful form, to be checked. Mir isch s Handy abegheit.		zh::A2::m10::l06 zh::unchecked
+m10-l06-09	de Kostevoraschlag	der Kostenvoranschlag	quote, estimate	el presupuesto	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Kostenvoranschlag	zh::A2::m10::l06 zh::unchecked
+m10-l06-10	s Schadeformular	das Schadenformular	claim form	el formulario del parte	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Schadenformular	zh::A2::m10::l06 zh::unchecked
+m10-l06-11	de Ziitwärt / de Nöiwärt	der Zeitwert / der Neuwert	current / replacement value	el valor actual / a nuevo	⚠️ doubtful form, to be checked.		zh::A2::m10::l06 zh::unchecked
+m10-l06-12	koschte → kostet	kosten → gekostet	cost	costar	⚠️ doubtful form, to be checked. Er hät … kostet.		zh::A2::m10::l06 zh::unchecked
+m10-l06-13	i d Reparatur bringe	zur Reparatur bringen	take to be repaired	llevar a reparar	⚠️ doubtful form, to be checked.		zh::A2::m10::l06 zh::unchecked
+m10-l07-01	s Portmonee	das Portemonnaie	wallet, purse	la cartera	⚠️ doubtful form, to be checked. French loan	https://www.dwds.de/wb/Portemonnaie	zh::A2::m10::l07 zh::unchecked
+m10-l07-02	stäle → gstole	stehlen → gestohlen	steal	robar	⚠️ doubtful form, to be checked.		zh::A2::m10::l07 zh::unchecked
+m10-l07-03	isch gstole worde	ist gestohlen worden	has been stolen	ha sido robado	⚠️ doubtful form, to be checked. passive		zh::A2::m10::l07 zh::unchecked
+m10-l07-04	sperre	sperren	block	bloquear	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/sperren	zh::A2::m10::l07 zh::unchecked
+m10-l07-05	gsperrt	gesperrt	blocked	bloqueado	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/gesperrt	zh::A2::m10::l07 zh::unchecked
+m10-l07-06	merke	merken	notice	darse cuenta	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/merken	zh::A2::m10::l07 zh::unchecked
+m10-l07-07	vor zää Minute	vor zehn Minuten	ten minutes ago	hace diez minutos	⚠️ doubtful form, to be checked.		zh::A2::m10::l07 zh::unchecked
+m10-l07-08	de Geburtstag	das Geburtsdatum	date of birth	la fecha de nacimiento	⚠️ doubtful form, to be checked. M05	https://www.dwds.de/wb/Geburtsdatum	zh::A2::m10::l07 zh::unchecked
+m10-l07-09	nöii	neu	new	nuevo/a	⚠️ doubtful form, to be checked. e nöii Charte	https://www.dwds.de/wb/neu	zh::A2::m10::l07 zh::unchecked
+m10-l07-10	de Diebstahl	der Diebstahl	theft	el robo	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Diebstahl	zh::A2::m10::l07 zh::unchecked
+m10-l07-11	nüt	nichts	nothing	nada	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/nichts	zh::A2::m10::l07 zh::unchecked
+m10-l07-12	usläne	ausleihen	lend	prestar	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/ausleihen	zh::A2::m10::l07 zh::unchecked
+m10-l07-13	Mach ich.	Mache ich.	I will.	Lo haré.	⚠️ doubtful form, to be checked.		zh::A2::m10::l07 zh::unchecked
+m10-l08-01	d Police	die Versicherungspolice	policy	la póliza	⚠️ doubtful form, to be checked. French loan	https://www.dwds.de/wb/Versicherungspolice	zh::A2::m10::l08 zh::unchecked
+m10-l08-02		die Gesundheitskosten	health costs	el gasto sanitario		https://www.dwds.de/wb/Gesundheitskosten	zh::A2::m10::l08 zh::unchecked
+m10-l08-03		steigen	rise	subir		https://www.dwds.de/wb/steigen	zh::A2::m10::l08 zh::unchecked
+m10-l08-04		deshalb	therefore	por eso	ZH: drum (M08)	https://www.dwds.de/wb/deshalb	zh::A2::m10::l08 zh::unchecked
+m10-l08-05		sich erhöhen	increase	aumentar	L05: erhöhe		zh::A2::m10::l08 zh::unchecked
+m10-l08-06		obligatorisch	compulsory	obligatorio		https://www.dwds.de/wb/obligatorisch	zh::A2::m10::l08 zh::unchecked
+m10-l08-07		per 1. Januar	as of 1 January	a partir del 1 de enero	Swiss DE per		zh::A2::m10::l08 zh::unchecked
+m10-l08-08		bzw. (beziehungsweise)	or, respectively	o, respectivamente			zh::A2::m10::l08 zh::unchecked
+m10-l08-09		z. B. (zum Beispiel)	e.g.	p. ej.			zh::A2::m10::l08 zh::unchecked
+m10-l08-10	s Hausarztmodell	das Hausarztmodell	GP model	modelo con médico de cabecera	⚠️ doubtful form, to be checked. first see your GP; cheaper	https://www.dwds.de/wb/Hausarztmodell	zh::A2::m10::l08 zh::unchecked
+m10-l08-11		die Mitteilung	notice, message	la comunicación		https://www.dwds.de/wb/Mitteilung	zh::A2::m10::l08 zh::unchecked
+m10-l08-12		eintreffen	arrive	llegar	muss … eintreffen	https://www.dwds.de/wb/eintreffen	zh::A2::m10::l08 zh::unchecked
+m10-l08-13		dieselben Fristen	the same deadlines	los mismos plazos			zh::A2::m10::l08 zh::unchecked
+m10-l08-14		die Bestimmung	provision, rule	la disposición		https://www.dwds.de/wb/Bestimmung	zh::A2::m10::l08 zh::unchecked

@@ -43,7 +43,7 @@ Lucía got the flat! She signs the contract at the management company's office. 
 | 07 | d Chündigungsfrischt ⚠️ | die Kündigungsfrist | notice period | el plazo de preaviso | |
 | 08 | chünde ⚠️ | kündigen | give notice | rescindir el contrato | L08 |
 | 09 | d Unterschrift ⚠️ | die Unterschrift | signature | la firma | |
-| 10 | underschriibe ⚠️ | unterschreiben | sign | firmar | |
+| 10 | unterschriibe ⚠️ | unterschreiben | sign | firmar | |
 | 11 | Wäm sini …? ⚠️ | Wessen …? | Whose …? | ¿De quién …? | M08 L01 |
 | 12 | d Wonigsabgab ⚠️ | die Wohnungsübergabe | flat handover | la entrega del piso | |
 | 13 | s Protokoll ⚠️ | das (Übergabe)protokoll | handover report | el acta de entrega | |
