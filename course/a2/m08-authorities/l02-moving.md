@@ -20,8 +20,8 @@ Lucía has moved to a new flat in another part of Zurich. She goes to the Kreisb
 | 🙋 | Am èrschte März. ⚠️ | Am ersten März. | On the first of March. |
 | 👨‍💼 | Händ Si Ire Uswiis und de Mietvertrag debii? ⚠️ | Haben Sie Ihren Ausweis und den Mietvertrag dabei? | Do you have your permit card and the rental contract with you? |
 | 🙋 | Ja, da sind si. | Ja, hier sind sie. | Yes, here they are. |
-| 👨‍💼 | Wohned Si elei? ⚠️ | Wohnen Sie allein? | Do you live alone? |
-| 🙋 | Ja, elei. ⚠️ | Ja, allein. | Yes, alone. |
+| 👨‍💼 | Wohned Si eläi? ⚠️ | Wohnen Sie allein? | Do you live alone? |
+| 🙋 | Ja, eläi. ⚠️ | Ja, allein. | Yes, alone. |
 | 👨‍💼 | Guet. Si überchömed e Bestätigung per Post. ⚠️ | Gut. Sie erhalten eine Bestätigung per Post. | Fine. You'll get a confirmation by post. |
 | 🙋 | Mues ich d Adrässe no anderswo mälde? ⚠️ | Muss ich die Adresse noch anderswo melden? | Do I need to report the address anywhere else? |
 | 👨‍💼 | Ja: bi de Chrankekasse, bi de Bank, bim Arbetgeber und bi de Post. ⚠️ | Ja: bei der Krankenkasse, bei der Bank, beim Arbeitgeber und bei der Post. | Yes: to your health insurance, your bank, your employer and the post office. |
@@ -41,7 +41,7 @@ Lucía has moved to a new flat in another part of Zurich. She goes to the Kreisb
 | 04 | mälde ⚠️ | melden | report, register | comunicar, registrar | |
 | 05 | de Mietvertrag ⚠️ | der Mietvertrag | rental contract | el contrato de alquiler | |
 | 06 | de Uswiis ⚠️ | der Ausweis | ID; residence permit card | el carné, el permiso | *de L- / B- / C-Uswiis* = L / B / C permit |
-| 07 | elei ⚠️ | allein | alone | solo/a | |
+| 07 | eläi ⚠️ | allein | alone | solo/a | |
 | 08 | d Bestätigung ⚠️ | die Bestätigung | confirmation | la confirmación | |
 | 09 | überchoo ⚠️ | erhalten, bekommen | receive, get | recibir | M04 |
 | 10 | per Post ⚠️ | per Post | by post | por correo | |
