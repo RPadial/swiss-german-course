@@ -262,7 +262,7 @@ wayfinder/                        planning map and decisions
 
 ## 11. Known gaps to keep in mind while writing
 
-- The CEFR paraphrases: the A1 self-assessment grid wording was checked on 2026-12-20 against the official grid (Europass copy, © EU and Council of Europe; coe.int still answers HTTP 403 to automated fetching). The Companion Volume scales in the CEFR research are still unchecked; check the A2 grid row before writing the A2 self-check.
+- The CEFR paraphrases: the A1 self-assessment grid wording was checked on 2026-12-20 against the official grid (Europass copy, © EU and Council of Europe; coe.int still answers HTTP 403 to automated fetching). The A2 grid row was read the same day. Two findings: A2 reading includes "short simple personal letters" (M06 L09 fits); A2 spoken production covers family, living conditions, education and "my present or most recent job" (for M11), while "describe experiences and events" sits in the **B1** cell. M06's goal (telling what happened) therefore leans on the more detailed CEFR scales, which are said to put "past activities and personal experiences" at A2; that claim, from memory, is unchecked because coe.int is blocked. Keep M06's tasks short and concrete (A2), and check this before the A2 self-check quotes a level claim.
 - Zurich pronoun, dative-article and clitic forms need the native reviewer.
 - *Uf Widerluege* has no primary Zurich source; prefer *Adie* / *Tschau* until it is confirmed.
 - Swiss DE *ich bin gesessen* (perfect with *sein*): confirm in the Variantenwörterbuch before teaching it.

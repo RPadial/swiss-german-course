@@ -42,7 +42,7 @@ A self-study course to reach about **A2** in spoken and heard Zurich German (�
 
 | # | Module | By the end you can… | Status |
 |---|---|---|---|
-| 06 | Telling what happened | …say what you did and what happened | not written yet |
+| 06 | [Telling what happened](course/a2/m06-telling-what-happened/README.md) | …say what you did and what happened | written · ⚠️ dialect not yet checked |
 | 07 | Health | …make an appointment and describe symptoms | not written yet |
 | 08 | Authorities | …handle permits and official letters | not written yet |
 | 09 | Housing A2 | …look at flats and deal with the landlord | not written yet |

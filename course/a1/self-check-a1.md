@@ -143,9 +143,9 @@ Words you may not know: *Ostern* Easter · *Karfreitag* Good Friday · *die Kass
 
 - If **a third or more** of a module's statements are ❌, redo that module's **review lesson** (and the lessons it sends you to) before you start A2.
 - Otherwise, start A2 now and come back to your ❌ and 🟡 items once a week.
-- You are never blocked from A2: Module 06 repeats the A1 situations at a higher level.
+- You are never blocked from A2: Module 06 builds on the A1 situations (weekend talk, transport, eating out).
 
 📇 **Anki**: no new cards. In the Anki browser, search for the tag of each module you marked ❌ (for example `tag:zh::A1::m03`) and review those cards again.
 🏃 **Real-life mission**: have one five-minute conversation fully in dialect with someone you haven't spoken to before: a neighbour, a shop assistant or a colleague from another team.
 
-← [previous lesson](m05-free-time/l08-review.md) · ↑ [course home](../../README.md) · [next: Module 06, A2 (not written yet)](../../README.md#a2-modules-0612) →
+← [previous lesson](m05-free-time/l08-review.md) · ↑ [course home](../../README.md) · [next lesson: Module 06](../a2/m06-telling-what-happened/l01-weekend.md) →
