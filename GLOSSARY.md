@@ -59,3 +59,9 @@ A resource (usually paid) that is suggested but never required to complete a les
 
 **Real-life mission**
 The last item of every lesson: one concrete task to do in Zurich using that lesson's phrases.
+
+**Vocabulary table**
+The table in each lesson listing its words and key phrases. It is the only place a word is recorded; the Anki cards are generated from it.
+
+**Recognise card / Produce card**
+The two flashcards made from each vocabulary row: 🗣️ ZH → meaning, and Spanish prompt → 🗣️ ZH.

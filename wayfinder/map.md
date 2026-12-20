@@ -31,10 +31,11 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 - [What are the levels, modules and lesson count?](tickets/005-levels-and-modules.md): about 118 lessons at 3/week; A1 = Modules 0–5 (arrival kit to free time), A2 = Modules 6–12 (past tense to Zurich social life); both tracks in every lesson; a review per module and a self-check per level; the 12-step grammar backbone.
 - [How may lessons use outside sources?](tickets/008-source-use-rules.md): link only, free resources only; default sources are Swiss German for Beginners (dialect, by timestamp) and Nicos Weg + DWDS (Standard German); at least one dialect clip per lesson; one source list with last-checked dates; a link-rot policy.
 - [What does a lesson look like?](tickets/006-lesson-template.md): textbook template (dialogue table → vocabulary → how it works → practice with a hidden answer key → self-check → Anki pointer → real-life mission), ⏱️ per section.
+- [What format do vocabulary tables and the Anki CSV use?](tickets/007-anki-export.md): lesson tables are the source and the CSVs are generated per module; two cards (recognise ZH, produce from a Spanish prompt) with DE on the back; a custom note type with a one-page setup guide; hierarchical tags.
 
 ## Not yet specified
 
-- **Repo layout and naming**: folder structure for levels, modules and lessons, plus where the Anki CSVs, the source list and the sound key live.
+- **Repo layout and naming**: folder structure for levels, modules and lessons, plus where the Anki CSVs and their generator script, the Anki setup guide, the source list and the sound key live.
 - **Writing workflow**: how lessons get written after the map (order, batch size, quality checklist). This may stay outside the map if it's pure execution.
 
 ## Out of scope
