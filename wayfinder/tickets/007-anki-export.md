@@ -37,3 +37,7 @@ Changed by [How will dialect content be checked for accuracy?](009-dialect-accur
 - The vocabulary table gains a first column `#` with stable row numbers.
 - The note type's first field is now `ID` (`m<n>-l<nn>-<#>`), so the fields are ID, ZH, DE, EN, ES, Notes, DWDS.
 - Notes from modules not yet checked by a native speaker carry the extra tag `zh::unchecked`.
+
+### Amendment: zero-padding (2026-12-20)
+
+Changed by [How is the course laid out in the repo?](011-repo-layout.md): module numbers are zero-padded everywhere, so IDs are `m01-l03-04` (not `m1-l03-04`), tags are `zh::A1::m01::l03`, and CSV files are `anki/m01.csv`.

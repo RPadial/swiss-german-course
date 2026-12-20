@@ -34,6 +34,7 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 - [What format do vocabulary tables and the Anki CSV use?](tickets/007-anki-export.md): lesson tables are the source and the CSVs are generated per module; two cards (recognise ZH, produce from a Spanish prompt) with DE on the back; a custom note type with a one-page setup guide; hierarchical tags.
 - [How will dialect content be checked for accuracy?](tickets/009-dialect-accuracy-check.md): a paid Zurich tutor checks one review sheet per module; pre-checks against the linked clip and references; lesson status ⚠️/✅ plus inline ⚠️; study allowed before the check (tag `zh::unchecked`); a stable `#` ID column (this amends the Anki decision).
 - [What do reading, review and self-check lessons look like?](tickets/010-special-lesson-types.md): reading lesson = template with a 📄 DE text instead of the dialogue; review lesson = no new words, five recall/role-play blocks; self-check = 45 min with an "I can…" list and recorded tasks, rated ✅🟡❌, redo the module review if ≥⅓ ❌.
+- [How is the course laid out in the repo?](tickets/011-repo-layout.md): `course/a1|a2/m<nn>-<slug>/l<nn>-<slug>.md` with module READMEs and review sheets; `course/start/` for the sound key and Anki setup; `anki/`, `tools/`, `reference/sources.md`; zero-padded IDs everywhere (amends Anki and dialect check); footer navigation.
 
 ## Not yet specified
 
