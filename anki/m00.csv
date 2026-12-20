@@ -1,0 +1,99 @@
+#separator:tab
+#notetype:Züritüütsch
+#deck:Züritüütsch
+#tags column:8
+m00-l01-01	Züri	Zürich	Zurich	Zúrich	short ü; the city and the canton	https://www.dwds.de/wb/Zürich	zh::A1::m00::l01 zh::unchecked
+m00-l01-02	Züritüütsch	Zürichdeutsch	Zurich German	el alemán de Zúrich	long üü in -tüütsch	https://www.dwds.de/wb/Zürichdeutsch	zh::A1::m00::l01 zh::unchecked
+m00-l01-03	d Schwiiz	die Schweiz	Switzerland	Suiza	long ii	https://www.dwds.de/wb/Schweiz	zh::A1::m00::l01 zh::unchecked
+m00-l01-04	d Chuchi	die Küche	kitchen	la cocina	ch at the start, in the throat	https://www.dwds.de/wb/Küche	zh::A1::m00::l01 zh::unchecked
+m00-l01-05	s Chuchichäschtli	das Küchenkästchen	kitchen cupboard	el armario de cocina	the famous test word; rarely used	https://www.dwds.de/wb/Küchenkästchen	zh::A1::m00::l01 zh::unchecked
+m00-l01-06	de Chäs	der Käse	cheese	el queso		https://www.dwds.de/wb/Käse	zh::A1::m00::l01 zh::unchecked
+m00-l01-07	ich	ich	I	yo	ch always in the throat	https://www.dwds.de/wb/ich	zh::A1::m00::l01 zh::unchecked
+m00-l01-08	isch	ist	is	es / está		https://www.dwds.de/wb/ist	zh::A1::m00::l01 zh::unchecked
+m00-l01-09	guet	gut	good	bueno	ue = two sounds: "gu-et"	https://www.dwds.de/wb/gut	zh::A1::m00::l01 zh::unchecked
+m00-l01-10	nöd	nicht	not	no	Zurich form	https://www.dwds.de/wb/nicht	zh::A1::m00::l01 zh::unchecked
+m00-l01-11	Säg emal …!	Sag mal …!	Say …!	¡Di …!	to one person you say du to		zh::A1::m00::l01 zh::unchecked
+m00-l01-12	Du chasch das!	Du kannst das!	You can do it!	¡Tú puedes!			zh::A1::m00::l01 zh::unchecked
+m00-l02-01	Grüezi!	Guten Tag!	Hello! (formal)	¡Buenos días! (a usted)	to one person you say Si to; any time of day		zh::A1::m00::l02 zh::unchecked
+m00-l02-02	Grüezi mitenand!	Guten Tag zusammen!	Hello everyone! (formal)	¡Buenos días a todos!	to a group		zh::A1::m00::l02 zh::unchecked
+m00-l02-03	Hoi!	Hallo!	Hi!	¡Hola! (a un amigo)	to someone you say du to	https://www.dwds.de/wb/Hallo	zh::A1::m00::l02 zh::unchecked
+m00-l02-04	Hoi zäme!	Hallo zusammen!	Hi everyone!	¡Hola a todos!	to a group of friends		zh::A1::m00::l02 zh::unchecked
+m00-l02-05	Sali!	Hallo!	Hi!	¡Hola!	informal, like Hoi	https://www.dwds.de/wb/Hallo	zh::A1::m00::l02 zh::unchecked
+m00-l02-06	Guete Morge!	Guten Morgen!	Good morning!	¡Buenos días!	formal and informal		zh::A1::m00::l02 zh::unchecked
+m00-l02-07	Guetenaabig!	Guten Abend!	Good evening!	¡Buenas tardes / noches!	Zurich Tourism spelling; often just Naabig!		zh::A1::m00::l02 zh::unchecked
+m00-l02-08	Adie!	Auf Wiedersehen!	Goodbye!	¡Adiós! (a usted)	formal: shops, neighbours; from French adieu		zh::A1::m00::l02 zh::unchecked
+m00-l02-09	Tschau!	Tschüss!	Bye!	¡Chao!	informal; also Tschüss!	https://www.dwds.de/wb/Tschüss	zh::A1::m00::l02 zh::unchecked
+m00-l02-10	En schöne Tag!	Einen schönen Tag!	Have a nice day!	¡Que tenga un buen día!			zh::A1::m00::l02 zh::unchecked
+m00-l02-11	Glichfalls!	Gleichfalls!	You too!	¡Igualmente!	answer to a wish	https://www.dwds.de/wb/Gleichfalls	zh::A1::m00::l02 zh::unchecked
+m00-l02-12	merci	danke	thank you	gracias	stress the first syllable: mèr-si	https://www.dwds.de/wb/danke	zh::A1::m00::l02 zh::unchecked
+m00-l02-13	merci vilmal	vielen Dank	thanks a lot	muchas gracias	Germany says vielen Dank, Zurich vilmal		zh::A1::m00::l02 zh::unchecked
+m00-l02-14	bitte	bitte	please	por favor		https://www.dwds.de/wb/bitte	zh::A1::m00::l02 zh::unchecked
+m00-l02-15	Gèèrn gschee.	Gern geschehen.	You're welcome.	De nada.	answer to merci		zh::A1::m00::l02 zh::unchecked
+m00-l02-16	Wie gaats?	Wie geht's?	How's it going?	¿Qué tal?	informal		zh::A1::m00::l02 zh::unchecked
+m00-l03-01	Si	Sie	you (formal)	usted	always capitalised; verb ends in -ed	https://www.dwds.de/wb/Sie	zh::A1::m00::l03 zh::unchecked
+m00-l03-02	du	du	you (informal)	tú	verb ends in -sch	https://www.dwds.de/wb/du	zh::A1::m00::l03 zh::unchecked
+m00-l03-03	Wie heissed Si?	Wie heissen Sie?	What's your name? (formal)	¿Cómo se llama (usted)?			zh::A1::m00::l03 zh::unchecked
+m00-l03-04	Wie heissisch (du)?	Wie heisst du?	What's your name? (informal)	¿Cómo te llamas?			zh::A1::m00::l03 zh::unchecked
+m00-l03-05	Ich heisse …	Ich heisse …	My name is …	Me llamo …			zh::A1::m00::l03 zh::unchecked
+m00-l03-06	Ich bi de … / d …	Ich bin …	I'm … (name)	Soy …	informal: de for a man, d for a woman, before the first name		zh::A1::m00::l03 zh::unchecked
+m00-l03-07	Freut mi.	Freut mich.	Nice to meet you.	Encantado / encantada.	Swiss people say it even when they don't mean it		zh::A1::m00::l03 zh::unchecked
+m00-l03-08	Wo chömed Si här?	Woher kommen Sie?	Where are you from? (formal)	¿De dónde es (usted)?			zh::A1::m00::l03 zh::unchecked
+m00-l03-09	Wo chunsch du här?	Woher kommst du?	Where are you from? (informal)	¿De dónde eres?			zh::A1::m00::l03 zh::unchecked
+m00-l03-10	Ich chume us Spanie.	Ich komme aus Spanien.	I'm from Spain.	Soy de España.			zh::A1::m00::l03 zh::unchecked
+m00-l03-11	Ich wone z Züri.	Ich wohne in Zürich.	I live in Zurich.	Vivo en Zúrich.	z = "in" before a town name		zh::A1::m00::l03 zh::unchecked
+m00-l03-12	Wie gaats Ine?	Wie geht es Ihnen?	How are you? (formal)	¿Cómo está (usted)?			zh::A1::m00::l03 zh::unchecked
+m00-l03-13	Guet, merci. Und Ine? / Und dir?	Gut, danke. Und Ihnen? / Und dir?	Fine, thanks. And you?	Bien, gracias. ¿Y usted? / ¿Y tú?	answer with the same register you were asked in		zh::A1::m00::l03 zh::unchecked
+m00-l03-14	Es gaat.	Es geht.	So-so.	Regular.			zh::A1::m00::l03 zh::unchecked
+m00-l03-15	Mir chönd Du säge.	Wir können uns duzen.	Let's use du.	Podemos tutearnos.	⚠️ doubtful form, to be checked. the older or senior person usually offers it		zh::A1::m00::l03 zh::unchecked
+m00-l04-01	Äxgüsi!	Entschuldigung!	Excuse me! / Sorry!	¡Perdone! / ¡Perdón!	to get attention or to apologise for a small thing; from French excusez	https://www.dwds.de/wb/Entschuldigung	zh::A1::m00::l04 zh::unchecked
+m00-l04-02	sorry	Entschuldigung	sorry	perdón	very common, also in dialect; rolled r	https://www.dwds.de/wb/Entschuldigung	zh::A1::m00::l04 zh::unchecked
+m00-l04-03	Ich verstaa nöd.	Ich verstehe nicht.	I don't understand.	No entiendo.			zh::A1::m00::l04 zh::unchecked
+m00-l04-04	Chönd Si das nomal säge?	Können Sie das noch einmal sagen?	Can you say that again?	¿Puede repetirlo?			zh::A1::m00::l04 zh::unchecked
+m00-l04-05	Echli langsamer, bitte.	Etwas langsamer, bitte.	A bit slower, please.	Un poco más despacio, por favor.			zh::A1::m00::l04 zh::unchecked
+m00-l04-06	Reded Si Änglisch?	Sprechen Sie Englisch?	Do you speak English? (formal)	¿Habla (usted) inglés?			zh::A1::m00::l04 zh::unchecked
+m00-l04-07	Redsch du Änglisch?	Sprichst du Englisch?	Do you speak English? (informal)	¿Hablas inglés?			zh::A1::m00::l04 zh::unchecked
+m00-l04-08	Chönd Si Hochtüütsch rede?	Können Sie Hochdeutsch sprechen?	Can you speak Standard German?	¿Puede hablar alemán estándar?	useful for reading-track practice		zh::A1::m00::l04 zh::unchecked
+m00-l04-09	Ich lèrne Züritüütsch.	Ich lerne Zürichdeutsch.	I'm learning Zurich German.	Estoy aprendiendo alemán de Zúrich.	⚠️ doubtful form, to be checked. makes people slow down and smile		zh::A1::m00::l04 zh::unchecked
+m00-l04-10	Chönd Si mir hälfe?	Können Sie mir helfen?	Can you help me?	¿Me puede ayudar?			zh::A1::m00::l04 zh::unchecked
+m00-l04-11	Was heisst …?	Was heisst …?	What does … mean?	¿Qué significa …?			zh::A1::m00::l04 zh::unchecked
+m00-l04-12	Wie säit mer … uf Züritüütsch?	Wie sagt man … auf Zürichdeutsch?	How do you say … in Zurich German?	¿Cómo se dice … en alemán de Zúrich?			zh::A1::m00::l04 zh::unchecked
+m00-l04-13	Kei Problem.	Kein Problem.	No problem.	No hay problema.			zh::A1::m00::l04 zh::unchecked
+m00-l04-14	Nei	Nein	No	No		https://www.dwds.de/wb/Nein	zh::A1::m00::l04 zh::unchecked
+m00-l05-01	null	null	zero	cero		https://www.dwds.de/wb/null	zh::A1::m00::l05 zh::unchecked
+m00-l05-02	äis	eins	one	uno	⚠️ doubtful form, to be checked. when counting; en / e / es before a noun (M01)	https://www.dwds.de/wb/eins	zh::A1::m00::l05 zh::unchecked
+m00-l05-03	zwäi	zwei	two	dos	also zwee (masculine) and zwo (feminine) for recognition	https://www.dwds.de/wb/zwei	zh::A1::m00::l05 zh::unchecked
+m00-l05-04	drüü	drei	three	tres		https://www.dwds.de/wb/drei	zh::A1::m00::l05 zh::unchecked
+m00-l05-05	vier	vier	four	cuatro	v = f	https://www.dwds.de/wb/vier	zh::A1::m00::l05 zh::unchecked
+m00-l05-06	füüf	fünf	five	cinco	no n in Zurich	https://www.dwds.de/wb/fünf	zh::A1::m00::l05 zh::unchecked
+m00-l05-07	sächs	sechs	six	seis		https://www.dwds.de/wb/sechs	zh::A1::m00::l05 zh::unchecked
+m00-l05-08	sibe	sieben	seven	siete		https://www.dwds.de/wb/sieben	zh::A1::m00::l05 zh::unchecked
+m00-l05-09	acht	acht	eight	ocho		https://www.dwds.de/wb/acht	zh::A1::m00::l05 zh::unchecked
+m00-l05-10	nüün	neun	nine	nueve		https://www.dwds.de/wb/neun	zh::A1::m00::l05 zh::unchecked
+m00-l05-11	zää	zehn	ten	diez		https://www.dwds.de/wb/zehn	zh::A1::m00::l05 zh::unchecked
+m00-l05-12	elf	elf	eleven	once		https://www.dwds.de/wb/elf	zh::A1::m00::l05 zh::unchecked
+m00-l05-13	zwölf	zwölf	twelve	doce		https://www.dwds.de/wb/zwölf	zh::A1::m00::l05 zh::unchecked
+m00-l05-14	drizää	dreizehn	thirteen	trece	⚠️ doubtful form, to be checked. 13–19 = number + -zää	https://www.dwds.de/wb/dreizehn	zh::A1::m00::l05 zh::unchecked
+m00-l05-15	füfzää	fünfzehn	fifteen	quince	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/fünfzehn	zh::A1::m00::l05 zh::unchecked
+m00-l05-16	zwänzg	zwanzig	twenty	veinte		https://www.dwds.de/wb/zwanzig	zh::A1::m00::l05 zh::unchecked
+m00-l05-17	Was choschtet das?	Was kostet das?	How much is it?	¿Cuánto cuesta?			zh::A1::m00::l05 zh::unchecked
+m00-l05-18	de Franke	der Franken	franc	el franco	CHF; 1 franc = 100 Rappe	https://www.dwds.de/wb/Franken	zh::A1::m00::l05 zh::unchecked
+m00-l05-19	d Nummere	die Nummer	number	el número	phone number, ticket number	https://www.dwds.de/wb/Nummer	zh::A1::m00::l05 zh::unchecked
+m00-l05-20	e SIM-Charte	eine SIM-Karte	a SIM card	una tarjeta SIM	the hyphen after the acronym is kept, as in DE	https://www.dwds.de/wb/SIM-Karte	zh::A1::m00::l05 zh::unchecked
+m00-l05-21	de Pass	der Pass	passport	el pasaporte		https://www.dwds.de/wb/Pass	zh::A1::m00::l05 zh::unchecked
+m00-l05-22	Ich hett gèèrn …	Ich hätte gern …	I'd like …	Querría … / Me pone …	a fixed polite chunk; more in M01		zh::A1::m00::l05 zh::unchecked
+m00-l06-01	d Aamäldig	die Anmeldung	registration	el empadronamiento / el registro	⚠️ doubtful form, to be checked. verb DE sich anmelden	https://www.dwds.de/wb/Anmeldung	zh::A1::m00::l06 zh::unchecked
+m00-l06-02	s Chreisbüro	das Kreisbüro	district registry office	la oficina de empadronamiento del distrito	City of Zurich name; elsewhere Einwohnerkontrolle / Einwohneramt	https://www.dwds.de/wb/Kreisbüro	zh::A1::m00::l06 zh::unchecked
+m00-l06-03		innerhalb von 14 Tagen	within 14 days	en un plazo de 14 días	deadline		zh::A1::m00::l06 zh::unchecked
+m00-l06-04		der Zuzug	moving in (to a town)	la llegada / el traslado		https://www.dwds.de/wb/Zuzug	zh::A1::m00::l06 zh::unchecked
+m00-l06-05	de Mietvertrag	der Mietvertrag	tenancy agreement	el contrato de alquiler	Miete = rent + Vertrag = contract	https://www.dwds.de/wb/Mietvertrag	zh::A1::m00::l06 zh::unchecked
+m00-l06-06	de Arbeitsvertrag	der Arbeitsvertrag	employment contract	el contrato de trabajo		https://www.dwds.de/wb/Arbeitsvertrag	zh::A1::m00::l06 zh::unchecked
+m00-l06-07	s Passfoti	das Passfoto	passport photo	la foto de carné	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Passfoto	zh::A1::m00::l06 zh::unchecked
+m00-l06-08	d Öffnigsziite	die Öffnungszeiten	opening hours	el horario de apertura	⚠️ doubtful form, to be checked.	https://www.dwds.de/wb/Öffnungszeiten	zh::A1::m00::l06 zh::unchecked
+m00-l06-09	de Termin	der Termin	appointment	la cita	ohne Termin = no appointment needed	https://www.dwds.de/wb/Termin	zh::A1::m00::l06 zh::unchecked
+m00-l06-10		die Gebühr	fee	la tasa		https://www.dwds.de/wb/Gebühr	zh::A1::m00::l06 zh::unchecked
+m00-l06-11	de Vorname	der Vorname	first name	el nombre (de pila)	Name alone = surname on forms	https://www.dwds.de/wb/Vorname	zh::A1::m00::l06 zh::unchecked
+m00-l06-12	s Geburtsdatum	das Geburtsdatum	date of birth	la fecha de nacimiento	written 14.03.1995 (day.month.year)	https://www.dwds.de/wb/Geburtsdatum	zh::A1::m00::l06 zh::unchecked
+m00-l06-13		die Staatsangehörigkeit	nationality	la nacionalidad	also Nationalität	https://www.dwds.de/wb/Staatsangehörigkeit	zh::A1::m00::l06 zh::unchecked
+m00-l06-14	ledig	ledig	single (not married)	soltero / soltera	under Zivilstand (marital status)	https://www.dwds.de/wb/ledig	zh::A1::m00::l06 zh::unchecked
+m00-l06-15		die Konfession	religion	la confesión / religión	Zurich asks because of church tax: keine = none	https://www.dwds.de/wb/Konfession	zh::A1::m00::l06 zh::unchecked
+m00-l06-16	d Unterschrift	die Unterschrift	signature	la firma		https://www.dwds.de/wb/Unterschrift	zh::A1::m00::l06 zh::unchecked
