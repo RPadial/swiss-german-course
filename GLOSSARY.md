@@ -50,3 +50,9 @@ The last lesson of a level, in which the learner rates themselves against "I can
 
 **Module goal**
 The single "by the end you can…" statement that defines what a module is for.
+
+**Source list**
+The single list of outside resources a lesson is allowed to link to, each with its licence, cost and last-checked date.
+
+**Optional extra**
+A resource (usually paid) that is suggested but never required to complete a lesson.
