@@ -28,3 +28,16 @@ A lesson that recycles earlier material and introduces nothing new.
 
 **Spanish tip**
 A callout box in a lesson where the learner's Spanish helps or misleads them.
+
+**House spelling**
+The single spelling the course uses for Züritüütsch: practical Dieth. Every 🗣️ ZH form in a lesson is written this way.
+_Avoid_: "correct spelling" (Züritüütsch has no official spelling).
+
+**Chat variant**
+A real-world informal spelling of a Züritüütsch phrase (e.g. *merci*, *xi*, *s'isch*), shown for reading only and never taught as the form to write.
+
+**Sound key**
+The course's single reference for how letters map to sounds, with IPA, Spanish/English anchors, and how loanwords are pronounced.
+
+**🗣️ ZH / 📝 DE**
+The labels marking a form as Züritüütsch (spoken track) or Standard German (written track). ZH always comes first.

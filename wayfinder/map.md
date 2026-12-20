@@ -24,11 +24,16 @@ A **locked course blueprint**: levels, a module list with a goal for each module
 
 <!-- one line per closed ticket -->
 
+- [How is Züritüütsch written?](tickets/001-zuritutsch-spelling.md): no official spelling; "practical Dieth" is the published learner and Zurich standard, chat spelling leans toward Standard German.
+- [Which outside audio and learning resources exist for Züritüütsch and Standard German A1–A2?](tickets/002-audio-resources.md): no linkable per-word Zurich audio exists; candidate defaults are a Zurich YouTube channel and podcast, plus DW Nicos Weg and DWDS.
+- [What must A1–A2 cover, and where do Züritüütsch and Standard German grammar diverge at that level?](tickets/003-cefr-and-grammar-differences.md): fide's 11 everyday areas work as module themes; the key grammar differences and a 12-step learning order are documented, but the CEFR wording is unverified.
+- [Which spelling and pronunciation notation will the course use?](tickets/004-spelling-and-pronunciation-notation.md): practical Dieth with è and loanwords in source spelling, plus chat variants for recognition; one sound key with Spanish hints; Swiss Standard German with ss; 🗣️ ZH / 📝 DE labels, dialect first.
+
 ## Not yet specified
 
 - **Grammar sequencing across the two tracks**: which structures appear in which module, and how Swiss and Standard German differences are introduced (perfect tense only in dialect vs. simple past in reading; case reductions). This becomes tickets once the module structure is decided.
 - **Review and self-assessment format**: how review lessons and the "I can…" checklists work, and whether self-checks are scored.
-- **Repo layout and naming**: folder structure for levels, modules and lessons, plus where the Anki CSVs and audio link lists live.
+- **Repo layout and naming**: folder structure for levels, modules and lessons, plus where the Anki CSVs, audio link lists and the sound key live.
 - **Writing workflow**: how lessons get written after the map (order, batch size, quality checklist). This may stay outside the map if it's pure execution.
 
 ## Out of scope
