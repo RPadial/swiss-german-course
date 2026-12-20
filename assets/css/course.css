@@ -1,0 +1,104 @@
+/* Dark theme for the course website (GitHub Pages). */
+:root {
+  color-scheme: dark;
+  --bg: #0d1117;
+  --bg-soft: #161b22;
+  --bg-softer: #1c2230;
+  --border: #30363d;
+  --text: #e6edf3;
+  --muted: #9da7b3;
+  --link: #6cb6ff;
+  --link-visited: #b392f0;
+  --accent: #f0b429;      /* warm yellow, a nod to ⚠️ */
+  --answer: #2ea04326;
+  --answer-border: #3fb950;
+  --code: #ff9e64;
+  --max: 980px;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Helvetica, Arial, sans-serif;
+}
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 12px; top: 12px; background: var(--bg-soft); padding: 6px 10px; z-index: 10; }
+
+/* Header and footer */
+.site-header { position: sticky; top: 0; z-index: 5; background: rgba(13, 17, 23, .92);
+               backdrop-filter: blur(6px); border-bottom: 1px solid var(--border); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 20px; padding-top: 10px; padding-bottom: 10px; }
+.brand { font-weight: 700; color: var(--text) !important; text-decoration: none; margin-right: auto; }
+.site-header nav { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: .92rem; }
+.site-header nav a { color: var(--muted); text-decoration: none; }
+.site-header nav a:hover { color: var(--text); }
+.site-footer { border-top: 1px solid var(--border); margin-top: 64px; padding: 20px 0 32px;
+               color: var(--muted); font-size: .9rem; }
+main { padding-top: 28px; }
+
+/* Text */
+h1, h2, h3, h4 { line-height: 1.25; margin: 1.6em 0 .6em; scroll-margin-top: 70px; }
+h1 { font-size: 2rem; margin-top: .4em; padding-bottom: .3em; border-bottom: 1px solid var(--border); }
+h2 { font-size: 1.45rem; padding-bottom: .25em; border-bottom: 1px solid var(--border); }
+h3 { font-size: 1.15rem; }
+p, ul, ol { margin: 0 0 1em; }
+a { color: var(--link); text-underline-offset: 2px; }
+a:visited { color: var(--link-visited); }
+a:hover { text-decoration-thickness: 2px; }
+strong { color: #fff; }
+em { color: #d2dae4; }
+hr { border: 0; border-top: 1px solid var(--border); margin: 2em 0; }
+::selection { background: #388bfd66; }
+
+/* Lesson header box and tips */
+blockquote {
+  margin: 0 0 1.2em; padding: .8em 1.1em;
+  background: var(--bg-soft); border: 1px solid var(--border); border-left: 4px solid var(--accent);
+  border-radius: 6px; color: var(--text);
+}
+blockquote p:last-child { margin-bottom: 0; }
+
+/* Tables: dialogue, vocabulary, review sheets */
+table {
+  display: block; overflow-x: auto; max-width: 100%;
+  border-collapse: collapse; margin: 0 0 1.4em; font-size: .93rem; line-height: 1.45;
+}
+th, td { border: 1px solid var(--border); padding: 7px 11px; vertical-align: top; text-align: left; }
+th { background: var(--bg-softer); font-weight: 600; white-space: nowrap; }
+tbody tr:nth-child(even) { background: #ffffff06; }
+tbody tr:hover { background: #ffffff0d; }
+
+/* Answers */
+details {
+  margin: 1.2em 0; padding: .6em 1em; border: 1px solid var(--answer-border);
+  border-radius: 6px; background: var(--answer);
+}
+details[open] { padding-bottom: 1em; }
+summary { cursor: pointer; font-weight: 600; color: #7ee787; }
+summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+details > :last-child { margin-bottom: 0; }
+
+/* Code (Anki templates) */
+code { font: .88em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+       background: var(--bg-softer); color: var(--code); padding: .1em .35em; border-radius: 4px; }
+pre { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 6px;
+      padding: 14px 16px; overflow-x: auto; line-height: 1.45; }
+pre code { background: none; padding: 0; color: var(--text); }
+
+/* Task-list checkboxes in self-checks */
+input[type="checkbox"] { accent-color: var(--answer-border); }
+
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  h1 { font-size: 1.6rem; }
+  .site-header { position: static; }
+}
+
+@media print {
+  .site-header, .site-footer { display: none; }
+  body { background: #fff; color: #000; }
+}

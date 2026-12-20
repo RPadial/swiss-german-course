@@ -31,6 +31,7 @@ Desktop: [apps.ankiweb.net](https://apps.ankiweb.net) (free). On the phone use A
 
 Front template:
 
+<!-- {% raw %} -->
 ```html
 {{#ZH}}<div class="tag">🗣️ ZH</div>
 <div class="zh">{{ZH}}</div>{{/ZH}}
@@ -72,6 +73,7 @@ Back template:
 {{#Notes}}<div class="notes">{{Notes}}</div>{{/Notes}}
 {{#DWDS}}<div class="link"><a href="{{DWDS}}">DWDS 🔊</a></div>{{/DWDS}}
 ```
+<!-- {% endraw %} -->
 
 ### Styling (shared by both cards)
 

@@ -1,0 +1,68 @@
+/* Black-and-white print style for the course PDF (WeasyPrint). */
+
+@page {
+  size: A4;
+  margin: 18mm 16mm 20mm 16mm;
+  @top-left { content: string(module); font: 8pt "DejaVu Sans"; color: #000; }
+  @top-right { content: string(lesson); font: 8pt "DejaVu Sans"; color: #000; }
+  @bottom-center { content: counter(page); font: 9pt "DejaVu Sans"; color: #000; }
+}
+@page :first { @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
+@page toc { @top-left { content: "Contents"; } @top-right { content: none; } }
+
+html { font-family: "DejaVu Serif", "Noto Emoji", "DejaVu Sans"; font-size: 9.6pt;
+       line-height: 1.38; color: #000; background: #fff; }
+* { color: #000 !important; background: transparent !important; }
+
+/* Title page */
+.cover { page-break-after: always; text-align: center; padding-top: 70mm; }
+.cover h1 { font-family: "DejaVu Sans", "Noto Emoji"; font-size: 24pt; border: none; margin: 0 0 8mm; }
+.cover .sub { font-size: 15pt; margin-bottom: 30mm; }
+.cover .note { font-size: 10pt; }
+
+/* Contents */
+nav.toc { page: toc; page-break-after: always; }
+nav.toc h1 { font-family: "DejaVu Sans"; font-size: 18pt; }
+nav.toc ul { list-style: none; padding: 0; margin: 0; }
+nav.toc li { margin: 0; }
+nav.toc li.module { font-weight: bold; margin-top: 3mm; }
+nav.toc li.lesson { padding-left: 6mm; font-size: 9pt; }
+nav.toc a { text-decoration: none; }
+nav.toc a::after { content: leader(".") " " target-counter(attr(href), page); }
+
+/* Sections */
+section { page-break-before: always; }
+section.module h1 { string-set: module content(text); font-size: 20pt; }
+section.lesson h1 { string-set: lesson content(text); font-size: 14.5pt; }
+section.module h1, section.start h1 { string-set: module content(text), lesson ""; }
+h1, h2, h3, h4 { font-family: "DejaVu Sans", "Noto Emoji"; line-height: 1.2;
+                 page-break-after: avoid; break-after: avoid; }
+h1 { border-bottom: 1.5pt solid #000; padding-bottom: 1.5mm; margin: 0 0 3mm; }
+h2 { font-size: 12pt; margin: 5mm 0 2mm; border-bottom: 0.5pt solid #000; padding-bottom: 0.8mm; }
+h3 { font-size: 10.5pt; margin: 4mm 0 1.5mm; }
+p { margin: 0 0 2mm; orphans: 3; widows: 3; }
+ul, ol { margin: 0 0 2mm; padding-left: 6mm; }
+hr { border: none; border-top: 0.5pt solid #000; margin: 3mm 0; }
+blockquote { margin: 2mm 0; padding: 1mm 0 1mm 3mm; border-left: 2pt solid #000; font-size: 9pt; }
+blockquote p { margin-bottom: 1mm; }
+code { font-family: "DejaVu Sans Mono", "Noto Emoji"; font-size: 8pt; }
+pre { font-family: "DejaVu Sans Mono", "Noto Emoji"; font-size: 7.5pt; border: 0.5pt solid #000;
+      padding: 2mm; white-space: pre-wrap; page-break-inside: avoid; }
+a { text-decoration: none; }
+em { font-style: italic; }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin: 1mm 0 3mm; font-size: 8.4pt;
+        line-height: 1.28; page-break-inside: auto; }
+thead { display: table-header-group; }
+tr { page-break-inside: avoid; }
+th, td { border: 0.4pt solid #000; padding: 0.8mm 1.2mm; vertical-align: top; text-align: left; }
+th { font-family: "DejaVu Sans", "Noto Emoji"; font-weight: bold; border-bottom: 1pt solid #000; }
+td:first-child { white-space: nowrap; }
+
+/* Answers (the <details> blocks of the online version) */
+.answers { border-top: 1pt dashed #000; margin-top: 3mm; padding-top: 1.5mm; }
+.answers-title { font-family: "DejaVu Sans", "Noto Emoji"; font-weight: bold; margin-bottom: 1.5mm; }
+
+/* Links: short URL after the text */
+.url { font-family: "DejaVu Sans Mono"; font-size: 7.2pt; overflow-wrap: anywhere; }

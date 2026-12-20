@@ -1,0 +1,35 @@
+# GitHub Pages (Jekyll) settings: the course as a dark-mode website.
+# Enable it once in the repository: Settings → Pages → Deploy from a branch → main, / (root).
+title: Züritüütsch for a Spanish speaker
+description: A self-study course in Zurich German (A1–A2), with Swiss Standard German reading.
+lang: en
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: true    # one line in the source = one line on the page (lesson headers)
+  parse_block_html: true   # Markdown inside <details> answer blocks
+  auto_ids: true
+
+plugins:
+  - jekyll-relative-links       # links to .md files work on the site
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-readme-index         # each README.md is its folder's index page
+  - jekyll-titles-from-headings
+
+relative_links:
+  enabled: true
+  collections: false
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+
+exclude:
+  - tools/
+  - build/
+  - "**/__pycache__/"
+  - .claude/
+  - Gemfile
+  - Gemfile.lock

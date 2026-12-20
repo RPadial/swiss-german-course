@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d1117">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/css/course.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="{{ '/' | relative_url }}">🇨🇭 Züritüütsch</a>
+      <nav aria-label="Main">
+        <a href="{{ '/' | relative_url }}">Contents</a>
+        <a href="{{ '/course/start/sound-key.html' | relative_url }}">Sound key</a>
+        <a href="{{ '/course/start/anki-setup.html' | relative_url }}">Anki setup</a>
+        <a href="{{ '/course/a1/self-check-a1.html' | relative_url }}">Self-check A1</a>
+        <a href="{{ '/course/a2/self-check-a2.html' | relative_url }}">Self-check A2</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content" class="wrap">
+    {{ content }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      ⚠️ marks dialect forms not yet checked by a native Zurich speaker.
+      Audio clips are links to their original sources.
+      {% if site.github.repository_url %}· <a href="{{ site.github.repository_url }}">Source on GitHub</a>{% endif %}
+    </div>
+  </footer>
+</body>
+</html>
